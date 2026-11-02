@@ -214,3 +214,54 @@ mamba env create -f environment.yml
 The byte-level lock is `environment.lock.yml`, produced with
 `conda env export --no-builds` from the solved environment. Regenerate the lock
 on any dependency change and commit it together with `environment.yml`.
+
+## Mac reference environment
+
+Captured on 2026-11-02 from `conda list -n pw` and `mpiexec --version` on the
+development Mac (`osx-arm64`, 8 logical CPUs), after the repository moved out of
+iCloud to `~/dev/physics-waves`. This is the reference Session R1 compares the
+pod against. The pod builds its own `pw` from `environment.yml` on `linux-64`,
+so build strings will differ; versions, and above all the MPI implementation,
+should not.
+
+| Package | Version | Build |
+|---------|---------|-------|
+| python | 3.12.13 | h8561d8f_0_cpython |
+| numpy | 2.5.1 | py312ha003a3f_0 |
+| scipy | 1.18.0 | py312h4519d97_0 |
+| h5py | 3.16.0 | mpi_openmpi_py312h7fc0a8c_2 |
+| mpi4py | 4.1.2 | py312h50e9609_100 |
+| dedalus | 3.0.5 | py312h1e24d8b_2 |
+| fftw | 3.3.11 | mpi_openmpi_h83537c7_0 |
+| hdf5 | 2.1.0 | mpi_openmpi_h916303c_10 |
+| openmpi | 5.0.10 | h07cac57_1 |
+| libopenblas | 0.3.33 | openmp_he657e61_0 |
+
+`mpiexec --version`: `mpiexec (Open MPI) 5.0.10`. All conda-forge.
+
+**Check the MPI implementation on the pod first.** `environment.yml` does not
+pin one (only `environment.lock.yml` pins `openmpi=5.0.10`), and the harness
+reads the rank count from `OMPI_COMM_WORLD_SIZE` (`src/solver/harness.py:178`).
+Under any MPI other than Open MPI, every run would record `mpi_size: 1`, whatever
+it actually used. `conda list -n pw | grep -E "openmpi|mpich"` settles it.
+
+## MPI rank parity of the harness
+
+Measured 2026-11-02 on the Mac, at commit `455558c`. This is the first integrated
+test of the project's own harness across rank counts; the Phase-0 n = 1/2/4 check
+above was on the upstream Dedalus example. Full method in `docs/L7A_FINDINGS.md`,
+Part D.
+
+| | n = 1 | n = 4 |
+|---|---|---|
+| Config | V-02 (Williamson 2), L0, 432 000 s | same |
+| Launcher | `RANKS=1 scripts/run_mpi.sh` | `scripts/run_mpi.sh` (heuristic: 4) |
+| Recorded `environment.mpi_size` | 1 | 4 |
+| Harness `wall_seconds` | 3.403 | 2.687 (1.27×) |
+| Height, final snapshot | — | relative L2 0, max abs 0 (bit-identical) |
+| Vorticity, final snapshot | — | relative L2 0, max abs 0 (bit-identical) |
+
+**Verdict: the harness agrees across rank counts.** The n = 1 result is also
+bit-identical to the L5 run `runs/V-02`. Caveat: a steady state does not amplify
+round-off, so a rerun of this check on an unstable case at L1 on the pod would
+be a stronger test.
