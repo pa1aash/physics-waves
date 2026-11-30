@@ -177,6 +177,22 @@ def run_entries(ledger: dict) -> None:
         )
         ledger["omega.c_over_rh_min"] = _entry(ratio.min(), "1", src, win)
         ledger["omega.c_over_rh_max"] = _entry(ratio.max(), "1", src, win)
+        # The same exponent from gate-passing runs only (P-11 failed the gate).
+        gated = [
+            i
+            for i, o in enumerate(om)
+            for rid, row in r["phase_runs"].items()
+            if row.get("omega_s") == o
+            and row.get("degree_n") == 4
+            and row.get("resolution") == "L1"
+            and row.get("gate_pass")
+        ]
+        if len(gated) >= 2:
+            win2 = "gate-passing members only: P-09, P-10 (0.5, 1 Omega_0), (m, n) = (2, 4), L1"
+            gs = np.polyfit(np.log(om[gated]), np.log(np.abs(c[gated])), 1)[0]
+            ghs = np.polyfit(np.log(om[gated]), np.log(np.abs(ch[gated])), 1)[0]
+            ledger["omega.loglog_slope_gated"] = _entry(gs, "1", src, win2, note="two points")
+            ledger["omega.loglog_slope_hough_gated"] = _entry(ghs, "1", src, win2)
 
     g = r["galewsky"]
     win_g = None
