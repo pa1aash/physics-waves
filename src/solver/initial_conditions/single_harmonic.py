@@ -92,18 +92,22 @@ def single_harmonic(swp, params: dict) -> dict:
     m = int(params.get("order_m", 2))
     amplitude_si = float(params.get("amplitude", 1.0))
 
-    psi_pattern = harmonic_streamfunction(phi, lat, n, m, amplitude=1.0)
+    mode = params.get("initial_mode", "legendre")
+    if mode == "hough":
+        _hough_mode(swp, phi, lat, n, m, amplitude_si)
+    else:
+        psi_pattern = harmonic_streamfunction(phi, lat, n, m, amplitude=1.0)
 
-    # Scale so the peak speed is `amplitude`. One evaluation at unit amplitude
-    # tells us the constant of proportionality exactly.
-    streamfunction_velocity(swp, psi_pattern)
-    peak_speed = float(np.max(np.abs(swp.u["g"])))
-    if peak_speed == 0.0:
-        raise ValueError(f"degree n={n}, order m={m} produced an identically zero velocity")
-    scale = units.velocity(amplitude_si) / peak_speed
-    streamfunction_velocity(swp, scale * psi_pattern)
+        # Scale so the peak speed is `amplitude`. One evaluation at unit amplitude
+        # tells us the constant of proportionality exactly.
+        streamfunction_velocity(swp, psi_pattern)
+        peak_speed = float(np.max(np.abs(swp.u["g"])))
+        if peak_speed == 0.0:
+            raise ValueError(f"degree n={n}, order m={m} produced an identically zero velocity")
+        scale = units.velocity(amplitude_si) / peak_speed
+        streamfunction_velocity(swp, scale * psi_pattern)
 
-    solve_balanced_height(swp, mean_height=0.0)
+        solve_balanced_height(swp, mean_height=0.0)
 
     Omega_si, R_si = swp.params["Omega"], swp.params["R"]
     g_si, H_si = swp.params["g"], swp.params["H"]
@@ -116,6 +120,7 @@ def single_harmonic(swp, params: dict) -> dict:
         "degree_n": n,
         "order_m": m,
         "sectoral": n == m,
+        "initial_mode": mode,
         "amplitude_m_s": amplitude_si,
         # Nondivergent prediction, eq. (rhdisp). The divergent system will not
         # reproduce it exactly; the difference is the measurement.
@@ -124,3 +129,38 @@ def single_harmonic(swp, params: dict) -> dict:
         "lambs_parameter": eps,
         "westward_period_s": abs(2 * np.pi / (m * c_ang)) if m else float("inf"),
     }
+
+
+def _hough_mode(swp, phi, lat, n: int, m: int, amplitude_si: float) -> dict:
+    """Start from the divergent (Hough) normal mode instead of the Legendre harmonic.
+
+    The Legendre state projects onto neighbouring Hough modes of the same branch
+    (``scripts/ee_hough_projection.py``), so its phase beats. The eigenvector of
+    ``src/solver/evp_hough.py`` is set instead: streamfunction and velocity
+    potential from its vorticity and divergence, height from its ``eta``. In
+    SI, ``psi = -2 Omega R^2 zeta / Lam``, ``chi = -2 Omega R^2 delta / Lam`` and
+    ``h = H sqrt(eps) eta``, up to one common factor fixed by the peak wind.
+    """
+    import dedalus.public as d3
+
+    from src.solver.evp_hough import hough_mode_vector, lambs_parameter
+
+    p, units = swp.params, swp.units
+    eps = lambs_parameter(p)
+    degrees, zeta, delta, eta = hough_mode_vector(m, n, eps, m + 40)
+    table = assoc_legendre_p_all(int(degrees[-1]), m, np.sin(lat), norm=True)[0]
+    wave = np.exp(1j * m * np.asarray(phi))
+
+    def field(coeffs):
+        return np.real(wave * sum(c * table[k, m] for k, c in zip(degrees, coeffs, strict=True)))
+
+    lam, k_psi = degrees * (degrees + 1.0), 2 * p["Omega"] * p["R"] ** 2
+    work = units.length(1.0) * units.velocity(1.0)  # m^2/s -> working units
+    psi, chi = (swp.dist.Field(bases=swp.basis) for _ in range(2))
+    psi["g"] = work * k_psi * field(-zeta / lam)
+    chi["g"] = work * k_psi * field(-delta / lam)
+    velocity = (d3.skew(d3.grad(psi)) + d3.grad(chi)).evaluate()
+    velocity.change_scales(1)
+    scale = units.velocity(amplitude_si) / float(np.max(np.abs(velocity["g"])))
+    swp.u["g"] = scale * velocity["g"]
+    swp.h["g"] = scale * units.length(p["H"] * np.sqrt(eps)) * field(eta)

@@ -1,0 +1,135 @@
+{
+ "script": "scripts/ee_hough_projection.py",
+ "runs": {
+  "P-02": {
+   "lambs_parameter": 8.8043954271698,
+   "degree_n": 3,
+   "skew_adjoint_residual": 5.551115123125783e-17,
+   "target_mode": "rossby (westward), dominant vorticity degree 3",
+   "target_sigma_over_2omega": -0.1336623815558705,
+   "energy_outside_target_pct": 1.9857795455228366,
+   "by_energy": [
+    {
+     "mode": "rossby (westward), dominant vorticity degree 5",
+     "sigma_over_2omega": -0.058737811739994227,
+     "energy_fraction": 0.015663423110631434,
+     "h45_amplitude_ratio": 0.11001611293418861,
+     "predicted_amplitude_wobble_rms_pct": 7.779313949554981,
+     "beat_period_days": 6.655262842350551
+    },
+    {
+     "mode": "gravity (eastward), dominant vorticity degree 3",
+     "sigma_over_2omega": 0.7306029480801508,
+     "energy_fraction": 0.0022909227309293304,
+     "h45_amplitude_ratio": 0.03199268709309404,
+     "predicted_amplitude_wobble_rms_pct": 2.2622245991906125,
+     "beat_period_days": 0.5769555810883916
+    },
+    {
+     "mode": "gravity (westward), dominant vorticity degree 3",
+     "sigma_over_2omega": -1.0830803724534768,
+     "energy_fraction": 0.0012360790460651248,
+     "h45_amplitude_ratio": 0.014148366982004725,
+     "predicted_amplitude_wobble_rms_pct": 1.0004406235691388,
+     "beat_period_days": 0.5252088229371663
+    }
+   ],
+   "by_h45_signal": [
+    {
+     "mode": "rossby (westward), dominant vorticity degree 5",
+     "sigma_over_2omega": -0.058737811739994227,
+     "energy_fraction": 0.015663423110631434,
+     "h45_amplitude_ratio": 0.11001611293418861,
+     "predicted_amplitude_wobble_rms_pct": 7.779313949554981,
+     "beat_period_days": 6.655262842350551
+    },
+    {
+     "mode": "gravity (eastward), dominant vorticity degree 3",
+     "sigma_over_2omega": 0.7306029480801508,
+     "energy_fraction": 0.0022909227309293304,
+     "h45_amplitude_ratio": 0.03199268709309404,
+     "predicted_amplitude_wobble_rms_pct": 2.2622245991906125,
+     "beat_period_days": 0.5769555810883916
+    },
+    {
+     "mode": "gravity (westward), dominant vorticity degree 3",
+     "sigma_over_2omega": -1.6881940745533004,
+     "energy_fraction": 0.0003585669630214893,
+     "h45_amplitude_ratio": 0.03188224909904905,
+     "predicted_amplitude_wobble_rms_pct": 2.2544154537416277,
+     "beat_period_days": 0.32076715304094183
+    }
+   ],
+   "observed": {
+    "phase_residual_peak_period_days": 6.666666666666882,
+    "amplitude_peak_period_days": 6.666666666666882,
+    "record_days": 19.958333333334146
+   }
+  },
+  "P-11": {
+   "lambs_parameter": 35.2175817086792,
+   "degree_n": 4,
+   "skew_adjoint_residual": 2.7755575615628914e-17,
+   "target_mode": "rossby (westward), dominant vorticity degree 4",
+   "target_sigma_over_2omega": -0.05918290420879743,
+   "energy_outside_target_pct": 14.769201130895382,
+   "by_energy": [
+    {
+     "mode": "rossby (westward), dominant vorticity degree 6",
+     "sigma_over_2omega": -0.03403842959782994,
+     "energy_fraction": 0.13555540021575577,
+     "h45_amplitude_ratio": 0.24030826224627355,
+     "predicted_amplitude_wobble_rms_pct": 16.99236018094952,
+     "beat_period_days": 9.915552287125609
+    },
+    {
+     "mode": "rossby (westward), dominant vorticity degree 2",
+     "sigma_over_2omega": -0.2688405387253914,
+     "energy_fraction": 0.006974492458150407,
+     "h45_amplitude_ratio": 0.026835753764529846,
+     "predicted_amplitude_wobble_rms_pct": 1.8975743465151473,
+     "beat_period_days": 1.1891832764030221
+    },
+    {
+     "mode": "rossby (westward), dominant vorticity degree 8",
+     "sigma_over_2omega": -0.02237438088760971,
+     "energy_fraction": 0.002808450253057594,
+     "h45_amplitude_ratio": 0.02626533282562907,
+     "predicted_amplitude_wobble_rms_pct": 1.8572394951123938,
+     "beat_period_days": 6.773467942785854
+    }
+   ],
+   "by_h45_signal": [
+    {
+     "mode": "rossby (westward), dominant vorticity degree 6",
+     "sigma_over_2omega": -0.03403842959782994,
+     "energy_fraction": 0.13555540021575577,
+     "h45_amplitude_ratio": 0.24030826224627355,
+     "predicted_amplitude_wobble_rms_pct": 16.99236018094952,
+     "beat_period_days": 9.915552287125609
+    },
+    {
+     "mode": "rossby (westward), dominant vorticity degree 2",
+     "sigma_over_2omega": -0.2688405387253914,
+     "energy_fraction": 0.006974492458150407,
+     "h45_amplitude_ratio": 0.026835753764529846,
+     "predicted_amplitude_wobble_rms_pct": 1.8975743465151473,
+     "beat_period_days": 1.1891832764030221
+    },
+    {
+     "mode": "rossby (westward), dominant vorticity degree 8",
+     "sigma_over_2omega": -0.02237438088760971,
+     "energy_fraction": 0.002808450253057594,
+     "h45_amplitude_ratio": 0.02626533282562907,
+     "predicted_amplitude_wobble_rms_pct": 1.8572394951123938,
+     "beat_period_days": 6.773467942785854
+    }
+   ],
+   "observed": {
+    "phase_residual_peak_period_days": 10.000000000000323,
+    "amplitude_peak_period_days": 10.000000000000323,
+    "record_days": 19.958333333334146
+   }
+  }
+ }
+}

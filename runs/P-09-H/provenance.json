@@ -1,0 +1,131 @@
+{
+  "run_id": "P-09-H",
+  "campaign": "phase_speed",
+  "description": "Rotation dependence \u2014 degree n=4, Omega=0.5 Omega0. Hough-eigenvector initial condition.",
+  "started_utc": "2026-11-30T12:32:35+00:00",
+  "config": {
+    "run_id": "P-09-H",
+    "campaign": "phase_speed",
+    "description": "Rotation dependence \u2014 degree n=4, Omega=0.5 Omega0. Hough-eigenvector initial condition.",
+    "resolution": "L1",
+    "initial_condition": "single_harmonic",
+    "physical": {
+      "R": 6371220.0,
+      "Omega": 3.646e-05,
+      "g": 9.80616,
+      "H": 10000.0
+    },
+    "numerics": {
+      "timestepper": "RK222",
+      "dt": 600.0,
+      "dealias": 1.5,
+      "hyperdiffusion_order": 4,
+      "hyperdiffusion_coefficient": 3964110000000000.0,
+      "stop_sim_time": 1728000.0
+    },
+    "outputs": {
+      "snapshot_cadence": 86400.0,
+      "slice_cadence": 3600.0,
+      "spectra_cadence": 3600.0,
+      "write_full_fields": false
+    },
+    "initial_condition_params": {
+      "degree_n": 4,
+      "order_m": 2,
+      "amplitude": 1.0,
+      "initial_mode": "hough",
+      "omega_multiplier": 0.5
+    },
+    "notes": "Rotation-rate sweep at fixed mode; measures c and c_ang."
+  },
+  "config_path": "configs/phase_speed/P-09-H.yaml",
+  "config_sha256": "7ae2cdd372bf98b212c8e031e0e83a41e604a487c811f582a2712bfb418dceee",
+  "git": {
+    "commit": "05a88a6b2ec51c9936104844e01308390b77df57",
+    "branch": "main",
+    "dirty": true,
+    "dirty_paths": [
+      "A  configs/phase_speed/P-02-H.yaml",
+      "A  configs/phase_speed/P-09-H.yaml",
+      "A  configs/phase_speed/P-10-H.yaml",
+      "A  configs/phase_speed/P-11-H.yaml",
+      "M  docs/EE_SCOPE.md",
+      "A  scripts/ee_hough_projection.py",
+      "AM scripts/ee_references.py",
+      "M  scripts/ee_runs.py",
+      "M  src/analysis/aggregate_results.py",
+      "M  src/figures/ee_figures.py",
+      "M  src/solver/evp_hough.py",
+      "M  src/solver/initial_conditions/single_harmonic.py",
+      "A  tests/test_ee_window_sensitivity.py",
+      "A  tests/test_hough_initial_condition.py",
+      "?? docs/ee/CITE_MAP.md",
+      "?? docs/ee/REFERENCES_APA.md",
+      "?? results/ee/hough_projection.json",
+      "?? runs/P-02-H/",
+      "?? runs/P-11-H/",
+      "?? tests/test_ee_references.py"
+    ]
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "hostname": "Palaashs-MacBook-Air.local",
+    "dedalus": "3.0.5",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "mpi_size": 1,
+    "omp_num_threads": "1"
+  },
+  "resolution_shape": [
+    256,
+    128
+  ],
+  "units": {
+    "meter": 1.5695581066106648e-07,
+    "hour": 1.0
+  },
+  "initial_condition_metadata": {
+    "kind": "shallow_water",
+    "mean_depth_m": 10000.0,
+    "steady": false,
+    "degree_n": 4,
+    "order_m": 2,
+    "sectoral": false,
+    "initial_mode": "hough",
+    "amplitude_m_s": 1.0,
+    "predicted_angular_phase_speed_rad_s": -3.646e-06,
+    "predicted_equatorial_phase_speed_m_s": -23.22946812,
+    "lambs_parameter": 2.20109885679245,
+    "westward_period_s": 861654.5950602834,
+    "initial_condition": "single_harmonic"
+  },
+  "warnings": [],
+  "cadence_floor_applied": [],
+  "outcome": {
+    "status": "completed",
+    "error": null,
+    "iterations": 2880,
+    "final_sim_time_s": 1728000.0000000705,
+    "wall_seconds": 355.076,
+    "finished_utc": "2026-11-30T12:38:33+00:00"
+  },
+  "outputs": [
+    {
+      "path": "slices/slices_s1.h5",
+      "bytes": 3082096,
+      "sha256": "49f7269a8da48101b2eec8da5d3b0bd24c539a359a35c8be010af489f0ab1752"
+    },
+    {
+      "path": "snapshots/snapshots_s1.h5",
+      "bytes": 15921320,
+      "sha256": "32b8133c84d6b55f4b926ee1f14acc5a220db7a6fe55f6ddd65fc5373244a6c6"
+    },
+    {
+      "path": "spectra/spectra_s1.h5",
+      "bytes": 192104,
+      "sha256": "52f6d2d5b48ec64ee706b987b7e8c37cdc8694b8f65232771cef38baebd1830a"
+    }
+  ]
+}

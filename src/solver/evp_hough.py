@@ -170,6 +170,22 @@ def track_rossby_mode(
     return current
 
 
+def hough_mode_vector(m: int, n: int, eps: float, nmax: int):
+    """The tracked Rossby eigenvector ``(zeta, delta, eta)`` of degree ``n`` at ``eps``.
+
+    Used as an initial condition: a pure normal mode does not beat, so a run
+    started from it has a phase linear in time. Normalised to unit ``zeta`` at
+    degree ``n``.
+    """
+    sigma_target = track_rossby_mode(m, n, eps, nmax)
+    A, degrees = build_operator(m, nmax, eps)
+    vals, vecs = np.linalg.eig(A)
+    v = vecs[:, int(np.argmin(np.abs(1j * vals - sigma_target)))]
+    v = v / v[int(np.flatnonzero(degrees == n)[0])]
+    size = degrees.size
+    return degrees, v[:size], v[size : 2 * size], v[2 * size :]
+
+
 def lambs_parameter(params: dict) -> float:
     """``eps = 4 Omega^2 R^2 / (g H)``, the square of the radius in deformation radii."""
     return 4 * params["Omega"] ** 2 * params["R"] ** 2 / (params["g"] * params["H"])
