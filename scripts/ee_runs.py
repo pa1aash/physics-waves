@@ -41,7 +41,7 @@ DAY = 86400.0
 PHASE_RUNS = ("P-17", "P-10", "P-02", "P-04", "P-06", "P-09", "P-11")
 # The same configurations started from the Hough eigenvector instead of the
 # Legendre harmonic (``initial_mode: hough``); see scripts/ee_hough_projection.py.
-HOUGH_START_RUNS = ("P-02-H", "P-09-H", "P-10-H", "P-11-H")
+HOUGH_START_RUNS = ("P-02-H", "P-04-H", "P-09-H", "P-10-H", "P-11-H")
 GATE_PP = 0.1
 LATITUDE = 45.0
 # The window Session L5 fitted I-00 over, after the seeded bump has been shed and

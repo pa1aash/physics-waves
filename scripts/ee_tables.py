@@ -59,7 +59,7 @@ def _write(name, rows, fields=FIELDS):
 def waves():
     rows = []
     legendre = ("P-17", "P-10", "P-02", "P-04", "P-09", "P-11")
-    hough_start = ("P-02-H", "P-09-H", "P-10-H", "P-11-H")
+    hough_start = ("P-02-H", "P-04-H", "P-09-H", "P-10-H", "P-11-H")
     for run in legendre + hough_start:
         k = f"run.{run}"
         if f"{k}.c_ang" not in LEDGER:

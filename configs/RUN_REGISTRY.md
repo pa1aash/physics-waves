@@ -66,6 +66,7 @@ Sub-questions (blueprint section 3.2): **SQ1** dispersion-relation theory · **S
 | P-10 | phase_speed | Rotation dependence — degree n=4, Omega=1.0 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate pass |
 | P-11 | phase_speed | Rotation dependence — degree n=4, Omega=2.0 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate FAIL |
 | P-02-H | phase_speed | P-02 restarted from the Hough eigenvector (initial_mode: hough) | single_harmonic | L1 | Initial condition | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate pass |
+| P-04-H | phase_speed | P-04 restarted from the Hough eigenvector (initial_mode: hough) | single_harmonic | L1 | Initial condition | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), pending |
 | P-09-H | phase_speed | P-09 restarted from the Hough eigenvector (initial_mode: hough) | single_harmonic | L1 | Initial condition | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate pass |
 | P-10-H | phase_speed | P-10 restarted from the Hough eigenvector (initial_mode: hough) | single_harmonic | L1 | Initial condition | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate pass |
 | P-11-H | phase_speed | P-11 restarted from the Hough eigenvector (initial_mode: hough) | single_harmonic | L1 | Initial condition | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate pass |
