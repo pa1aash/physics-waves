@@ -642,18 +642,20 @@ else
 fi
 
 
-# 49. Every analysis-pipeline module built in Session L6 is genuinely implemented
-#     -- no stub docstring left behind -- and states the physics before the
-#     mechanism. The two modules that are deliberately still stubs are named
-#     explicitly, so that finishing them later cannot be mistaken for a
-#     regression and so that leaving them cannot be mistaken for an oversight.
+# 49. Every analysis-pipeline module is genuinely implemented -- no stub
+#     docstring left behind -- and states the physics before the mechanism.
+#     Session L6 built the first eleven. The EE evidence pack (2026-11-30)
+#     implemented the reanalysis stage, which must also keep its synthetic-data
+#     validation (tests/test_process_reanalysis.py) and its declared separability
+#     criterion. aggregate_results.py is named explicitly as the one remaining
+#     stub, so finishing it later cannot be mistaken for a regression.
 miss49=""
 for f in src/diagnostics/slices.py src/diagnostics/conservation.py \
          src/diagnostics/spectra.py src/analysis/compute_error_norms.py \
          src/analysis/extract_hovmoller.py src/analysis/fit_phase_speed.py \
          src/analysis/fit_growth_rate.py src/analysis/spectral_decompose.py \
          src/analysis/extract_structure.py src/analysis/hough.py \
-         src/analysis/stability_evp.py; do
+         src/analysis/stability_evp.py src/analysis/process_reanalysis.py; do
   if [ ! -f "$f" ]; then
     miss49="$miss49 [missing:$f]"
   elif grep -q "^# Implementation: Session" "$f"; then
@@ -662,15 +664,21 @@ for f in src/diagnostics/slices.py src/diagnostics/conservation.py \
     miss49="$miss49 [no-physics-first:$f]"
   fi
 done
-for f in src/analysis/process_reanalysis.py src/analysis/aggregate_results.py; do
+grep -q "def separable_across" src/analysis/process_reanalysis.py 2>/dev/null \
+  && grep -q "hayashi_decompose" src/analysis/process_reanalysis.py 2>/dev/null \
+  || miss49="$miss49 [reanalysis-not-hayashi-or-no-declared-criterion]"
+grep -q "test_known_westward_branch_is_recovered" tests/test_process_reanalysis.py 2>/dev/null \
+  || miss49="$miss49 [reanalysis-synthetic-validation-missing]"
+for f in src/analysis/aggregate_results.py; do
   grep -q "^# Implementation: Session" "$f" 2>/dev/null \
     || miss49="$miss49 [expected-to-remain-a-stub:$f]"
 done
 if [ -z "$miss49" ]; then
-  pass "49. analysis-pipeline modules implemented, physics-first; L8/L9 stubs still stubs"
+  pass "49. analysis-pipeline modules implemented, physics-first; reanalysis validated; aggregate stub still a stub"
 else
   bad "49. analysis-pipeline module problems:$miss49"
 fi
+
 
 # 50. The synthetic-data fitter tests recover their known ground truth to better
 #     than 0.1%, for every (m, omega) and every sigma case. This runs the tests
