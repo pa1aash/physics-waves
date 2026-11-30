@@ -1,0 +1,33 @@
+{
+ "script": "scripts/ee_target_noise.py",
+ "seed": 20261130,
+ "record": {
+  "days": 90,
+  "longitudes": 144,
+  "ubar_m_s": 15.0,
+  "latitude": 50.0
+ },
+ "predicted_c_ang_rad_s": {
+  "4": -4.5657131487489305e-06,
+  "5": -3.3393489725545725e-06,
+  "6": -2.5374744212347074e-06
+ },
+ "declared_bound_pct": 5.000000000000004,
+ "white": {
+  "lag1": 0.0,
+  "records": 1000,
+  "tests": 3000,
+  "detections": 101,
+  "rate_pct": 3.3666666666666663,
+  "binomial_se_pct": 0.3293084785942719
+ },
+ "red": {
+  "lag1": 0.7,
+  "records": 1000,
+  "tests": 3000,
+  "detections": 152,
+  "rate_pct": 5.066666666666666,
+  "binomial_se_pct": 0.40041459994841827
+ },
+ "wall_seconds": 11.8
+}
