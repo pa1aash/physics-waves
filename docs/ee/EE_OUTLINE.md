@@ -65,8 +65,8 @@ word count. Presentation (D) is carried by the six figures and four tables
 - Speed: −6.146e-06 rad s⁻¹ [L:run.P-10.c_ang], fit standard error 1.4e-09 rad s⁻¹ [L:run.P-10.c_ang#unc].
 - Linear regime: amplitude change over the fit window −1.7% [L:run.P-10.amplitude_change_pct] (no breakdown).
 - Degree dependence: n = 5 agrees to 0.045 pp [L:run.P-04.agreement_pp] (diagnostic run).
-- Gate failure: n = 3 disagrees by 0.165 pp [L:run.P-02.agreement_pp]; family stopped; cause unresolved.
-- Rotation: speed scales as Ω to the power 0.659 [L:omega.loglog_slope]; Hough at each run's ε gives 0.655 [L:omega.loglog_slope_hough]: not linear.
+- Gate failure: n = 3 disagrees by 0.165 pp [L:run.P-02.agreement_pp]; family stopped. Cause: phase wobble from a second excited mode makes the verdict window-dependent; P-10 ranges 0.026 [L:run.P-10.window_agreement_min_pp] to 0.131 pp [L:run.P-10.window_agreement_max_pp] over 15-day windows (LIMITATIONS L16).
+- Rotation: speed scales as Ω to the power 0.659 [L:omega.loglog_slope] (includes failed P-11); Hough at each run's ε gives 0.655 [L:omega.loglog_slope_hough]: not linear. Gate-passing runs only: 0.819 [L:omega.loglog_slope_gated] against Hough 0.819 [L:omega.loglog_slope_hough_gated].
 - Beta ∝ Ω gives c ∝ Ω only for a rigid lid; ε ∝ Ω² adds slowing: speed falls from 0.956 [L:omega.c_over_rh_max] to 0.596 [L:omega.c_over_rh_min] of Rossby–Haurwitz.
 - Gate: P-09 passes at 0.089 pp [L:run.P-09.agreement_pp]; P-11 fails at 0.40 pp [L:run.P-11.agreement_pp].
 - Figures 1–3; `docs/ee/tables/table_waves.csv`, `table_hough.csv`.
@@ -79,7 +79,7 @@ word count. Presentation (D) is carried by the six figures and four tables
 - 9 [L:obs.member_tests_above_threshold] of 78 [L:obs.member_tests] single tests pass; all 9 [L:obs.above_threshold_ground_stationary] are ground-stationary.
 - Correction wind at 50° N: 13.8 m s⁻¹ [L:obs.ubar.500.50N.zonal.2013-14.era5] (ERA5, 2013/14); dataset spread at most 0.47 m s⁻¹ [L:obs.ubar.max_dataset_spread].
 - Prediction for comparison: Hough (5, 6) at 50° N, −13.7 m s⁻¹ [L:pred.50N.m5n6.c_hough]; Rossby–Haurwitz −14.2 m s⁻¹ [L:pred.50N.m5n6.c_rh].
-- Interpretation: a free m = 5 wave would itself be near-stationary in this wind, so stationarity cannot discriminate free from forced.
+- Interpretation: a free m = 5 wave (−13.7 m s⁻¹ [L:pred.50N.m5n6.c_hough]) would itself be near-stationary in this wind (13.8 m s⁻¹ [L:obs.ubar.500.50N.zonal.2013-14.era5]), so stationarity cannot discriminate free from forced.
 - Speed resolution 0.66 m s⁻¹ [L:obs.speed_resolution_50N_m5]; Figure 6; `table_reanalysis.csv`.
 
 ## 6. Results III — jet instability, compressed (B, C) — 400
@@ -95,7 +95,7 @@ word count. Presentation (D) is carried by the six figures and four tables
 ## 7. Evaluation (C) — 400
 
 - Uncertainty budget: `docs/ee/uncertainty_budget.csv`; the largest terms are unquantified (no resolution ladder).
-- Limitations with effect sizes: `docs/ee/LIMITATIONS.md` (L1–L15).
+- Limitations with effect sizes: `docs/ee/LIMITATIONS.md` (L1–L16; L16 is the S6 fit-window analysis).
 - Alternatives for the reanalysis result: `docs/ee/ALTERNATIVES.md`.
 - Most fragile result: named in `docs/ee/READY_S4.md`.
 - Growth rates are nondivergent modal rates; H7 is a nondivergent-modal prohibition only.
@@ -104,7 +104,7 @@ word count. Presentation (D) is carried by the six figures and four tables
 
 ## 8. Conclusion (A, C) — 200
 
-- Waves: the beta effect, with the free-surface correction, accounts for the simulated propagation to 0.051 pp [L:run.P-10.agreement_pp].
+- Waves: the beta effect, with the free-surface correction, accounts for the simulated propagation to within a few tenths of a percentage point (0.051 pp [L:run.P-10.agreement_pp] over the full window; window-dependent, L16).
 - Instability: beta sets the threshold S = 0.0728 [L:stab.rk_S]; growth needs more shear, S = 0.159 [L:stab.onset_S].
 - Observation: no separable westward branch [L:obs.any_separable]; the test is answered in the negative at the levels tried.
 - [OPERATOR: reflection] (final evaluation of the question)

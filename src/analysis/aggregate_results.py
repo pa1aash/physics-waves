@@ -424,9 +424,44 @@ def reanalysis_entries(ledger: dict) -> None:
                     )
 
 
+def window_entries(ledger: dict) -> None:
+    w = _load("window_sensitivity.json")
+    if w is None:
+        return
+    src = "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json"
+    for run_id, row in w["runs"].items():
+        k = f"run.{run_id}"
+        win = (
+            f"{row['window_days']}-day windows starting days "
+            f"{row['window_starts_days'][0]}-{row['window_starts_days'][-1]}, 45 N slice"
+        )
+        ledger[f"{k}.window_agreement_min_pp"] = _entry(
+            row["window_agreement_min_pp"], "pp", src, win
+        )
+        ledger[f"{k}.window_agreement_max_pp"] = _entry(
+            row["window_agreement_max_pp"], "pp", src, win
+        )
+        ledger[f"{k}.window_gate_passes"] = _entry(
+            row["window_gate_passes"], "1", src, win, note=f"of {row['window_count']}, exact"
+        )
+        ledger[f"{k}.phase_residual_rms_rad"] = _entry(
+            row["phase_residual_rms_rad"], "rad", src, "full record, residual of linear phase fit"
+        )
+        ledger[f"{k}.amplitude_wobble_rms_pct"] = _entry(
+            row["amplitude_wobble_rms_pct"], "%", src, "full record, m-coefficient modulus"
+        )
+
+
 def build() -> dict:
     ledger: dict = {}
-    for fn in (hough_entries, eps_entries, run_entries, ladder_entries, reanalysis_entries):
+    for fn in (
+        hough_entries,
+        eps_entries,
+        run_entries,
+        window_entries,
+        ladder_entries,
+        reanalysis_entries,
+    ):
         fn(ledger)
     return dict(sorted(ledger.items()))
 

@@ -4095,6 +4095,14 @@
   "window": "P-09, P-10, P-11 (0.5, 1, 2 Omega_0), (m, n) = (2, 4), L1",
   "note": "RH predicts exactly 1"
  },
+ "omega.loglog_slope_gated": {
+  "value": 0.8189440648257164,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "gate-passing members only: P-09, P-10 (0.5, 1 Omega_0), (m, n) = (2, 4), L1",
+  "note": "two points"
+ },
  "omega.loglog_slope_hough": {
   "value": 0.6551096639923498,
   "uncertainty": null,
@@ -4102,6 +4110,14 @@
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "P-09, P-10, P-11 (0.5, 1, 2 Omega_0), (m, n) = (2, 4), L1",
   "note": "Hough at each run's eps"
+ },
+ "omega.loglog_slope_hough_gated": {
+  "value": 0.8194201777853962,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "gate-passing members only: P-09, P-10 (0.5, 1 Omega_0), (m, n) = (2, 4), L1",
+  "note": null
  },
  "pred.40N.m4n4.c_hough": {
   "value": -34.75812542973596,
@@ -4855,6 +4871,14 @@
   "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
   "note": null
  },
+ "run.P-02.amplitude_wobble_rms_pct": {
+  "value": 8.654195916126103,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, m-coefficient modulus",
+  "note": null
+ },
  "run.P-02.c_ang": {
   "value": -9.766699611746703e-06,
   "uncertainty": 3.882382094831873e-09,
@@ -4903,6 +4927,14 @@
   "window": null,
   "note": "exact"
  },
+ "run.P-02.phase_residual_rms_rad": {
+  "value": 0.08468264062609589,
+  "uncertainty": null,
+  "unit": "rad",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, residual of linear phase fit",
+  "note": null
+ },
  "run.P-02.slowing_pct": {
   "value": -19.6376883290178,
   "uncertainty": null,
@@ -4918,6 +4950,30 @@
   "source": "runs/P-02/provenance.json",
   "window": null,
   "note": null
+ },
+ "run.P-02.window_agreement_max_pp": {
+  "value": 0.1544214191671287,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-02.window_agreement_min_pp": {
+  "value": 0.02122766574444057,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-02.window_gate_passes": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": "of 6, exact"
  },
  "run.P-04.agreement_pp": {
   "value": 0.044845924284964145,
@@ -4941,6 +4997,14 @@
   "unit": "%",
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-04.amplitude_wobble_rms_pct": {
+  "value": 4.9699289463302865,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, m-coefficient modulus",
   "note": null
  },
  "run.P-04.c_ang": {
@@ -4991,6 +5055,14 @@
   "window": null,
   "note": "exact"
  },
+ "run.P-04.phase_residual_rms_rad": {
+  "value": 0.053391417500648845,
+  "uncertainty": null,
+  "unit": "rad",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, residual of linear phase fit",
+  "note": null
+ },
  "run.P-04.slowing_pct": {
   "value": -11.938128314287965,
   "uncertainty": null,
@@ -5006,6 +5078,30 @@
   "source": "runs/P-04/provenance.json",
   "window": null,
   "note": null
+ },
+ "run.P-04.window_agreement_max_pp": {
+  "value": 0.7988864528492119,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-04.window_agreement_min_pp": {
+  "value": 0.1611358458291967,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-04.window_gate_passes": {
+  "value": 0.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": "of 6, exact"
  },
  "run.P-06.status": {
   "value": "not run",
@@ -5037,6 +5133,14 @@
   "unit": "%",
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": null
+ },
+ "run.P-09.amplitude_wobble_rms_pct": {
+  "value": 1.0986682434782074,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, m-coefficient modulus",
   "note": null
  },
  "run.P-09.c_ang": {
@@ -5087,6 +5191,14 @@
   "window": null,
   "note": "exact"
  },
+ "run.P-09.phase_residual_rms_rad": {
+  "value": 0.016235307960385574,
+  "uncertainty": null,
+  "unit": "rad",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, residual of linear phase fit",
+  "note": null
+ },
  "run.P-09.slowing_pct": {
   "value": -4.446724578916095,
   "uncertainty": null,
@@ -5102,6 +5214,30 @@
   "source": "runs/P-09/provenance.json",
   "window": null,
   "note": null
+ },
+ "run.P-09.window_agreement_max_pp": {
+  "value": 0.14022921360496987,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-09.window_agreement_min_pp": {
+  "value": 0.10051901136362051,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-09.window_gate_passes": {
+  "value": 0.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": "of 6, exact"
  },
  "run.P-10.agreement_pp": {
   "value": 0.05069687372633025,
@@ -5125,6 +5261,14 @@
   "unit": "%",
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-10.amplitude_wobble_rms_pct": {
+  "value": 3.0705503292343397,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, m-coefficient modulus",
   "note": null
  },
  "run.P-10.c_ang": {
@@ -5175,6 +5319,14 @@
   "window": null,
   "note": "exact"
  },
+ "run.P-10.phase_residual_rms_rad": {
+  "value": 0.03059121392165477,
+  "uncertainty": null,
+  "unit": "rad",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, residual of linear phase fit",
+  "note": null
+ },
  "run.P-10.slowing_pct": {
   "value": -15.71654867778327,
   "uncertainty": null,
@@ -5190,6 +5342,30 @@
   "source": "runs/P-10/provenance.json",
   "window": null,
   "note": null
+ },
+ "run.P-10.window_agreement_max_pp": {
+  "value": 0.13104062486597456,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-10.window_agreement_min_pp": {
+  "value": 0.025720370315839958,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-10.window_gate_passes": {
+  "value": 3.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": "of 6, exact"
  },
  "run.P-11.agreement_pp": {
   "value": 0.3996500579819928,
@@ -5213,6 +5389,14 @@
   "unit": "%",
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": null
+ },
+ "run.P-11.amplitude_wobble_rms_pct": {
+  "value": 17.081856257233063,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, m-coefficient modulus",
   "note": null
  },
  "run.P-11.c_ang": {
@@ -5263,6 +5447,14 @@
   "window": null,
   "note": "exact"
  },
+ "run.P-11.phase_residual_rms_rad": {
+  "value": 0.1653901905881421,
+  "uncertainty": null,
+  "unit": "rad",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, residual of linear phase fit",
+  "note": null
+ },
  "run.P-11.slowing_pct": {
   "value": -40.41744573322077,
   "uncertainty": null,
@@ -5278,6 +5470,30 @@
   "source": "runs/P-11/provenance.json",
   "window": null,
   "note": null
+ },
+ "run.P-11.window_agreement_max_pp": {
+  "value": 0.27330798336812734,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-11.window_agreement_min_pp": {
+  "value": 0.06109278004036156,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-11.window_gate_passes": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": "of 6, exact"
  },
  "run.P-17.agreement_pp": {
   "value": 0.04710672404668603,
@@ -5301,6 +5517,14 @@
   "unit": "%",
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "fit 0.00-19.94 d, 45 N slice task 'height_45N', L0, eps = 8.8044",
+  "note": null
+ },
+ "run.P-17.amplitude_wobble_rms_pct": {
+  "value": 2.974416238648282,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, m-coefficient modulus",
   "note": null
  },
  "run.P-17.c_ang": {
@@ -5351,6 +5575,14 @@
   "window": null,
   "note": "exact"
  },
+ "run.P-17.phase_residual_rms_rad": {
+  "value": 0.029533240747817966,
+  "uncertainty": null,
+  "unit": "rad",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, residual of linear phase fit",
+  "note": null
+ },
  "run.P-17.slowing_pct": {
   "value": -15.720138827462915,
   "uncertainty": null,
@@ -5366,6 +5598,30 @@
   "source": "runs/P-17/provenance.json",
   "window": null,
   "note": null
+ },
+ "run.P-17.window_agreement_max_pp": {
+  "value": 0.1330483340934876,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-17.window_agreement_min_pp": {
+  "value": 0.01750285827503184,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-17.window_gate_passes": {
+  "value": 3.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": "of 6, exact"
  },
  "run.gate_pp": {
   "value": 0.1,

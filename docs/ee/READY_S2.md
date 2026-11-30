@@ -41,7 +41,7 @@ P-11 and recorded it in their provenance.
   was stopped (P-06 not run); the rotation family had no further members. The
   disagreements are under half a percentage point of slowing, but they are
   failures against a tolerance fixed in advance and must be reported as such.
-  Cause unresolved. The leading candidate (a Legendre harmonic exciting more
+  Cause: see `docs/ee/LIMITATIONS.md` L16 (S6 fit-window analysis). Original S2 note: the leading candidate (a Legendre harmonic exciting more
   than one Hough mode, more so at large ε) is consistent with the fitted speed
   depending on latitude, but the 30° N cross-check comes from interpolated
   daily snapshots and is unreliable (it gives nonsense for P-04), so it does not

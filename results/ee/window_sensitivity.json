@@ -1,0 +1,162 @@
+{
+ "script": "scripts/ee_window_sensitivity.py",
+ "gate_pp": 0.1,
+ "runs": {
+  "P-17": {
+   "full_window_agreement_pp": 0.047106724046718895,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    0.11311855008040439,
+    0.01750285827503184,
+    0.026974420853875358,
+    0.08937568557422182,
+    0.1330483340934876,
+    0.11636583577558923
+   ],
+   "window_agreement_min_pp": 0.01750285827503184,
+   "window_agreement_max_pp": 0.1330483340934876,
+   "window_gate_passes": 3,
+   "window_count": 6,
+   "phase_residual_rms_rad": 0.029533240747817966,
+   "amplitude_wobble_rms_pct": 2.974416238648282
+  },
+  "P-10": {
+   "full_window_agreement_pp": 0.050696873726320035,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    0.10843174979625658,
+    0.025720370315839958,
+    0.03081867915030223,
+    0.08162719493517478,
+    0.13104062486597456,
+    0.10620537248637874
+   ],
+   "window_agreement_min_pp": 0.025720370315839958,
+   "window_agreement_max_pp": 0.13104062486597456,
+   "window_gate_passes": 3,
+   "window_count": 6,
+   "phase_residual_rms_rad": 0.03059121392165477,
+   "amplitude_wobble_rms_pct": 3.0705503292343397
+  },
+  "P-02": {
+   "full_window_agreement_pp": 0.16488273746401205,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    0.12761702215280124,
+    0.03057896675020544,
+    0.1544214191671287,
+    0.14715485839669284,
+    0.02122766574444057,
+    0.11801987931877278
+   ],
+   "window_agreement_min_pp": 0.02122766574444057,
+   "window_agreement_max_pp": 0.1544214191671287,
+   "window_gate_passes": 2,
+   "window_count": 6,
+   "phase_residual_rms_rad": 0.08468264062609589,
+   "amplitude_wobble_rms_pct": 8.654195916126103
+  },
+  "P-04": {
+   "full_window_agreement_pp": 0.0448459242849637,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    0.257172989353748,
+    0.5718330745184232,
+    0.7988864528492119,
+    0.7619025768215373,
+    0.4899509928669836,
+    0.1611358458291967
+   ],
+   "window_agreement_min_pp": 0.1611358458291967,
+   "window_agreement_max_pp": 0.7988864528492119,
+   "window_gate_passes": 0,
+   "window_count": 6,
+   "phase_residual_rms_rad": 0.053391417500648845,
+   "amplitude_wobble_rms_pct": 4.9699289463302865
+  },
+  "P-09": {
+   "full_window_agreement_pp": 0.08898569953725932,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    0.10051901136362051,
+    0.10997314566224592,
+    0.14022921360496987,
+    0.13733440046688195,
+    0.12202639426793827,
+    0.11822896353875834
+   ],
+   "window_agreement_min_pp": 0.10051901136362051,
+   "window_agreement_max_pp": 0.14022921360496987,
+   "window_gate_passes": 0,
+   "window_count": 6,
+   "phase_residual_rms_rad": 0.016235307960385574,
+   "amplitude_wobble_rms_pct": 1.0986682434782074
+  },
+  "P-11": {
+   "full_window_agreement_pp": 0.3996500579819937,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    0.06109278004036156,
+    0.13138831644558024,
+    0.27330798336812734,
+    0.26487781440570757,
+    0.11637041605886367,
+    0.07162741840461706
+   ],
+   "window_agreement_min_pp": 0.06109278004036156,
+   "window_agreement_max_pp": 0.27330798336812734,
+   "window_gate_passes": 2,
+   "window_count": 6,
+   "phase_residual_rms_rad": 0.1653901905881421,
+   "amplitude_wobble_rms_pct": 17.081856257233063
+  }
+ }
+}

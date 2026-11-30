@@ -20,8 +20,8 @@ and 40.4% [L:hough.slowing_max_pct], most at low degree.
 **Uncertainty.** Error bars are the standard error of the phase fit, smaller
 than the symbols (for example 1.4e-09 rad s⁻¹ [L:run.P-10.c_ang#unc] on P-10's
 speed). P-02 failed the 0.1 pp [L:run.gate_pp] Hough gate with a disagreement of
-0.165 pp [L:run.P-02.agreement_pp], and P-04 is included as a diagnostic only (its run
-family was stopped after P-02); see `docs/ee/READY_S2.md`.
+0.165 pp [L:run.P-02.agreement_pp] (**failed run, shown but not relied on**), and P-04 is included as a diagnostic only (its run
+family was stopped after P-02); see `docs/ee/READY_S2.md`. The phase-fit standard error understates the true uncertainty: refitting over shorter windows moves the agreement by about a tenth of a percentage point (`docs/ee/LIMITATIONS.md`, L16).
 **Does not show.** Any resolution-ladder error bar (none exists), any mode with
 m other than 2 in simulation, or the meridional structure of the modes.
 
@@ -37,12 +37,12 @@ predicts 30.6% [L:eps.m2n4.equiv_barotropic_slowing_pct_earth] where the
 eigenvalue gives 15.8% [L:hough.m2n4.slowing_pct]: the closed form roughly
 doubles the slowing. Diamonds are the Hough values at the ε of each run;
 squares are the simulations (P-09 at half, P-10 and P-17 at once, and P-11 at
-twice Earth's rotation rate; ε scales as Ω²). P-11 failed the Hough gate (see
-Figure 3).
+twice Earth's rotation rate; ε scales as Ω²). **P-11 failed the Hough gate** and is
+shown but not relied on (see Figure 3).
 **Source.** `results/ee/eps_sweep.json`, `results/ee/runs.json`.
 **Uncertainty.** Eigenvalues are truncation-converged; simulation error bars
 are the phase-fit standard error converted to a percentage, smaller than the
-symbols.
+symbols, and understate the fit-window uncertainty (`docs/ee/LIMITATIONS.md`, L16).
 **Does not show.** A change of mean depth H at fixed Ω (ε is varied here only
 through the sweep and through Ω), or any mode other than (2, 4).
 
@@ -66,7 +66,10 @@ computed in `src/figures/ee_figures.py` with `src/solver/evp_hough.py`
 fails the Hough gate: measured slowing 40.4% [L:run.P-11.slowing_pct] against
 40.8% [L:run.P-11.hough_slowing_pct], a disagreement of 0.40 pp
 [L:run.P-11.agreement_pp] against the 0.1 pp [L:run.gate_pp] gate; P-09 passes
-at 0.089 pp [L:run.P-09.agreement_pp].
+at 0.089 pp [L:run.P-09.agreement_pp]. **The exponent 0.659 [L:omega.loglog_slope] depends on the
+failed P-11**; from the two gate-passing runs alone it is 0.819
+[L:omega.loglog_slope_gated] (Hough 0.819 [L:omega.loglog_slope_hough_gated]). The phase-fit
+errors understate the fit-window uncertainty (`docs/ee/LIMITATIONS.md`, L16).
 **Does not show.** The cut quarter- and fourfold-rate members (P-08, P-12), or
 any check that the trend is independent of resolution. Three points do not
 establish the exponent; the exponent is a summary of these three runs, not a

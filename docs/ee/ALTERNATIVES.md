@@ -28,6 +28,15 @@ says about it.
   westward branch. 250 hPa (NCEP only) gives the same verdict
   [L:obs.250.50N.zonal.any_separable], so this explanation is not supported at
   the one other level available.
+- **The correction wind changes during the winter.** ū is a single winter mean,
+  but the mid-latitude jet varies on intraseasonal time scales; a branch that
+  is sharp in the instantaneous moving frame is smeared across several speed
+  bins in the winter-mean frame. Not tested: no time-varying correction was
+  applied. (Added in S6.)
+- **The two winters are not typical.** 2013/14 had an exceptionally persistent
+  North American ridge and 2015/16 a strong El Niño; the both-winters requirement
+  then tests regime dependence as much as the existence of a branch. With two
+  winters the analysis cannot separate the two. (Added in S6.)
 - **Daily sampling aliases fast eastward power into the westward branch.**
   Ground-relative frequencies above one cycle per two days fold. Not tested
   directly; the folded power would appear at high moving-frame speeds, away
