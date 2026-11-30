@@ -26,10 +26,10 @@ Written 2026-11-30 at the end of Stage 3.
 **No westward branch is separable** at 500 hPa near 50° N for m = 4–6 under the
 declared criterion (m = 5: separable no [L:obs.500.50N.zonal.m5.separable]), and
 none anywhere in the pack [L:obs.any_separable]. Of 78 [L:obs.member_tests]
-single-winter, single-reanalysis tests, 9 [L:obs.member_tests_above_threshold]
-exceed the threshold, and all 9 [L:obs.above_threshold_ground_stationary] sit
-at zero ground-relative frequency: they are ground-stationary patterns, which
-land at −ū after the correction by construction.
+single-winter, single-reanalysis tests, 0 [L:obs.member_tests_above_threshold]
+exceed the threshold once the ground-frame time mean is removed before the frame
+shift (revision of 2026-11-30). In the first analysis nine did, and all nine were
+ground-stationary patterns at −ū, which is what the revision removes.
 
 ## Sensitivity (amendment item 4)
 

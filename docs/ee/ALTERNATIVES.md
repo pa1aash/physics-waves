@@ -2,9 +2,10 @@
 
 The result: under the declared criterion, no westward branch is separable at any
 level, latitude or correction wind tested [L:obs.any_separable]. Of 78
-[L:obs.member_tests] single-winter, single-reanalysis tests, 9
-[L:obs.member_tests_above_threshold] exceeded the threshold, and all 9
-[L:obs.above_threshold_ground_stationary] sit at zero ground-relative frequency.
+[L:obs.member_tests] single-winter, single-reanalysis tests, 0
+[L:obs.member_tests_above_threshold] exceed the threshold once the ground-frame
+time mean is removed before the frame shift (revision of 2026-11-30; in the first
+analysis nine did, all ground-stationary, which is what that step removes).
 Each bullet is an explanation the essay must weigh, with what the evidence
 says about it.
 

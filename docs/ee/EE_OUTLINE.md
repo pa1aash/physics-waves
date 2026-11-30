@@ -44,7 +44,7 @@ word count. Presentation (D) is carried by the six figures and four tables
 - Textbook closed form overstates the slowing: 30.6% [L:eps.m2n4.equiv_barotropic_slowing_pct_earth] against 15.8% [L:hough.m2n4.slowing_pct].
 - Doppler shift: c_ground = ū + c_intrinsic; stationary wave when the two cancel.
 - Instability: Rayleigh–Kuo (necessary), Ripa (sufficient); jet curvature against beta.
-- Rayleigh–Kuo threshold for the Galewsky family: S = 0.0728 [L:stab.rk_S]; Ripa coincides, S = 0.0728 [L:stab.ripa_S].
+- Rayleigh–Kuo threshold for the Galewsky family: S = 0.0688 [L:stab.rk_S]; Ripa coincides, S = 0.0688 [L:stab.ripa_S].
 
 ## 3. Method (A, B) — 550
 
@@ -76,7 +76,7 @@ word count. Presentation (D) is carried by the six figures and four tables
 - Headline: no westward branch separable at 500 hPa near 50° N, m = 4–6: m = 5 separable: no [L:obs.500.50N.zonal.m5.separable].
 - Robust to latitude (40° N: no [L:obs.500.40N.zonal.any_separable]; 60° N: no [L:obs.500.60N.zonal.any_separable]).
 - Robust to correction wind (band-mean: no [L:obs.500.50N.band.any_separable]) and level (250 hPa: no [L:obs.250.50N.zonal.any_separable]).
-- 9 [L:obs.member_tests_above_threshold] of 78 [L:obs.member_tests] single tests pass; all 9 [L:obs.above_threshold_ground_stationary] are ground-stationary.
+- 0 [L:obs.member_tests_above_threshold] of 78 [L:obs.member_tests] single tests pass once the ground-frame mean is removed first (the nine of the first analysis were all ground-stationary).
 - Correction wind at 50° N: 13.8 m s⁻¹ [L:obs.ubar.500.50N.zonal.2013-14.era5] (ERA5, 2013/14); dataset spread at most 0.47 m s⁻¹ [L:obs.ubar.max_dataset_spread].
 - Prediction for comparison: Hough (5, 6) at 50° N, −13.7 m s⁻¹ [L:pred.50N.m5n6.c_hough]; Rossby–Haurwitz −14.2 m s⁻¹ [L:pred.50N.m5n6.c_rh].
 - Interpretation: a free m = 5 wave (−13.7 m s⁻¹ [L:pred.50N.m5n6.c_hough]) would itself be near-stationary in this wind (13.8 m s⁻¹ [L:obs.ubar.500.50N.zonal.2013-14.era5]), so stationarity cannot discriminate free from forced.
@@ -84,8 +84,8 @@ word count. Presentation (D) is carried by the six figures and four tables
 
 ## 6. Results III — jet instability, compressed (B, C) — 400
 
-- Instability permitted from S = 0.0728 [L:stab.rk_S]; growth begins only at S = 0.159 [L:stab.onset_S] (± 0.010 [L:stab.onset_S#unc]).
-- Permitted-but-quiet band of width 0.087 [L:stab.permitted_band_width]: necessary is not sufficient.
+- Instability permitted from S = 0.0688 [L:stab.rk_S]; growth begins only at S = 0.159 [L:stab.onset_S] (± 0.010 [L:stab.onset_S#unc]).
+- Permitted-but-quiet band of width 0.091 [L:stab.permitted_band_width]: necessary is not sufficient.
 - Galewsky jet: fastest m = 6 in the EVP [L:stab.galewsky.m_star_evp] and in the integration [L:run.I-00.m_star_fit].
 - EVP rate 2.07e-05 s⁻¹ [L:stab.galewsky.sigma_m6_evp]; e-folding 0.56 d [L:stab.galewsky.efold_days_m6_evp].
 - Integrated rate 1.44e-05 s⁻¹ [L:run.I-00.sigma_m6] ± 1.3e-06 s⁻¹ [L:run.I-00.sigma_m6#unc]; EVP higher by 43.8% [L:stab.galewsky.nd_excess_pct_m6].
@@ -105,6 +105,6 @@ word count. Presentation (D) is carried by the six figures and four tables
 ## 8. Conclusion (A, C) — 200
 
 - Waves: the beta effect, with the free-surface correction, accounts for the simulated propagation of a Hough mode to within 0.003 pp [L:run.P-11-H.agreement_pp] at every rotation rate tried and in every fit window; a released Legendre harmonic agrees to a few tenths of a percentage point, the remainder being a beat with a second Rossby mode that the theory itself predicts (L16).
-- Instability: beta sets the threshold S = 0.0728 [L:stab.rk_S]; growth needs more shear, S = 0.159 [L:stab.onset_S].
+- Instability: beta sets the threshold S = 0.0688 [L:stab.rk_S]; growth needs more shear, S = 0.159 [L:stab.onset_S].
 - Observation: no separable westward branch [L:obs.any_separable]; the test is answered in the negative at the levels tried.
 - [OPERATOR: reflection] (final evaluation of the question)

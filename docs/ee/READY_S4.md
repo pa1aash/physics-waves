@@ -33,20 +33,18 @@ is not shown):
 ## The most fragile result in the pack
 
 **The baseline reanalysis verdict, "no separable westward branch at 500 hPa,
-50° N".** At m = 5 the 2013/14 winter passes the declared criterion in both
-reanalyses (peak-to-background 10.3
-[L:obs.member.era5.2013-14.500.50N.zonal.m5.peak_to_background] in ERA5 and
-9.69 [L:obs.member.ncep.2013-14.500.50N.zonal.m5.peak_to_background] in NCEP,
-against a threshold of 6.71 [L:obs.peak_threshold_50N]); the 2015/16 winter does
-not (4.45 [L:obs.member.era5.2015-16.500.50N.zonal.m5.peak_to_background] and
-3.34 [L:obs.member.ncep.2015-16.500.50N.zonal.m5.peak_to_background]). The
-"not separable" verdict therefore rests on the declared requirement that a
-branch appear in both winters. With one winter fewer, or a slightly lower
-threshold, the headline flips. What does **not** flip is the interpretation:
-the 2013/14 peaks are ground-stationary, so even a "separable" verdict would
-not be a travelling westward branch distinct from the stationary pattern
-(`docs/ee/ALTERNATIVES.md`). The essay should state the verdict together with
-this dependence, not as a bare negative.
+50° N".** Revised 2026-11-30. With the ground-frame time mean removed before
+the frame shift, no m = 5 member at 50° N reaches the threshold of 6.71
+[L:obs.peak_threshold_50N]: the peak-to-background ratios are 1.71
+[L:obs.member.era5.2013-14.500.50N.zonal.m5.peak_to_background] and 2.68
+[L:obs.member.ncep.2013-14.500.50N.zonal.m5.peak_to_background] for 2013/14 and
+3.40 [L:obs.member.era5.2015-16.500.50N.zonal.m5.peak_to_background] and 3.34
+[L:obs.member.ncep.2015-16.500.50N.zonal.m5.peak_to_background] for 2015/16.
+The first analysis passed 2013/14 in both reanalyses, but those peaks were the
+ground-stationary pattern at −ū, which the revision removes. The verdict is
+therefore no longer one winter away from flipping; its remaining dependence is
+the cost of the revision: a free wave held exactly still by the wind is removed
+with the stationary pattern (`docs/ee/ALTERNATIVES.md`).
 
 Runner-up: the growth onset S = 0.159 [L:stab.onset_S], uncertain by ±0.010
 [L:stab.onset_S#unc] because the resolved-growth verdict is not monotone in S

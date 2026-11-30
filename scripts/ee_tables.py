@@ -134,11 +134,21 @@ def reanalysis():
     for key in sorted(
         k
         for k in LEDGER
-        if k.startswith("obs.") and not k.startswith("obs.member.") and k.endswith(".separable")
+        if k.startswith("obs.")
+        and not k.startswith(("obs.member.", "obs.target."))
+        and k.endswith(".separable")
     ):
         rows.append(_row(f"separable: {key[4:-10]}".replace(".", " "), key))
         ck = key.replace(".separable", ".c_intrinsic")
         rows.append(_row(f"moving-frame peak speed: {key[4:-10]}".replace(".", " "), ck))
+    rows += [
+        _row("targeted test: any case detected in every winter", "obs.target.any_separable"),
+        _row("targeted test: member detections", "obs.target.member_detections"),
+        _row(
+            "targeted test: false-positive rate, white noise", "obs.target.false_positive_white_pct"
+        ),
+        _row("targeted test: false-positive rate, red noise", "obs.target.false_positive_red_pct"),
+    ]
     for key in sorted(
         k for k in LEDGER if k.startswith("obs.ubar.500.50N.zonal") and not k.endswith("ncep")
     ):

@@ -1,10 +1,10 @@
 quantity,ledger_key,value,uncertainty,unit,window
-Rayleigh-Kuo threshold S,stab.rk_S,0.0728297,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12"
-Ripa threshold S,stab.ripa_S,0.0728297,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12"
+Rayleigh-Kuo threshold S,stab.rk_S,0.0687676,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12"
+Ripa threshold S,stab.ripa_S,0.0687676,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12"
 growth onset S (bisected),stab.onset_S,0.159473,0.01,1,"nondivergent modal EVP, truncation 240/480, m = 1-12; bisection bracket [0.1576, 0.1613]"
 first growing sweep point S,stab.onset_first_growing_S,0.145,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12"
 last non-growing sweep point S,stab.onset_last_quiet_S,0.165,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12"
-permitted-but-quiet band width,stab.permitted_band_width,0.0866429,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12"
+permitted-but-quiet band width,stab.permitted_band_width,0.090705,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12"
 smallest Ripa criticality margin,stab.ripa_margin,7.8287,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12"
 Galewsky fastest m (EVP),stab.galewsky.m_star_evp,6,,1,"nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)"
 Galewsky fastest m (I-00 fit),run.I-00.m_star_fit,6,,1,"eddy enstrophy, fit 2.50-5.00 d, I-00 L1"

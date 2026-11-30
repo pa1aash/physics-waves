@@ -4,9 +4,9 @@ quantity,ledger_key,value,uncertainty,unit,window,dominant_quantified_source,unq
 "Simulated angular speed, (2,4)",run.P-10.c_ang,-6.14595e-06,1.40249e-09,rad s^-1,"fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",phase-fit standard error,resolution ladder; hyperdiffusion; timestep
 "Hough slowing, (2,4), Earth",hough.m2n4.slowing_pct,-15.7673,,%,"eps = 8.8044, Legendre truncation 60","none: eigenvalue, truncation-converged",mean depth H = 10 km (sets eps)
 Rotation-scaling exponent,omega.loglog_slope,0.659292,,1,"P-09, P-10, P-11 (0.5, 1, 2 Omega_0), (m, n) = (2, 4), L1",three points only,resolution; hyperdiffusion
-Rayleigh-Kuo threshold,stab.rk_S,0.0728297,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12",none: closed form,jet-family shape
+Rayleigh-Kuo threshold,stab.rk_S,0.0687676,,1,"nondivergent modal EVP, truncation 240/480, m = 1-12",none: closed form,jet-family shape
 Growth onset S,stab.onset_S,0.159473,0.01,1,"nondivergent modal EVP, truncation 240/480, m = 1-12; bisection bracket [0.1576, 0.1613]",non-monotone resolved-growth verdict near onset,divergence (L1); truncation
 I-00 growth rate m=6,run.I-00.sigma_m6,1.44251e-05,1.25238e-06,s^-1,"eddy enstrophy, fit 2.50-5.00 d, I-00 L1",fit-window choice (window-trim range),resolution; perturbation; hyperdiffusion
 EVP growth rate m=6,stab.galewsky.sigma_m6_evp,2.07484e-05,,s^-1,"nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",none quoted; truncation 240/480,nondivergent formulation bias (L1)
-"Moving-frame peak speed m=5, 50N, 500 hPa",obs.500.50N.zonal.m5.c_intrinsic,-11.7156,3.69436,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind",winter and reanalysis spread; one frequency bin,vertical and meridional shear of the wind
+"Moving-frame peak speed m=5, 50N, 500 hPa",obs.500.50N.zonal.m5.c_intrinsic,-7.55846,4.15935,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind",winter and reanalysis spread; one frequency bin,vertical and meridional shear of the wind
 Correction wind spread,obs.ubar.max_dataset_spread,0.470564,,m s^-1,,ERA5 minus NCEP,ERA5 from monthly means

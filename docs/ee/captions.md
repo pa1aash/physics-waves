@@ -91,7 +91,7 @@ power law.
 **Shows.** The fastest nondivergent modal growth rate of the Galewsky jet
 family against the shear parameter S (the jet's peak speed over 80 m s⁻¹),
 on 32 [L:stab.ladder_points] values of S. The dashed line is where the
-potential-vorticity gradient first changes sign, S = 0.0728 [L:stab.rk_S]
+potential-vorticity gradient first changes sign, S = 0.0688 [L:stab.rk_S]
 (Rayleigh–Kuo; Ripa's sufficient condition coincides with it here). The dotted
 line is the bisected onset of resolved growth, S = 0.159 [L:stab.onset_S].
 Between them, instability is permitted but no normal mode grows. The diamond is
@@ -132,9 +132,9 @@ with the zonal-mean wind, against intrinsic phase speed, for m = 4, 5 and 6
 and 2015/16 (orange). Vertical lines: −ū (a ground-stationary pattern), and the
 Rossby–Haurwitz and Hough intrinsic speeds of the gravest mid-latitude mode
 n = m + 1. Under the declared criterion no westward branch is separable
-[L:obs.500.50N.zonal.m5.separable]; the strongest peaks sit at −ū, i.e. at zero
-ground frequency, which is where all 9 [L:obs.above_threshold_ground_stationary]
-above-threshold tests in the pack lie.
+[L:obs.500.50N.zonal.m5.separable], and with the ground-frame time mean
+removed before the frame shift 0 [L:obs.above_threshold_ground_stationary]
+above-threshold tests in the pack are ground-stationary.
 **Source.** ERA5 (Hersbach et al. 2020) and NCEP/NCAR Reanalysis 1 (Kalnay et
 al. 1996), `data/external/`; `src/analysis/process_reanalysis.py`.
 **Uncertainty.** One frequency bin corresponds to 0.66 m s⁻¹

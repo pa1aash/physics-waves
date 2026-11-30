@@ -1,52 +1,56 @@
 quantity,ledger_key,value,uncertainty,unit,window
 any separable westward branch,obs.any_separable,no,,bool,"all levels, latitudes, winds"
 single-winter single-dataset tests,obs.member_tests,78,,count,
-tests above threshold,obs.member_tests_above_threshold,9,,count,
-above-threshold tests that are ground-stationary,obs.above_threshold_ground_stationary,9,,count,
+tests above threshold,obs.member_tests_above_threshold,0,,count,
+above-threshold tests that are ground-stationary,obs.above_threshold_ground_stationary,0,,count,
 "speed resolution at m=5, 50N",obs.speed_resolution_50N_m5,0.661826,,m s^-1,90-day record
 largest ERA5-NCEP correction-wind difference,obs.ubar.max_dataset_spread,0.470564,,m s^-1,
 separable: 250 50N zonal m4,obs.250.50N.zonal.m4.separable,no,,bool,"DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind"
-moving-frame peak speed: 250 50N zonal m4,obs.250.50N.zonal.m4.c_intrinsic,-22.1028,0.545535,m s^-1,"DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind"
+moving-frame peak speed: 250 50N zonal m4,obs.250.50N.zonal.m4.c_intrinsic,-19.3321,0.481244,m s^-1,"DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind"
 separable: 250 50N zonal m5,obs.250.50N.zonal.m5.separable,no,,bool,"DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind"
-moving-frame peak speed: 250 50N zonal m5,obs.250.50N.zonal.m5.c_intrinsic,-21.8165,0.3979,m s^-1,"DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind"
+moving-frame peak speed: 250 50N zonal m5,obs.250.50N.zonal.m5.c_intrinsic,-13.993,0.760001,m s^-1,"DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind"
 separable: 250 50N zonal m6,obs.250.50N.zonal.m6.separable,no,,bool,"DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind"
-moving-frame peak speed: 250 50N zonal m6,obs.250.50N.zonal.m6.c_intrinsic,-14.074,1.47918,m s^-1,"DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind"
+moving-frame peak speed: 250 50N zonal m6,obs.250.50N.zonal.m6.c_intrinsic,-14.074,1.47917,m s^-1,"DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind"
 separable: 500 40N band m4,obs.500.40N.band.m4.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind"
-moving-frame peak speed: 500 40N band m4,obs.500.40N.band.m4.c_intrinsic,-17.6619,1.49983,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind"
+moving-frame peak speed: 500 40N band m4,obs.500.40N.band.m4.c_intrinsic,-16.3412,3.22509,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind"
 separable: 500 40N band m5,obs.500.40N.band.m5.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind"
-moving-frame peak speed: 500 40N band m5,obs.500.40N.band.m5.c_intrinsic,-17.2524,0.789405,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind"
+moving-frame peak speed: 500 40N band m5,obs.500.40N.band.m5.c_intrinsic,-11.7684,2.24081,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind"
 separable: 500 40N band m6,obs.500.40N.band.m6.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind"
-moving-frame peak speed: 500 40N band m6,obs.500.40N.band.m6.c_intrinsic,-7.48392,3.93708,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind"
+moving-frame peak speed: 500 40N band m6,obs.500.40N.band.m6.c_intrinsic,-7.48393,3.93707,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind"
 separable: 500 40N zonal m4,obs.500.40N.zonal.m4.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind"
-moving-frame peak speed: 500 40N zonal m4,obs.500.40N.zonal.m4.c_intrinsic,-19.094,1.71796,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind"
+moving-frame peak speed: 500 40N zonal m4,obs.500.40N.zonal.m4.c_intrinsic,-17.8427,3.45657,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind"
 separable: 500 40N zonal m5,obs.500.40N.zonal.m5.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind"
-moving-frame peak speed: 500 40N zonal m5,obs.500.40N.zonal.m5.c_intrinsic,-18.7059,1.02781,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind"
+moving-frame peak speed: 500 40N zonal m5,obs.500.40N.zonal.m5.c_intrinsic,-13.2093,2.21183,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind"
 separable: 500 40N zonal m6,obs.500.40N.zonal.m6.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind"
-moving-frame peak speed: 500 40N zonal m6,obs.500.40N.zonal.m6.c_intrinsic,-9.61732,5.2361,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind"
+moving-frame peak speed: 500 40N zonal m6,obs.500.40N.zonal.m6.c_intrinsic,-9.61731,5.23609,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind"
 separable: 500 50N band m4,obs.500.50N.band.m4.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind"
-moving-frame peak speed: 500 50N band m4,obs.500.50N.band.m4.c_intrinsic,-13.7169,0.76412,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind"
+moving-frame peak speed: 500 50N band m4,obs.500.50N.band.m4.c_intrinsic,-11.0677,0.672615,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind"
 separable: 500 50N band m5,obs.500.50N.band.m5.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind"
-moving-frame peak speed: 500 50N band m5,obs.500.50N.band.m5.c_intrinsic,-11.7502,3.59434,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind"
+moving-frame peak speed: 500 50N band m5,obs.500.50N.band.m5.c_intrinsic,-5.52725,0.956684,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind"
 separable: 500 50N band m6,obs.500.50N.band.m6.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind"
-moving-frame peak speed: 500 50N band m6,obs.500.50N.band.m6.c_intrinsic,-5.89447,1.69677,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind"
+moving-frame peak speed: 500 50N band m6,obs.500.50N.band.m6.c_intrinsic,-5.89448,1.69676,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind"
 separable: 500 50N zonal m4,obs.500.50N.zonal.m4.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind"
-moving-frame peak speed: 500 50N zonal m4,obs.500.50N.zonal.m4.c_intrinsic,-13.6556,0.654793,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind"
+moving-frame peak speed: 500 50N zonal m4,obs.500.50N.zonal.m4.c_intrinsic,-11.0441,0.576252,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind"
 separable: 500 50N zonal m5,obs.500.50N.zonal.m5.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind"
-moving-frame peak speed: 500 50N zonal m5,obs.500.50N.zonal.m5.c_intrinsic,-11.7156,3.69436,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind"
+moving-frame peak speed: 500 50N zonal m5,obs.500.50N.zonal.m5.c_intrinsic,-7.55846,4.15935,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind"
 separable: 500 50N zonal m6,obs.500.50N.zonal.m6.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind"
-moving-frame peak speed: 500 50N zonal m6,obs.500.50N.zonal.m6.c_intrinsic,-5.82196,1.53313,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind"
+moving-frame peak speed: 500 50N zonal m6,obs.500.50N.zonal.m6.c_intrinsic,-5.82194,1.53312,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind"
 separable: 500 60N band m4,obs.500.60N.band.m4.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind"
-moving-frame peak speed: 500 60N band m4,obs.500.60N.band.m4.c_intrinsic,-6.71912,1.04003,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind"
+moving-frame peak speed: 500 60N band m4,obs.500.60N.band.m4.c_intrinsic,-6.34342,1.87069,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind"
 separable: 500 60N band m5,obs.500.60N.band.m5.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind"
-moving-frame peak speed: 500 60N band m5,obs.500.60N.band.m5.c_intrinsic,-6.93496,0.363259,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind"
+moving-frame peak speed: 500 60N band m5,obs.500.60N.band.m5.c_intrinsic,-4.74772,1.49579,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind"
 separable: 500 60N band m6,obs.500.60N.band.m6.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind"
-moving-frame peak speed: 500 60N band m6,obs.500.60N.band.m6.c_intrinsic,-4.0552,3.15285,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind"
+moving-frame peak speed: 500 60N band m6,obs.500.60N.band.m6.c_intrinsic,-2.42502,1.54265,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind"
 separable: 500 60N zonal m4,obs.500.60N.zonal.m4.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind"
-moving-frame peak speed: 500 60N zonal m4,obs.500.60N.zonal.m4.c_intrinsic,-4.75382,0.996885,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind"
+moving-frame peak speed: 500 60N zonal m4,obs.500.60N.zonal.m4.c_intrinsic,-4.38661,1.94481,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind"
 separable: 500 60N zonal m5,obs.500.60N.zonal.m5.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind"
-moving-frame peak speed: 500 60N zonal m5,obs.500.60N.zonal.m5.c_intrinsic,-4.97948,0.289298,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind"
+moving-frame peak speed: 500 60N zonal m5,obs.500.60N.zonal.m5.c_intrinsic,-2.80682,1.4465,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind"
 separable: 500 60N zonal m6,obs.500.60N.zonal.m6.separable,no,,bool,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind"
-moving-frame peak speed: 500 60N zonal m6,obs.500.60N.zonal.m6.c_intrinsic,-2.86204,2.28364,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind"
+moving-frame peak speed: 500 60N zonal m6,obs.500.60N.zonal.m6.c_intrinsic,-1.23873,0.682134,m s^-1,"DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind"
+targeted test: any case detected in every winter,obs.target.any_separable,no,,bool,
+targeted test: member detections,obs.target.member_detections,1,,count,
+"targeted test: false-positive rate, white noise",obs.target.false_positive_white_pct,3.36667,0.329308,%,3000 white-noise tests (1000 records x m = 4-6)
+"targeted test: false-positive rate, red noise",obs.target.false_positive_red_pct,5.06667,0.400415,%,3000 red-noise (lag-1 0.7) tests (1000 records x m = 4-6)
 correction wind 500 50N zonal 2013-14 era5,obs.ubar.500.50N.zonal.2013-14.era5,13.79,,m s^-1,
 correction wind 500 50N zonal 2015-16 era5,obs.ubar.500.50N.zonal.2015-16.era5,13.4457,,m s^-1,
 prediction 50N m4n4 c_hough,pred.50N.m4n4.c_hough,-29.1655,,m s^-1,eps = 8.8044

@@ -345,6 +345,7 @@ def reanalysis_entries(ledger: dict) -> None:
     members = 0
     above = 0
     above_gs = 0
+    target_hits = 0
     for c in d["cases"]:
         for m, b in c["branches"].items():
             br = pr.BranchResult(**b)
@@ -358,6 +359,8 @@ def reanalysis_entries(ledger: dict) -> None:
             ledger[f"{mk}.peak_to_background"] = _entry(br.peak_to_background, "1", src, mwin)
             ledger[f"{mk}.separable"] = _entry(br.separable, "bool", src, mwin)
             ledger[f"{mk}.ground_stationary"] = _entry(br.ground_stationary, "bool", src, mwin)
+            ledger[f"{mk}.target_detected"] = _entry(br.target_detected, "bool", src, mwin)
+            target_hits += br.target_detected
             if br.separable:
                 above += 1
                 above_gs += br.ground_stationary
@@ -389,6 +392,45 @@ def reanalysis_entries(ledger: dict) -> None:
         "1000 records x m = 4-6, white and red noise",
         note="declared bound; measured 3.9% (white) and 4.7% (red) on 3000 trials",
     )
+    crit = d.get("criterion", {})
+    ledger["obs.ground_mean_removed_first"] = _entry(
+        bool(crit.get("ground_mean_removed_before_shift", False)),
+        "bool",
+        src,
+        note="time mean at each longitude removed in the ground frame before the frame shift",
+    )
+    ledger["obs.target.half_width_bins"] = _entry(
+        crit.get("target_half_width_bins", float("nan")), "count", src, note="exact"
+    )
+    ledger["obs.target.member_detections"] = _entry(target_hits, "count", src, note="exact")
+    noise = _load("target_noise.json")
+    if noise is not None:
+        nsrc = "scripts/ee_target_noise.py -> results/ee/target_noise.json"
+        for kind, label in (("white", "white-noise"), ("red", "red-noise (lag-1 0.7)")):
+            row = noise[kind]
+            ledger[f"obs.target.false_positive_{kind}_pct"] = _entry(
+                row["rate_pct"],
+                "%",
+                nsrc,
+                f"{row['tests']} {label} tests ({row['records']} records x m = 4-6)",
+                uncertainty=row["binomial_se_pct"],
+                note=(
+                    f"measured, seed {noise['seed']}; "
+                    f"declared bound {noise['declared_bound_pct']:.0f} %"
+                ),
+            )
+    target_sep = {}
+    for (lev, lat, wind, m), items in groups.items():
+        target_sep[(lev, lat, wind, m)] = len(items) > 1 and all(
+            br.target_detected for _, br in items
+        )
+        ledger[f"obs.target.{lev}.{int(lat)}N.{wind}.m{m}.separable"] = _entry(
+            target_sep[(lev, lat, wind, m)],
+            "bool",
+            src,
+            note="detected by the targeted test in every winter and reanalysis",
+        )
+    ledger["obs.target.any_separable"] = _entry(any(target_sep.values()), "bool", src)
     any_sep = defaultdict(bool)
     for (lev, lat, wind, m), items in groups.items():
         verdict = pr.separable_across([br for _, br in items])
