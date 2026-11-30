@@ -3,7 +3,8 @@
 # Validates against configs/_schema.yaml.
 run_id: P-02-H
 campaign: phase_speed
-description: Wavenumber dependence — single Rossby-Haurwitz mode, degree n=3. Hough-eigenvector initial condition.
+description: Wavenumber dependence — single Rossby-Haurwitz mode, degree n=3. Hough-eigenvector
+  initial condition.
 resolution: L1
 initial_condition: single_harmonic
 physical:

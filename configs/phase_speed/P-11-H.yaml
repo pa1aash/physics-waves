@@ -3,7 +3,8 @@
 # Validates against configs/_schema.yaml.
 run_id: P-11-H
 campaign: phase_speed
-description: Rotation dependence — degree n=4, Omega=2.0 Omega0. Hough-eigenvector initial condition.
+description: Rotation dependence — degree n=4, Omega=2.0 Omega0. Hough-eigenvector initial
+  condition.
 resolution: L1
 initial_condition: single_harmonic
 physical:
