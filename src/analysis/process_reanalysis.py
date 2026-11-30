@@ -45,6 +45,26 @@ added after the first decomposition of real data showed that every
 above-threshold peak was of this kind; it does not change the declared
 criterion, and it is reported as post hoc.
 
+**Revision (second analysis).** Two changes were made after the first
+decomposition, and both are recorded here so the first result can be told apart
+from the second:
+
+1. The time mean at each longitude is removed **in the ground frame, before the
+   frame shift** (:func:`remove_ground_mean`). In the first analysis the mean was
+   removed after the shift, so the winter-mean stationary pattern (forced and
+   free alike) stayed in the spectrum at ``-u_bar`` and supplied every
+   above-threshold peak. Removing it first means a peak can only come from a
+   pattern that moves relative to the ground. The cost is stated plainly: a free
+   wave that is exactly ground-stationary for the whole winter is removed too,
+   and no single-level spectral method can separate it from a forced wave.
+2. A **targeted test** of the prediction is added beside the search for the
+   largest peak. At each m the westward moving-frame power is examined only in
+   the bins within ``TARGET_HALF_WIDTH_BINS`` of the frequency the Hough
+   eigenvalue predicts for the gravest mid-latitude mode ``(m, m + 1)``, and the
+   threshold is set on the maximum over that small window with the same 95 %
+   rule (:func:`peak_threshold`). Its false-positive rate on white and red noise
+   is measured in ``tests/test_process_reanalysis.py``.
+
 **What is still reported when a branch is not separable.** The power-weighted
 mean westward moving-frame frequency in the band where Rossby-Haurwitz predicts
 the wave, and the west/east power ratio, so the reader can see how close the
@@ -78,6 +98,7 @@ CONFIDENCE = 0.95
 AGREEMENT_BINS = 2
 MIN_FREQUENCY_BINS = 2
 BAND_HALF_WIDTH_DEG = 10.0
+TARGET_HALF_WIDTH_BINS = 2
 
 
 # --------------------------------------------------------------------------- #
@@ -179,6 +200,16 @@ def zonal_mean_wind(
 # --------------------------------------------------------------------------- #
 
 
+def remove_ground_mean(field: np.ndarray) -> np.ndarray:
+    """Subtract the time mean at each longitude, in the ground frame.
+
+    This removes the winter-mean stationary pattern before the frame shift, so
+    that it cannot reappear in the moving frame at ``-u_bar``.
+    """
+    data = np.asarray(field, dtype=float)
+    return data - data.mean(axis=0, keepdims=True)
+
+
 def doppler_to_moving_frame(field: np.ndarray, time_s: np.ndarray, ubar: float, latitude: float):
     """Re-express ``Z(lambda, t)`` in the frame drifting east at ``u_bar``.
 
@@ -239,13 +270,22 @@ class BranchResult:
     ubar_m_s: float
     c_ground_m_s: float
     ground_stationary: bool
+    target_frequency_rad_s: float = float("nan")
+    target_peak_to_background: float = float("nan")
+    target_threshold: float = float("nan")
+    target_detected: bool = False
+    target_bins: int = 0
 
     def as_dict(self) -> dict:
         return dict(self.__dict__)
 
 
 def westward_branch(
-    decomposition: dict, m: int, latitude: float, ubar: float = 0.0
+    decomposition: dict,
+    m: int,
+    latitude: float,
+    ubar: float = 0.0,
+    predicted_c_ang: float | None = None,
 ) -> BranchResult:
     """Detect the westward branch at one wavenumber, per the declared criterion."""
     west = decomposition["westward"][m]
@@ -285,6 +325,17 @@ def westward_branch(
     # speed is then -u_bar by construction, and it cannot be told apart from a
     # forced stationary wave by this analysis.
     ground_stationary = bool(abs(m * (alpha + c_ang)) <= dw)
+    # Targeted test of the prediction: the largest ratio within a few bins of the
+    # predicted moving-frame frequency, against the threshold for that window.
+    t_freq, t_ratio, t_thr, t_det, t_bins = float("nan"), float("nan"), float("nan"), False, 0
+    if predicted_c_ang is not None:
+        t_freq = m * abs(predicted_c_ang)
+        window = usable & (np.abs(freqs - t_freq) <= TARGET_HALF_WIDTH_BINS * dw + 1e-12 * dw)
+        t_bins = int(window.sum())
+        if t_bins:
+            t_ratio = float(np.max(ratio[window]))
+            t_thr = peak_threshold(t_bins)
+            t_det = bool(t_ratio >= t_thr)
     return BranchResult(
         m=m,
         peak_frequency_rad_s=omega,
@@ -298,14 +349,33 @@ def westward_branch(
         ubar_m_s=float(ubar),
         c_ground_m_s=float(ubar + c_ang * A_EARTH * np.cos(np.deg2rad(latitude))),
         ground_stationary=ground_stationary,
+        target_frequency_rad_s=t_freq,
+        target_peak_to_background=t_ratio,
+        target_threshold=t_thr,
+        target_detected=t_det,
+        target_bins=t_bins,
     )
 
 
-def analyse(field, time_s, ubar: float, latitude: float, wavenumbers=WAVENUMBERS) -> dict:
-    """Doppler-shift, decompose, and test each wavenumber. Pure function of arrays."""
-    moving = doppler_to_moving_frame(field, time_s, ubar, latitude)
+def analyse(
+    field,
+    time_s,
+    ubar: float,
+    latitude: float,
+    wavenumbers=WAVENUMBERS,
+    predicted: dict | None = None,
+    ground_mean_removed: bool = True,
+) -> dict:
+    """Remove the ground-frame mean, Doppler-shift, decompose and test each wavenumber.
+
+    ``predicted`` maps ``m`` to the predicted intrinsic angular phase speed (rad/s)
+    for the targeted test. Pure function of arrays.
+    """
+    data = remove_ground_mean(field) if ground_mean_removed else np.asarray(field, dtype=float)
+    moving = doppler_to_moving_frame(data, time_s, ubar, latitude)
     dec = hayashi_decompose(moving, time_s)
-    return {m: westward_branch(dec, m, latitude, ubar) for m in wavenumbers}
+    predicted = predicted or {}
+    return {m: westward_branch(dec, m, latitude, ubar, predicted.get(m)) for m in wavenumbers}
 
 
 def synthetic_advected_field(

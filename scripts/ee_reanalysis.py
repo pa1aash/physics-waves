@@ -30,10 +30,20 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results" / "ee" / "reanalysis.json"
 
 
+HOUGH = ROOT / "results" / "ee" / "hough_dispersion.json"
+
+
+def predicted_speeds() -> dict:
+    """Hough angular phase speed of the gravest mid-latitude mode (m, m + 1)."""
+    rows = json.loads(HOUGH.read_text())["rows"]
+    table = {(r["m"], r["n"]): r["c_ang_hough_rad_s"] for r in rows}
+    return {m: table[(m, m + 1)] for m in pr.WAVENUMBERS}
+
+
 def one_case(dataset, season, level, latitude, wind_mode):
     time_s, _, z = pr.load_height(dataset, season, level, latitude)
     ubar = pr.zonal_mean_wind(dataset, season, level, latitude, wind_mode)
-    branches = pr.analyse(z, time_s, ubar, latitude)
+    branches = pr.analyse(z, time_s, ubar, latitude, predicted=predicted_speeds())
     return {
         "dataset": dataset,
         "season": season,
@@ -64,6 +74,9 @@ def main() -> int:
             "min_frequency_bins": pr.MIN_FREQUENCY_BINS,
             "agreement_bins": pr.AGREEMENT_BINS,
             "wavenumbers": list(pr.WAVENUMBERS),
+            "ground_mean_removed_before_shift": True,
+            "target_half_width_bins": pr.TARGET_HALF_WIDTH_BINS,
+            "target_mode": "Hough (m, m + 1)",
         },
         "cases": cases,
         "wall_seconds": round(time.time() - start, 2),
