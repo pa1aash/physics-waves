@@ -1,0 +1,118 @@
+{
+  "run_id": "P-09",
+  "campaign": "phase_speed",
+  "description": "Rotation dependence \u2014 degree n=4, Omega=0.5 Omega0.",
+  "started_utc": "2026-11-30T10:17:04+00:00",
+  "config": {
+    "run_id": "P-09",
+    "campaign": "phase_speed",
+    "description": "Rotation dependence \u2014 degree n=4, Omega=0.5 Omega0.",
+    "resolution": "L1",
+    "initial_condition": "single_harmonic",
+    "physical": {
+      "R": 6371220.0,
+      "Omega": 3.646e-05,
+      "g": 9.80616,
+      "H": 10000.0
+    },
+    "numerics": {
+      "timestepper": "RK222",
+      "dt": 600.0,
+      "dealias": 1.5,
+      "hyperdiffusion_order": 4,
+      "hyperdiffusion_coefficient": 3964110000000000.0,
+      "stop_sim_time": 1728000.0
+    },
+    "outputs": {
+      "snapshot_cadence": 86400.0,
+      "slice_cadence": 3600.0,
+      "spectra_cadence": 3600.0,
+      "write_full_fields": false
+    },
+    "initial_condition_params": {
+      "degree_n": 4,
+      "order_m": 2,
+      "amplitude": 1.0,
+      "omega_multiplier": 0.5
+    },
+    "notes": "Rotation-rate sweep at fixed mode; measures c and c_ang."
+  },
+  "config_path": "configs/phase_speed/P-09.yaml",
+  "config_sha256": "12ce2e1362cf26546b4dd399ee0591cb3efcb2c4e824cce21e9f7198cd7d8e63",
+  "git": {
+    "commit": "7a7d4733650cf6d901daeeaadf9b9c8219c2e130",
+    "branch": "main",
+    "dirty": true,
+    "dirty_paths": [
+      "M  scripts/audit.sh",
+      " M scripts/ee_runs.py",
+      "AM scripts/ledger_trace.py",
+      "MM src/analysis/aggregate_results.py",
+      "A  src/figures/ee_figures.py",
+      "?? results/",
+      "?? runs/P-02/",
+      "?? runs/P-04/",
+      "?? runs/P-10/"
+    ]
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "hostname": "Palaashs-MacBook-Air.local",
+    "dedalus": "3.0.5",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "mpi_size": 1,
+    "omp_num_threads": "1"
+  },
+  "resolution_shape": [
+    256,
+    128
+  ],
+  "units": {
+    "meter": 1.5695581066106648e-07,
+    "hour": 1.0
+  },
+  "initial_condition_metadata": {
+    "kind": "shallow_water",
+    "mean_depth_m": 10000.0,
+    "steady": false,
+    "degree_n": 4,
+    "order_m": 2,
+    "sectoral": false,
+    "amplitude_m_s": 1.0,
+    "predicted_angular_phase_speed_rad_s": -3.646e-06,
+    "predicted_equatorial_phase_speed_m_s": -23.22946812,
+    "lambs_parameter": 2.20109885679245,
+    "westward_period_s": 861654.5950602834,
+    "initial_condition": "single_harmonic"
+  },
+  "warnings": [],
+  "cadence_floor_applied": [],
+  "outcome": {
+    "status": "completed",
+    "error": null,
+    "iterations": 2880,
+    "final_sim_time_s": 1728000.0000000705,
+    "wall_seconds": 304.401,
+    "finished_utc": "2026-11-30T10:22:09+00:00"
+  },
+  "outputs": [
+    {
+      "path": "slices/slices_s1.h5",
+      "bytes": 3082096,
+      "sha256": "073c4b9e555a5737b3b15a199910c2c99e3dac850e66d1f1cbf6203c8006fc8b"
+    },
+    {
+      "path": "snapshots/snapshots_s1.h5",
+      "bytes": 15921320,
+      "sha256": "c955fc546d54c1d6568cc4399ed52da20a280c653bfb57dded99366a699af829"
+    },
+    {
+      "path": "spectra/spectra_s1.h5",
+      "bytes": 192104,
+      "sha256": "a76805a0c7ceb0afd4ebf4c6dd72d9fb7b0a9fb3941c60c5acd2b81b35cc2dc7"
+    }
+  ]
+}

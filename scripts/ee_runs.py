@@ -55,6 +55,15 @@ def phase_run(run_id: str) -> dict:
     amp = np.abs(coef[:, comparison.wavenumber_m])
     raw = json.loads((ROOT / "runs" / run_id / "provenance.json").read_text())
     out = comparison.as_dict()
+    # Diagnostic only, not part of the gate: the same fit on a second circle. A
+    # single Hough mode has one angular speed at every latitude; a measured speed
+    # that changes with latitude means the initial harmonic excited more than one.
+    second = compare_run(run_id, latitude_deg=30.0)
+    out["diagnostic_30N"] = {
+        "agreement_percentage_points": second.agreement_percentage_points,
+        "measured_vs_nondivergent": second.measured_vs_nondivergent,
+        "aliasing_risk": second.aliasing_risk,
+    }
     out.update(
         {
             "omega_s": float(prov.config["physical"]["Omega"]),

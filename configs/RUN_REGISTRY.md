@@ -55,16 +55,16 @@ Sub-questions (blueprint section 3.2): **SQ1** dispersion-relation theory · **S
 | V-08 | verification | Conservation audit — Williamson case 6 | williamson_6 | L1 | Resolution | Drift in mass, energy, potential enstrophy | SQ2 | not started |
 | V-09 | verification | Unsteady analytic solution — Lauter, Handorf & Dethloff (2005) | lauter | L0 | Resolution | Error norms vs unsteady analytic solution | SQ2 | not started |
 | P-01 | phase_speed | Wavenumber dependence — single Rossby-Haurwitz mode, degree n=2 | single_harmonic | L1 | degree n (=2) | c, c_ang | SQ3 | not started |
-| P-02 | phase_speed | Wavenumber dependence — single Rossby-Haurwitz mode, degree n=3 | single_harmonic | L1 | degree n (=3) | c, c_ang | SQ3 | not started |
+| P-02 | phase_speed | Wavenumber dependence — single Rossby-Haurwitz mode, degree n=3 | single_harmonic | L1 | degree n (=3) | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate FAIL |
 | P-03 | phase_speed | Wavenumber dependence — single Rossby-Haurwitz mode, degree n=4 | single_harmonic | L1 | degree n (=4) | c, c_ang | SQ3 | not started |
-| P-04 | phase_speed | Wavenumber dependence — single Rossby-Haurwitz mode, degree n=5 | single_harmonic | L1 | degree n (=5) | c, c_ang | SQ3 | not started |
+| P-04 | phase_speed | Wavenumber dependence — single Rossby-Haurwitz mode, degree n=5 | single_harmonic | L1 | degree n (=5) | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), diagnostic only |
 | P-05 | phase_speed | Wavenumber dependence — single Rossby-Haurwitz mode, degree n=6 | single_harmonic | L1 | degree n (=6) | c, c_ang | SQ3 | not started |
 | P-06 | phase_speed | Wavenumber dependence — single Rossby-Haurwitz mode, degree n=7 | single_harmonic | L1 | degree n (=7) | c, c_ang | SQ3 | not started |
 | P-07 | phase_speed | Wavenumber dependence — single Rossby-Haurwitz mode, degree n=8 | single_harmonic | L1 | degree n (=8) | c, c_ang | SQ3 | not started |
 | P-08 | phase_speed | Rotation dependence — degree n=4, Omega=0.25 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | not started |
-| P-09 | phase_speed | Rotation dependence — degree n=4, Omega=0.5 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | not started |
-| P-10 | phase_speed | Rotation dependence — degree n=4, Omega=1.0 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | not started |
-| P-11 | phase_speed | Rotation dependence — degree n=4, Omega=2.0 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | not started |
+| P-09 | phase_speed | Rotation dependence — degree n=4, Omega=0.5 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate pass |
+| P-10 | phase_speed | Rotation dependence — degree n=4, Omega=1.0 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate pass |
+| P-11 | phase_speed | Rotation dependence — degree n=4, Omega=2.0 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate FAIL |
 | P-12 | phase_speed | Rotation dependence — degree n=4, Omega=4.0 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | not started |
 | P-13 | phase_speed | Linearity check — degree n=4, initial-amplitude step 1 of 3 | single_harmonic | L1 | Initial amplitude A0 | c, departure from linear | SQ3 | not started |
 | P-14 | phase_speed | Linearity check — degree n=4, initial-amplitude step 2 of 3 | single_harmonic | L1 | Initial amplitude A0 | c, departure from linear | SQ3 | not started |
