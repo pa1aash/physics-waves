@@ -184,6 +184,32 @@
    "phase_residual_rms_rad": 4.991819039150177e-05,
    "amplitude_wobble_rms_pct": 0.016943460455869773
   },
+  "P-04-H": {
+   "full_window_agreement_pp": 0.00016911699257704527,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    9.427532824446416e-05,
+    0.00022623588248293913,
+    0.0002298413744110661,
+    0.00014597799883375728,
+    6.649218805598878e-05,
+    6.52135754730665e-05
+   ],
+   "window_agreement_min_pp": 6.52135754730665e-05,
+   "window_agreement_max_pp": 0.0002298413744110661,
+   "window_gate_passes": 6,
+   "window_count": 6,
+   "phase_residual_rms_rad": 4.802642326048811e-05,
+   "amplitude_wobble_rms_pct": 0.10361173132423017
+  },
   "P-09-H": {
    "full_window_agreement_pp": 0.0007338634619777906,
    "window_days": 15,

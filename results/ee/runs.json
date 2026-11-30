@@ -276,6 +276,42 @@
    ],
    "gate_pass": true
   },
+  "P-04-H": {
+   "run_id": "P-04-H",
+   "wavenumber_m": 2,
+   "degree_n": 5,
+   "lambs_parameter": 8.8043954271698,
+   "latitude_deg": 45.0,
+   "measured_c_angular_rad_s": -4.283169453421387e-06,
+   "measured_stderr_rad_s": 2.2018317374897325e-12,
+   "nondivergent_c_angular_rad_s": -4.861333333333333e-06,
+   "hough_c_angular_rad_s": -4.2831612320806535e-06,
+   "measured_vs_nondivergent": -0.11893113273010403,
+   "hough_vs_nondivergent": -0.11893282390003002,
+   "measured_vs_hough": 1.9194562819180305e-06,
+   "aliasing_risk": "none",
+   "mode_present": true,
+   "degree_source": "config",
+   "notes": [],
+   "agreement_percentage_points": 0.00016911699259880564,
+   "diagnostic_30N": {
+    "agreement_percentage_points": 0.0012510523420772302,
+    "measured_vs_nondivergent": -0.11892031337660924,
+    "aliasing_risk": "none"
+   },
+   "omega_s": 7.292e-05,
+   "initial_mode": "hough",
+   "resolution": "L1",
+   "fit_window_s": [
+    0.0,
+    1724400.00000007
+   ],
+   "fit_source": "slice task 'height_45N'",
+   "amplitude_change": -0.003487333250430491,
+   "wall_seconds": 350.776,
+   "cadence_floor_applied": [],
+   "gate_pass": true
+  },
   "P-09-H": {
    "run_id": "P-09-H",
    "wavenumber_m": 2,
@@ -590,5 +626,5 @@
    480
   ]
  },
- "wall_seconds": 37.47
+ "wall_seconds": 52.1
 }

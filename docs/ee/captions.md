@@ -15,8 +15,8 @@ m = 1–6. Simulations at m = 2 and Earth rotation are marked by initial
 condition and gate verdict: open squares are Legendre-harmonic starts that pass
 the gate (P-17 at L0, P-10 and P-04 at L1), the open triangle is the
 Legendre start that fails it (P-02), and orange crosses are the same
-configurations restarted from the Hough eigenvector (P-02-H, P-10-H), which
-pass. Every Hough point lies below the line:
+configurations restarted from the Hough eigenvector (P-02-H, P-10-H, P-04-H),
+which pass. Every Hough point lies below the line:
 the free surface slows every mode, by between 0.98% [L:hough.slowing_min_pct]
 and 40.4% [L:hough.slowing_max_pct], most at low degree.
 **Source.** `results/ee/hough_dispersion.json` (`scripts/ee_evp.py`) and
@@ -25,7 +25,7 @@ and 40.4% [L:hough.slowing_max_pct], most at low degree.
 than the symbols (for example 1.4e-09 rad s⁻¹ [L:run.P-10.c_ang#unc] on P-10's
 speed). P-02 failed the 0.1 pp [L:run.gate_pp] Hough gate with a disagreement of
 0.165 pp [L:run.P-02.agreement_pp] (**failed run, shown but not relied on**), and P-04 is included as a diagnostic only (its run
-family was stopped after P-02); see `docs/ee/READY_S2.md`. Restarted from the Hough eigenvector, n = 3 agrees to 0.0002 pp [L:run.P-02-H.agreement_pp]. For Legendre starts the phase-fit standard error understates the true uncertainty: the start excites a second Rossby mode, and refitting over shorter windows moves the agreement by about a tenth of a percentage point (`docs/ee/LIMITATIONS.md`, L16).
+family was stopped after P-02; it passes over the full window but in no 15-day window); see `docs/ee/READY_S2.md`. Restarted from the Hough eigenvector, n = 3 agrees to 0.0002 pp [L:run.P-02-H.agreement_pp] and n = 5 to 0.00017 pp [L:run.P-04-H.agreement_pp], in all six 15-day windows. For Legendre starts the phase-fit standard error understates the true uncertainty: the start excites a second Rossby mode, and refitting over shorter windows moves the agreement by about a tenth of a percentage point (`docs/ee/LIMITATIONS.md`, L16).
 **Does not show.** Any resolution-ladder error bar (none exists), any mode with
 m other than 2 in simulation, or the meridional structure of the modes.
 

@@ -1,8 +1,8 @@
 {
   "config_hashes": {},
-  "created_utc": "2026-11-30T10:39:28Z",
+  "created_utc": "2026-11-30T13:48:25Z",
   "figure": "EE4_shear_ladder.pdf",
-  "git_commit": "0491f2704ba371cd7ab34d011fa3513243556fe6",
+  "git_commit": "5501f9eaeada8bba453cbbaf63dcca0833a21d14",
   "processed_files": [
     "results/ee/runs.json",
     "results/ee/shear_ladder.json"

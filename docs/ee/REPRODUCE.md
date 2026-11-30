@@ -36,6 +36,7 @@ python -m src.solver.harness configs/phase_speed/P-09.yaml   # 0.5 Omega_0
 python -m src.solver.harness configs/phase_speed/P-11.yaml   # 2 Omega_0
 # Hough-eigenvector starts (initial_mode: hough), ~6 min each; run at most two at once
 python -m src.solver.harness configs/phase_speed/P-02-H.yaml
+python -m src.solver.harness configs/phase_speed/P-04-H.yaml
 python -m src.solver.harness configs/phase_speed/P-09-H.yaml
 python -m src.solver.harness configs/phase_speed/P-10-H.yaml
 python -m src.solver.harness configs/phase_speed/P-11-H.yaml
