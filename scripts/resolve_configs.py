@@ -53,11 +53,11 @@ ladder P-13/14/15, which steps 1, 5 and 20 m/s. One metre per second is roughly
 regime the dispersion relation describes; the ladder walks out of it deliberately.
 
 **Shear ladder.** ``S`` is the jet's peak speed as a fraction of Galewsky's
-80 m/s. The Rayleigh-Kuo *necessary* condition is first met at ``S = 0.0728``
+80 m/s. The Rayleigh-Kuo *necessary* condition is first met at ``S = 0.0688``
 (computed exactly by ``jet_family.critical_shear_parameter``), so the ladder
 0.05, 0.1, 0.25, 0.5, 1.0 straddles that threshold and ends at the anchor jet
 that is known to be unstable. The criterion being necessary and not sufficient is
-the whole reason the ladder does not stop at 0.0728: where instability actually
+the whole reason the ladder does not stop at 0.0688: where instability actually
 appears is the measurement.
 
 Run: ``python scripts/resolve_configs.py [--check]``

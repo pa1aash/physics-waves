@@ -860,7 +860,8 @@ def test_ripa_and_rayleigh_kuo_share_a_threshold_for_this_jet_family():
     from src.analysis.stability_evp import locate_thresholds
 
     thresholds = locate_thresholds(bracket=(0.14, 0.18), tolerance=0.02)
-    assert thresholds.rayleigh_kuo_S == pytest.approx(0.0728, abs=1e-3)
+    # spherical dQ/dy (the planar form gave 0.0728)
+    assert thresholds.rayleigh_kuo_S == pytest.approx(0.0688, abs=1e-3)
     assert thresholds.ripa_S == pytest.approx(thresholds.rayleigh_kuo_S, abs=1e-9)
     assert any("coincides" in note for note in thresholds.notes)
 

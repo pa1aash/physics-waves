@@ -55,6 +55,7 @@ from src.solver.initial_conditions.galewsky import (
     UMAX,
     height_perturbation,
     jet_profile,
+    jet_profile_derivatives,
 )
 
 
@@ -64,26 +65,37 @@ def rayleigh_kuo_diagnostic(
     R_si: float,
     Omega_si: float,
 ) -> dict:
-    """Evaluate ``dQ/dy = beta - d^2 ubar/dy^2`` on a latitude grid.
+    """Evaluate the spherical ``dQ/dy`` on a latitude grid.
 
-    The meridional coordinate is arc length ``y = R phi``, so ``d/dy =
-    (1/R) d/dphi`` and the curvature carries a ``1/R^2``; the planetary gradient
-    is ``beta = df/dy = (2 Omega / R) cos(phi)`` with ``f = 2 Omega sin(phi)``.
-    Dropping either metric factor changes the answer by orders of magnitude, so
-    they are written out rather than assumed.
+    ``Q = f + zeta`` with ``f = 2 Omega sin(phi)`` and the zonal-mean relative
+    vorticity on the sphere ``zeta = -(1/(R cos phi)) d(u cos phi)/dphi``; the
+    meridional coordinate is arc length ``y = R phi``, so ``dQ/dy = (1/R) dQ/dphi``.
+    This is the same gradient the stability eigenvalue problem uses
+    (``evp_stability.base_state_fields``); expanded, it is
+    ``beta - (1/R^2) [u'' - u' tan(phi) - u / cos^2(phi)]``. (An earlier version
+    used the planar ``beta - u''/R^2``, which misses the two metric terms and puts
+    the Galewsky family's threshold at S = 0.0728 instead of 0.0688.)
+
+    Derivatives are finite differences of the sampled profile, because this
+    diagnostic is also applied to tabulated (reanalysis) jets. The points where
+    ``cos(phi)`` vanishes are excluded (returned as NaN).
 
     Returns the profile and the minimum, together with whether a sign change
     occurs — the necessary condition of Rayleigh (1880) and Kuo (1949).
     """
     dphi = float(lat[1] - lat[0])
-    d2u = np.gradient(np.gradient(u_si, dphi), dphi) / R_si**2
-    beta = (2 * Omega_si / R_si) * np.cos(lat)
-    dQdy = beta - d2u
+    cos = np.cos(lat)
+    interior = cos > 1e-9
+    safe = np.where(interior, cos, 1.0)
+    zeta = np.where(interior, -np.gradient(u_si * cos, dphi) / (R_si * safe), 0.0)
+    dQdy = (2 * Omega_si * cos + np.gradient(zeta, dphi)) / R_si
+    dQdy = np.where(interior, dQdy, np.nan)
+    dQdy[1:-1][~interior[:-2] | ~interior[2:]] = np.nan  # neighbours of a pole point
     return {
         "lat": lat,
         "dQdy": dQdy,
-        "min_dQdy": float(np.min(dQdy)),
-        "sign_change": bool(np.any(dQdy < 0)),
+        "min_dQdy": float(np.nanmin(dQdy)),
+        "sign_change": bool(np.any(np.nan_to_num(dQdy, nan=1.0) < 0)),
     }
 
 
@@ -95,27 +107,32 @@ def critical_shear_parameter(
     umax_ref: float = UMAX,
     n_points: int = 200_001,
 ) -> float:
-    """The smallest ``S`` at which ``dQ/dy`` first changes sign.
+    """The smallest ``S`` at which ``dQ/dy`` first changes sign, on the sphere.
 
-    Because the curvature term is linear in ``S`` while ``beta`` is not affected
-    by the jet at all, ``dQ/dy(S) = beta - S * c(phi)`` with ``c`` the curvature
-    of the reference jet. The condition ``dQ/dy < 0`` somewhere is therefore
+    The absolute-vorticity gradient is the spherical one used by the stability
+    eigenvalue problem (``evp_stability.base_state_fields``):
 
-        S > min over {phi : c(phi) > 0} of beta(phi) / c(phi),
+        dQ/dy = (1/R) dQ/dphi = beta - (1/R^2) [u'' - u' tan(phi) - u / cos^2(phi)],
 
-    an exact expression, not a bracketing search. It is what centres the I-01 to
-    I-05 ladder: a ladder that straddles this value measures the transition, while
-    one that sits entirely above or below it measures nothing.
+    with ``beta = 2 Omega cos(phi) / R``. The bracket is the curvature of the jet
+    including the spherical metric terms; it is exactly linear in ``S`` while
+    ``beta`` does not depend on the jet, so
+
+        S_c = min over {phi : c(phi) > 0} of beta(phi) / c(phi),
+
+    an exact expression, not a bracketing search. (An earlier version used the
+    planar curvature ``u''/R^2`` alone, which gives S_c = 0.0728 for the Galewsky
+    shape instead of the spherical 0.0688; the eigenvalue problem it is compared
+    with has always been spherical.) Derivatives are analytic, not finite
+    differences, for the reason given in ``stability_evp.rayleigh_kuo_verdict``.
     """
-    lat = np.linspace(-np.pi / 2, np.pi / 2, n_points)
-    dphi = float(lat[1] - lat[0])
-    u_ref = jet_profile(lat, umax_ref, phi0, phi1)
-    curvature = np.gradient(np.gradient(u_ref, dphi), dphi) / R_si**2
-    beta = (2 * Omega_si / R_si) * np.cos(lat)
-    # Restrict to curvature that is a meaningful fraction of its own peak. In the
-    # jet's exponential tails the curvature underflows towards zero, and dividing
-    # beta by a denormal there produces a spurious enormous ratio (and an
-    # overflow warning) from a region where the jet does not exist.
+    lat = np.linspace(-np.pi / 2 + 1e-9, np.pi / 2 - 1e-9, n_points)
+    u, du, d2u = jet_profile_derivatives(lat, umax_ref, phi0, phi1)
+    cos = np.cos(lat)
+    curvature = (d2u - du * np.tan(lat) - u / cos**2) / R_si**2
+    beta = (2 * Omega_si / R_si) * cos
+    # Restrict to curvature that is a meaningful fraction of its own peak, so the
+    # jet's exponential tails cannot produce a spurious enormous ratio.
     positive = curvature > 1e-12 * curvature.max()
     if not np.any(positive):
         return float("inf")

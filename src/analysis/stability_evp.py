@@ -28,7 +28,7 @@ L5 found it by hand on a five-rung ladder. This module makes it a sweep.
 
 **One correction to Session L5's phrasing, which this module's finer sweep
 exposes.** That session reported Ripa certifying stability "to S = 0.05" and
-Rayleigh-Kuo triggering at ``S = 0.0728``, which reads as two different
+Rayleigh-Kuo triggering at ``S = 0.0728`` (planar; 0.0688 spherical), which reads as two different
 thresholds. They are not: 0.05 was simply the largest rung of the ladder that
 happened to be tested. For this jet family Ripa's condition (ii) — gravity-wave
 criticality — is satisfied with a margin of order fifty, so it is never binding,
@@ -54,6 +54,7 @@ import numpy as np
 
 from src.solver.evp_stability import (
     PERSIST_RTOL,
+    base_state_fields,
     resolved_growth_rate,
     ripa_diagnostics,
 )
@@ -153,12 +154,15 @@ def rayleigh_kuo_verdict(shear: float, physical: dict | None = None) -> tuple[bo
     edges this jet behaves like ``exp(-1/x)``, whose curvature has structure on a
     scale that shrinks without bound, and a fixed grid would either smear it or
     amplify round-off into a spurious sign change.
+
+    The gradient is the spherical one, ``dQ/dy = (1/R) dQ/dphi`` with ``dQ/dphi``
+    from :func:`base_state_fields`, the same expression the eigenvalue problem
+    uses. (An earlier version used the planar ``beta - u''/R^2``.)
     """
     physical = physical or EARTH
     lat = np.linspace(-np.pi / 2 + 1e-9, np.pi / 2 - 1e-9, 200_001)
-    _, d2u = _second_derivative(shear, lat)
-    beta = (2 * physical["Omega"] / physical["R"]) * np.cos(lat)
-    dQdy = beta - d2u / physical["R"] ** 2
+    _, dQ = base_state_fields(lat, _profile_for(shear), physical["R"], physical["Omega"])
+    dQdy = dQ / physical["R"]
     return bool(np.any(dQdy < 0)), float(np.min(dQdy))
 
 
