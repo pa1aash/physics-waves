@@ -1,3 +1,410 @@
-"""Pipeline stage 10: master results CSV aggregated across all runs (blueprint section 12)."""
+"""Pipeline stage 10: the results ledger -- every headline number, keyed, with where it came from.
 
-# Implementation: Session L6
+Physics first. The essay's argument is that one mechanism, the beta effect,
+accounts for westward Rossby propagation and for the onset of barotropic
+instability. A reader can only check that argument if every number in it can be
+traced to the computation that produced it, with its uncertainty and the window
+or truncation it depends on. This module reads the small JSON products of
+``scripts/ee_evp.py``, ``scripts/ee_runs.py`` and ``scripts/ee_reanalysis.py``
+under ``results/ee/`` and writes ``results/ledger.json``: one entry per key,
+
+    {"value", "uncertainty", "unit", "source", "window", "note"}
+
+``uncertainty`` is ``null`` when the number is exact by construction (a count, a
+closed-form value) and the note says so. Nothing is computed here that changes a
+result; the module only gathers, converts units and derives simple ratios, so
+that a disagreement between the ledger and a product file is always a bug here.
+
+``docs/ee/`` cites numbers as ``value [L:key]``; ``scripts/ledger_trace.py``
+proves every such citation resolves to this file and matches it.
+"""
+
+from __future__ import annotations
+
+import json
+from collections import defaultdict
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[2]
+EE = ROOT / "results" / "ee"
+LEDGER = ROOT / "results" / "ledger.json"
+
+A_EARTH = 6371220.0
+OMEGA0 = 7.292e-05
+
+
+def _entry(value, unit, source, window=None, uncertainty=None, note=None):
+    return {
+        "value": (
+            None if value is None else (value if isinstance(value, bool | str) else float(value))
+        ),
+        "uncertainty": None if uncertainty is None else float(uncertainty),
+        "unit": unit,
+        "source": source,
+        "window": window,
+        "note": note,
+    }
+
+
+def _load(name):
+    path = EE / name
+    return json.loads(path.read_text()) if path.exists() else None
+
+
+def hough_entries(ledger: dict) -> None:
+    h = _load("hough_dispersion.json")
+    if h is None:
+        return
+    src = "scripts/ee_evp.py -> results/ee/hough_dispersion.json"
+    win = f"eps = {h['eps']}, Legendre truncation {h['truncation']}"
+    ledger["hough.eps_earth"] = _entry(h["eps"], "1", src, win, note="Lamb's parameter, H = 10 km")
+    rows = h["rows"]
+    for r in rows:
+        key = f"hough.m{r['m']}n{r['n']}"
+        ledger[f"{key}.slowing_pct"] = _entry(100 * r["fractional_slowing"], "%", src, win)
+        ledger[f"{key}.c_ang_rh"] = _entry(r["c_ang_rh_rad_s"], "rad s^-1", src, win)
+        ledger[f"{key}.c_ang_hough"] = _entry(r["c_ang_hough_rad_s"], "rad s^-1", src, win)
+    slow = [abs(100 * r["fractional_slowing"]) for r in rows]
+    lo, hi = rows[int(np.argmin(slow))], rows[int(np.argmax(slow))]
+    ledger["hough.slowing_min_pct"] = _entry(
+        min(slow), "%", src, win, note=f"at (m, n) = ({lo['m']}, {lo['n']}); m = 1-6, n = m-12"
+    )
+    ledger["hough.slowing_max_pct"] = _entry(
+        max(slow), "%", src, win, note=f"at (m, n) = ({hi['m']}, {hi['n']})"
+    )
+    ledger["hough.n_modes"] = _entry(len(rows), "count", src, win, note="exact")
+    max_imag = max(abs(r["sigma_hough_imag"]) for r in rows)
+    ledger["hough.max_imag_sigma"] = _entry(
+        max_imag, "units of 2 Omega", src, win, note="all modes neutral to round-off"
+    )
+
+
+def eps_entries(ledger: dict) -> None:
+    e = _load("eps_sweep.json")
+    if e is None:
+        return
+    src = "scripts/ee_evp.py -> results/ee/eps_sweep.json"
+    win = (
+        f"(m, n) = ({e['m']}, {e['n']}), 25 log-spaced eps in [0.05, 20], "
+        f"truncation {e['truncation']}"
+    )
+    rows = e["rows"]
+    ledger["eps.m2n4.slowing_pct_at_eps_min"] = _entry(
+        100 * rows[0]["fractional_slowing"], "%", src, win
+    )
+    ledger["eps.m2n4.slowing_pct_at_eps_max"] = _entry(
+        100 * rows[-1]["fractional_slowing"], "%", src, win
+    )
+    # Equivalent-barotropic closed form at Earth eps, against the Hough value.
+    eps = 8.8044
+    m, n = e["m"], e["n"]
+    eb = (-m / (n * (n + 1.0) + eps)) / (-m / (n * (n + 1.0))) - 1.0
+    ledger["eps.m2n4.equiv_barotropic_slowing_pct_earth"] = _entry(
+        100 * eb,
+        "%",
+        "closed form -m/[n(n+1)+eps]",
+        "eps = 8.8044",
+        note="textbook estimate; compare hough.m2n4.slowing_pct",
+    )
+    # Small-eps slope: slowing / eps as eps -> 0.
+    slope = rows[0]["fractional_slowing"] / rows[0]["eps"]
+    ledger["eps.m2n4.small_eps_slope"] = _entry(100 * slope, "% per unit eps", src, "eps = 0.05")
+
+
+def run_entries(ledger: dict) -> None:
+    r = _load("runs.json")
+    if r is None:
+        return
+    src = "scripts/ee_runs.py -> results/ee/runs.json"
+    ledger["run.gate_pp"] = _entry(
+        r["gate_pp"], "pp", "scripts/ee_runs.py", note="Session L6 regression tolerance, exact"
+    )
+    omegas = []
+    for run_id, row in r["phase_runs"].items():
+        if "measured_c_angular_rad_s" not in row:
+            ledger[f"run.{run_id}.status"] = _entry("not run", "-", src)
+            continue
+        win = (
+            f"fit {row['fit_window_s'][0] / 86400:.2f}-{row['fit_window_s'][1] / 86400:.2f} d, "
+            f"{row['latitude_deg']:.0f} N {row['fit_source']}, {row['resolution']}, "
+            f"eps = {row['lambs_parameter']:.4f}"
+        )
+        k = f"run.{run_id}"
+        ledger[f"{k}.c_ang"] = _entry(
+            row["measured_c_angular_rad_s"],
+            "rad s^-1",
+            src,
+            win,
+            uncertainty=row["measured_stderr_rad_s"],
+            note="standard error of the phase fit; no resolution-ladder error bar exists",
+        )
+        ledger[f"{k}.slowing_pct"] = _entry(100 * row["measured_vs_nondivergent"], "%", src, win)
+        ledger[f"{k}.hough_slowing_pct"] = _entry(100 * row["hough_vs_nondivergent"], "%", src, win)
+        ledger[f"{k}.agreement_pp"] = _entry(
+            row["agreement_percentage_points"], "pp", src, win, note=f"gate <= {r['gate_pp']} pp"
+        )
+        if "diagnostic_30N" in row:
+            d30 = row["diagnostic_30N"]
+            ledger[f"{k}.agreement_pp_30N"] = _entry(
+                d30["agreement_percentage_points"],
+                "pp",
+                src,
+                "full record, 30 N, interpolated snapshots",
+                note=f"diagnostic only, not gated; aliasing risk {d30['aliasing_risk']}",
+            )
+        ledger[f"{k}.gate"] = _entry(bool(row["gate_pass"]), "bool", src, win)
+        ledger[f"{k}.amplitude_change_pct"] = _entry(100 * row["amplitude_change"], "%", src, win)
+        ledger[f"{k}.wall_s"] = _entry(row["wall_seconds"], "s", f"runs/{run_id}/provenance.json")
+        ledger[f"{k}.m"] = _entry(row["wavenumber_m"], "1", src, note="exact")
+        ledger[f"{k}.n"] = _entry(row["degree_n"], "1", src, note="exact")
+        ledger[f"{k}.omega_ratio"] = _entry(row["omega_s"] / OMEGA0, "Omega_0", src, note="exact")
+        if row["wavenumber_m"] == 2 and row["degree_n"] == 4 and row["resolution"] == "L1":
+            omegas.append(
+                (row["omega_s"], row["measured_c_angular_rad_s"], row["hough_c_angular_rad_s"])
+            )
+    if len(omegas) >= 2:
+        om, c, ch = (np.array(x) for x in zip(*sorted(omegas), strict=False))
+        # Rossby-Haurwitz: c = -2 Omega / 20 exactly linear. Measured: c / (RH) per run.
+        ratio = c / (-2 * om / 20.0)
+        slope = np.polyfit(np.log(om), np.log(np.abs(c)), 1)[0]
+        win = "P-09, P-10, P-11 (0.5, 1, 2 Omega_0), (m, n) = (2, 4), L1"
+        ledger["omega.loglog_slope"] = _entry(slope, "1", src, win, note="RH predicts exactly 1")
+        hslope = np.polyfit(np.log(om), np.log(np.abs(ch)), 1)[0]
+        ledger["omega.loglog_slope_hough"] = _entry(
+            hslope, "1", src, win, note="Hough at each run's eps"
+        )
+        ledger["omega.c_over_rh_min"] = _entry(ratio.min(), "1", src, win)
+        ledger["omega.c_over_rh_max"] = _entry(ratio.max(), "1", src, win)
+
+    g = r["galewsky"]
+    win_g = None
+    fits = {}
+    for row in g["rows"]:
+        m = row["m"]
+        ws = row["window_sensitivity"]
+        t0, t1 = (x / 86400 for x in row["fit_window_s"])
+        win_g = f"eddy enstrophy, fit {t0:.2f}-{t1:.2f} d, I-00 {g['resolution']}"
+        unc = max(row["sigma_fit_stderr_s"], 0.5 * (ws["max_s"] - ws["min_s"]))
+        ledger[f"run.I-00.sigma_m{m}"] = _entry(
+            row["sigma_fit_s"],
+            "s^-1",
+            src,
+            win_g,
+            uncertainty=unc,
+            note="uncertainty = larger of slope s.e. and half the window-trim range",
+        )
+        ledger[f"run.I-00.window_spread_pct_m{m}"] = _entry(
+            100 * ws["relative_spread"], "%", src, win_g
+        )
+        ledger[f"run.I-00.share_day5_m{m}"] = _entry(
+            row["share_of_eddy_enstrophy_day5"], "1", src, win_g
+        )
+        fits[m] = row["sigma_fit_s"]
+    first = g["rows"][0]
+    ledger["run.I-00.fit_window_start_d"] = _entry(
+        first["fit_window_s"][0] / 86400, "d", src, win_g
+    )
+    ledger["run.I-00.fit_window_end_d"] = _entry(first["fit_window_s"][1] / 86400, "d", src, win_g)
+    m_fit = max(fits, key=fits.get)
+    ledger["run.I-00.m_star_fit"] = _entry(
+        m_fit, "1", src, win_g, note="largest fitted sigma over m = 4-8"
+    )
+    ledger["run.I-00.wall_s"] = _entry(g["wall_seconds"], "s", "runs/I-00/provenance.json")
+    src_e = "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json"
+    win_e = "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)"
+    evp = {e["m"]: e for e in g["evp_by_m"]}
+    for m, e in evp.items():
+        ledger[f"stab.galewsky.sigma_m{m}_evp"] = _entry(
+            e["sigma_s"],
+            "s^-1",
+            src_e,
+            win_e,
+            note=None if e["resolved"] else "not resolved (doubling filter)",
+        )
+    resolved = {m: e["sigma_s"] for m, e in evp.items() if e["resolved"]}
+    m_star = max(resolved, key=resolved.get)
+    ledger["stab.galewsky.m_star_evp"] = _entry(m_star, "1", src_e, win_e)
+    s6, s7 = evp[6]["sigma_s"], evp[7]["sigma_s"]
+    ledger["stab.galewsky.m6_m7_gap_pct"] = _entry(100 * (s6 - s7) / s6, "%", src_e, win_e)
+    ledger["stab.galewsky.efold_days_m6_evp"] = _entry(1 / s6 / 86400, "d", src_e, win_e)
+    ledger["stab.galewsky.nd_excess_pct_m6"] = _entry(
+        100 * (s6 / fits[6] - 1),
+        "%",
+        src_e + " and I-00 fit",
+        win_e + "; " + win_g,
+        note=(
+            "nondivergent modal vs divergent nonlinear fit; consistent with, "
+            "not a measurement of, the published bias"
+        ),
+    )
+
+
+def ladder_entries(ledger: dict) -> None:
+    s = _load("shear_ladder.json")
+    if s is None:
+        return
+    src = "scripts/ee_evp.py -> results/ee/shear_ladder.json"
+    win = f"nondivergent modal EVP, truncation {s['truncation'][0]}/{s['truncation'][1]}, m = 1-12"
+    t = s["thresholds"]
+    ledger["stab.rk_S"] = _entry(t["rayleigh_kuo_S"], "1", src, win, note="closed form")
+    ledger["stab.ripa_S"] = _entry(t["ripa_S"], "1", src, win)
+    rows = s["rows"]
+    grows = [r["shear_parameter_S"] for r in rows if r["actually_grows"]]
+    quiet = [
+        r["shear_parameter_S"]
+        for r in rows
+        if not r["actually_grows"] and r["rayleigh_kuo_permits"]
+    ]
+    first_grow = min(grows)
+    last_quiet = max(quiet)
+    lo, hi = t["growth_onset_bracket"]
+    ledger["stab.onset_S"] = _entry(
+        t["growth_onset_S"],
+        "1",
+        src,
+        win + f"; bisection bracket [{lo:.4f}, {hi:.4f}]",
+        uncertainty=0.5 * (last_quiet - first_grow),
+        note=(
+            "resolved-growth verdict is not monotone in S near onset: first growing sweep point "
+            f"{first_grow}, last non-growing {last_quiet}; uncertainty is half that band"
+        ),
+    )
+    ledger["stab.onset_first_growing_S"] = _entry(first_grow, "1", src, win)
+    ledger["stab.onset_last_quiet_S"] = _entry(last_quiet, "1", src, win)
+    ledger["stab.permitted_band_width"] = _entry(
+        t["growth_onset_S"] - t["rayleigh_kuo_S"], "1", src, win
+    )
+    ledger["stab.ripa_margin"] = _entry(
+        min(r["ripa_criticality_margin"] for r in rows),
+        "1",
+        src,
+        win,
+        note="smallest gravity-wave criticality margin on the ladder",
+    )
+    ledger["stab.ladder_points"] = _entry(len(rows), "count", src, win, note="exact")
+    for r in rows:
+        if r["actually_grows"]:
+            ledger[f"stab.ladder.S{r['shear_parameter_S']:.4f}.sigma"] = _entry(
+                r["sigma_max_s"], "s^-1", src, win, note=f"m* = {r['m_star']}"
+            )
+
+
+def reanalysis_entries(ledger: dict) -> None:
+    d = _load("reanalysis.json")
+    if d is None:
+        return
+    from src.analysis import process_reanalysis as pr
+
+    src = "scripts/ee_reanalysis.py -> results/ee/reanalysis.json"
+    groups = defaultdict(list)
+    members = 0
+    above = 0
+    above_gs = 0
+    for c in d["cases"]:
+        for m, b in c["branches"].items():
+            br = pr.BranchResult(**b)
+            groups[(c["level_hPa"], c["latitude"], c["wind_mode"], int(m))].append((c, br))
+            members += 1
+            if br.separable:
+                above += 1
+                above_gs += br.ground_stationary
+    base = next(c for c in d["cases"] if c["level_hPa"] == 500 and c["latitude"] == 50.0)
+    dw = base["branches"]["5"]["frequency_resolution_rad_s"]
+    ledger["obs.speed_resolution_50N_m5"] = _entry(
+        dw / 5 * A_EARTH * np.cos(np.deg2rad(50.0)),
+        "m s^-1",
+        src,
+        f"{base['n_days']}-day record",
+        note="one frequency bin, 2 pi / T, converted to a phase speed at m = 5",
+    )
+    ledger["obs.member_tests"] = _entry(members, "count", src, note="exact")
+    ledger["obs.member_tests_above_threshold"] = _entry(above, "count", src, note="exact")
+    ledger["obs.above_threshold_ground_stationary"] = _entry(above_gs, "count", src, note="exact")
+    ledger["obs.false_positive_rate_null_pct"] = _entry(
+        5.0,
+        "%",
+        "tests/test_process_reanalysis.py",
+        "1000 records x m = 4-6, white and red noise",
+        note="declared bound; measured 3.9% (white) and 4.7% (red) on 3000 trials",
+    )
+    any_sep = defaultdict(bool)
+    for (lev, lat, wind, m), items in groups.items():
+        verdict = pr.separable_across([br for _, br in items])
+        tag = f"obs.{lev}.{int(lat)}N.{wind}.m{m}"
+        dsets = sorted({c["dataset"] for c, _ in items})
+        win = (
+            f"DJF 2013/14 and 2015/16, {'+'.join(dsets)}, {lev} hPa, {lat:.0f} N, {wind}-mean wind"
+        )
+        ledger[f"{tag}.separable"] = _entry(verdict["separable"], "bool", src, win)
+        ledger[f"{tag}.c_intrinsic"] = _entry(
+            verdict["c_intrinsic_m_s"],
+            "m s^-1",
+            src,
+            win,
+            uncertainty=verdict["c_intrinsic_unc_m_s"],
+            note="peak of the westward moving-frame spectrum; a speed only if separable",
+        )
+        any_sep[(lev, lat, wind)] |= verdict["separable"]
+    for (lev, lat, wind), v in any_sep.items():
+        ledger[f"obs.{lev}.{int(lat)}N.{wind}.any_separable"] = _entry(v, "bool", src)
+    ledger["obs.any_separable"] = _entry(
+        any(any_sep.values()), "bool", src, "all levels, latitudes, winds"
+    )
+
+    # Correction winds and their observational spread.
+    by = defaultdict(dict)
+    for c in d["cases"]:
+        by[(c["level_hPa"], c["latitude"], c["wind_mode"], c["season"])][c["dataset"]] = c[
+            "ubar_m_s"
+        ]
+    for (lev, lat, wind, season), ds in by.items():
+        for name, u in ds.items():
+            ledger[f"obs.ubar.{lev}.{int(lat)}N.{wind}.{season}.{name}"] = _entry(u, "m s^-1", src)
+        if len(ds) == 2:
+            ledger[f"obs.ubar.{lev}.{int(lat)}N.{wind}.{season}.era5_minus_ncep"] = _entry(
+                ds["era5"] - ds["ncep"], "m s^-1", src
+            )
+    spreads = [abs(v["era5"] - v["ncep"]) for v in by.values() if len(v) == 2]
+    ledger["obs.ubar.max_dataset_spread"] = _entry(
+        max(spreads), "m s^-1", src, note="ERA5 minus NCEP, largest |.|"
+    )
+
+    # Predictions at 50 N for comparison.
+    h = _load("hough_dispersion.json")
+    hrows = {(r["m"], r["n"]): r for r in h["rows"]} if h else {}
+    for lat in (40, 50, 60):
+        scale = A_EARTH * np.cos(np.deg2rad(lat))
+        for m in (4, 5, 6):
+            for n in range(m, m + 4):
+                rh = -2 * OMEGA0 / (n * (n + 1.0)) * scale
+                ledger[f"pred.{lat}N.m{m}n{n}.c_rh"] = _entry(
+                    rh, "m s^-1", "closed form -2 Omega a cos(phi)/[n(n+1)]"
+                )
+                if (m, n) in hrows:
+                    ledger[f"pred.{lat}N.m{m}n{n}.c_hough"] = _entry(
+                        hrows[(m, n)]["c_ang_hough_rad_s"] * scale,
+                        "m s^-1",
+                        "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+                        "eps = 8.8044",
+                    )
+
+
+def build() -> dict:
+    ledger: dict = {}
+    for fn in (hough_entries, eps_entries, run_entries, ladder_entries, reanalysis_entries):
+        fn(ledger)
+    return dict(sorted(ledger.items()))
+
+
+def main() -> int:
+    ledger = build()
+    LEDGER.parent.mkdir(parents=True, exist_ok=True)
+    LEDGER.write_text(json.dumps(ledger, indent=1) + "\n")
+    print(f"{len(ledger)} ledger keys -> {LEDGER.relative_to(ROOT)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,3794 @@
+{
+ "eps.m2n4.equiv_barotropic_slowing_pct_earth": {
+  "value": -30.566163502798183,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "closed form -m/[n(n+1)+eps]",
+  "window": "eps = 8.8044",
+  "note": "textbook estimate; compare hough.m2n4.slowing_pct"
+ },
+ "eps.m2n4.slowing_pct_at_eps_max": {
+  "value": -29.154703802879567,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/eps_sweep.json",
+  "window": "(m, n) = (2, 4), 25 log-spaced eps in [0.05, 20], truncation 60",
+  "note": null
+ },
+ "eps.m2n4.slowing_pct_at_eps_min": {
+  "value": -0.10821839311544457,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/eps_sweep.json",
+  "window": "(m, n) = (2, 4), 25 log-spaced eps in [0.05, 20], truncation 60",
+  "note": null
+ },
+ "eps.m2n4.small_eps_slope": {
+  "value": -2.1643678623088913,
+  "uncertainty": null,
+  "unit": "% per unit eps",
+  "source": "scripts/ee_evp.py -> results/ee/eps_sweep.json",
+  "window": "eps = 0.05",
+  "note": null
+ },
+ "hough.eps_earth": {
+  "value": 8.8044,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": "Lamb's parameter, H = 10 km"
+ },
+ "hough.m1n1.c_ang_hough": {
+  "value": -6.141663421367615e-05,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n1.c_ang_rh": {
+  "value": -7.292e-05,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n1.slowing_pct": {
+  "value": -15.775323349319592,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n10.c_ang_hough": {
+  "value": -1.2740455888875228e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n10.c_ang_rh": {
+  "value": -1.3258181818181818e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n10.slowing_pct": {
+  "value": -3.904954211720024,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n11.c_ang_hough": {
+  "value": -1.0687436601395237e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n11.c_ang_rh": {
+  "value": -1.1048484848484849e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n11.slowing_pct": {
+  "value": -3.267853031803958,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n12.c_ang_hough": {
+  "value": -9.089385597005516e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n12.c_ang_rh": {
+  "value": -9.348717948717948e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n12.slowing_pct": {
+  "value": -2.773988402848282,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n2.c_ang_hough": {
+  "value": -1.4491600777908074e-05,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n2.c_ang_rh": {
+  "value": -2.4306666666666665e-05,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n2.slowing_pct": {
+  "value": -40.38013942166179,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n3.c_ang_hough": {
+  "value": -8.76994283569132e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n3.c_ang_rh": {
+  "value": -1.2153333333333333e-05,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n3.slowing_pct": {
+  "value": -27.839197731557974,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n4.c_ang_hough": {
+  "value": -5.913888961093609e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n4.c_ang_rh": {
+  "value": -7.292000000000001e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n4.slowing_pct": {
+  "value": -18.898944581821052,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n5.c_ang_hough": {
+  "value": -4.214013537542159e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n5.c_ang_rh": {
+  "value": -4.861333333333333e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n5.slowing_pct": {
+  "value": -13.315684224996726,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n6.c_ang_hough": {
+  "value": -3.1321887966089416e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n6.c_ang_rh": {
+  "value": -3.472380952380952e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n6.slowing_pct": {
+  "value": -9.797086219435302,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n7.c_ang_hough": {
+  "value": -2.40948946106784e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n7.c_ang_rh": {
+  "value": -2.6042857142857142e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n7.slowing_pct": {
+  "value": -7.479834188289192,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n8.c_ang_hough": {
+  "value": -1.9063461689055344e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n8.c_ang_rh": {
+  "value": -2.0255555555555553e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n8.slowing_pct": {
+  "value": -5.88526867718151,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n9.c_ang_hough": {
+  "value": -1.5435430993433241e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n9.c_ang_rh": {
+  "value": -1.6204444444444446e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m1n9.slowing_pct": {
+  "value": -4.745694637342868,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n10.c_ang_hough": {
+  "value": -1.2754812181929e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n10.c_ang_rh": {
+  "value": -1.3258181818181818e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n10.slowing_pct": {
+  "value": -3.79667169417236,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n11.c_ang_hough": {
+  "value": -1.069575654980579e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n11.c_ang_rh": {
+  "value": -1.1048484848484849e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n11.slowing_pct": {
+  "value": -3.192549055515337,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n12.c_ang_hough": {
+  "value": -9.094431491831869e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n12.c_ang_rh": {
+  "value": -9.348717948717948e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n12.slowing_pct": {
+  "value": -2.720014212440236,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n2.c_ang_hough": {
+  "value": -2.2480363630328487e-05,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n2.c_ang_rh": {
+  "value": -2.4306666666666665e-05,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n2.slowing_pct": {
+  "value": -7.513589014007859,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n3.c_ang_hough": {
+  "value": -9.746659928891992e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n3.c_ang_rh": {
+  "value": -1.2153333333333333e-05,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n3.slowing_pct": {
+  "value": -19.802578752945756,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n4.c_ang_hough": {
+  "value": -6.142251962944924e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n4.c_ang_rh": {
+  "value": -7.292000000000001e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n4.slowing_pct": {
+  "value": -15.767252290936307,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n5.c_ang_hough": {
+  "value": -4.283160968477404e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n5.c_ang_rh": {
+  "value": -4.861333333333333e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n5.slowing_pct": {
+  "value": -11.893287812450549,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n6.c_ang_hough": {
+  "value": -3.157617127106577e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n6.c_ang_rh": {
+  "value": -3.472380952380952e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n6.slowing_pct": {
+  "value": -9.064783777786445,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n7.c_ang_hough": {
+  "value": -2.420277953357673e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n7.c_ang_rh": {
+  "value": -2.6042857142857142e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n7.slowing_pct": {
+  "value": -7.065575021921489,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n8.c_ang_hough": {
+  "value": -1.911441873036666e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n8.c_ang_rh": {
+  "value": -2.0255555555555553e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n8.slowing_pct": {
+  "value": -5.63369798502471,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n9.c_ang_hough": {
+  "value": -1.546159166166394e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n9.c_ang_rh": {
+  "value": -1.6204444444444446e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m2n9.slowing_pct": {
+  "value": -4.584253322150678,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n10.c_ang_hough": {
+  "value": -1.2778764047041781e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n10.c_ang_rh": {
+  "value": -1.3258181818181818e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n10.slowing_pct": {
+  "value": -3.616014455938288,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n11.c_ang_hough": {
+  "value": -1.0709633236882319e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n11.c_ang_rh": {
+  "value": -1.1048484848484849e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n11.slowing_pct": {
+  "value": -3.066950955261505,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n12.c_ang_hough": {
+  "value": -9.102845751098021e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n12.c_ang_rh": {
+  "value": -9.348717948717949e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n12.slowing_pct": {
+  "value": -2.6300097935209044,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n3.c_ang_hough": {
+  "value": -1.1667229514554812e-05,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n3.c_ang_rh": {
+  "value": -1.2153333333333333e-05,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n3.slowing_pct": {
+  "value": -3.9997571484793215,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n4.c_ang_hough": {
+  "value": -6.529904873046153e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n4.c_ang_rh": {
+  "value": -7.292e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n4.slowing_pct": {
+  "value": -10.451112547364882,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n5.c_ang_hough": {
+  "value": -4.39925582755371e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n5.c_ang_rh": {
+  "value": -4.861333333333334e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n5.slowing_pct": {
+  "value": -9.505159883014757,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n6.c_ang_hough": {
+  "value": -3.2002141901656342e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n6.c_ang_rh": {
+  "value": -3.472380952380952e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n6.slowing_pct": {
+  "value": -7.838044441198122,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n7.c_ang_hough": {
+  "value": -2.438320068439146e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n7.c_ang_rh": {
+  "value": -2.6042857142857142e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n7.slowing_pct": {
+  "value": -6.3727894729894485,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n8.c_ang_hough": {
+  "value": -1.9199537736001823e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n8.c_ang_rh": {
+  "value": -2.0255555555555553e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n8.slowing_pct": {
+  "value": -5.213472504653637,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n9.c_ang_hough": {
+  "value": -1.5505258300574878e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n9.c_ang_rh": {
+  "value": -1.6204444444444444e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m3n9.slowing_pct": {
+  "value": -4.314780097933424,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n10.c_ang_hough": {
+  "value": -1.2812349641156102e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n10.c_ang_rh": {
+  "value": -1.3258181818181818e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n10.slowing_pct": {
+  "value": -3.3626946978077887,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n11.c_ang_hough": {
+  "value": -1.0729082105974704e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n11.c_ang_rh": {
+  "value": -1.1048484848484849e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n11.slowing_pct": {
+  "value": -2.890918953053967,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n12.c_ang_hough": {
+  "value": -9.114635110046066e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n12.c_ang_rh": {
+  "value": -9.348717948717948e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n12.slowing_pct": {
+  "value": -2.503903101536875,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n4.c_ang_hough": {
+  "value": -7.121636091596738e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n4.c_ang_rh": {
+  "value": -7.292000000000001e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n4.slowing_pct": {
+  "value": -2.3363125123870288,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n5.c_ang_hough": {
+  "value": -4.5657131487489305e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n5.c_ang_rh": {
+  "value": -4.861333333333333e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n5.slowing_pct": {
+  "value": -6.081051520523917,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n6.c_ang_hough": {
+  "value": -3.2604754754272972e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n6.c_ang_rh": {
+  "value": -3.472380952380952e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n6.slowing_pct": {
+  "value": -6.102598760321931,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n7.c_ang_hough": {
+  "value": -2.4637260636824426e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n7.c_ang_rh": {
+  "value": -2.6042857142857142e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n7.slowing_pct": {
+  "value": -5.397243852018119,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n8.c_ang_hough": {
+  "value": -1.931913109933639e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n8.c_ang_rh": {
+  "value": -2.0255555555555553e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n8.slowing_pct": {
+  "value": -4.623049975848847,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n9.c_ang_hough": {
+  "value": -1.5566534086630574e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n9.c_ang_rh": {
+  "value": -1.6204444444444446e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m4n9.slowing_pct": {
+  "value": -3.9366382476171413,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n10.c_ang_hough": {
+  "value": -1.2855624517883682e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n10.c_ang_rh": {
+  "value": -1.3258181818181818e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n10.slowing_pct": {
+  "value": -3.0362934059788182,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n11.c_ang_hough": {
+  "value": -1.0754125337090133e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n11.c_ang_rh": {
+  "value": -1.1048484848484849e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n11.slowing_pct": {
+  "value": -2.6642522973191474,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n12.c_ang_hough": {
+  "value": -9.129809163182193e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n12.c_ang_rh": {
+  "value": -9.348717948717947e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n12.slowing_pct": {
+  "value": -2.341591507376428,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n5.c_ang_hough": {
+  "value": -4.789934327031419e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n5.c_ang_rh": {
+  "value": -4.861333333333333e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n5.slowing_pct": {
+  "value": -1.468712417071727,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n6.c_ang_hough": {
+  "value": -3.3393489725545725e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n6.c_ang_rh": {
+  "value": -3.4723809523809526e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n6.slowing_pct": {
+  "value": -3.8311458809023313,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n7.c_ang_hough": {
+  "value": -2.496681989514793e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n7.c_ang_rh": {
+  "value": -2.6042857142857146e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n7.slowing_pct": {
+  "value": -4.131794149185131,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n8.c_ang_hough": {
+  "value": -1.9473685450825293e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n8.c_ang_rh": {
+  "value": -2.0255555555555557e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n8.slowing_pct": {
+  "value": -3.8600279443622543,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n9.c_ang_hough": {
+  "value": -1.5645572867933392e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n9.c_ang_rh": {
+  "value": -1.6204444444444442e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m5n9.slowing_pct": {
+  "value": -3.44887835202925,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n10.c_ang_hough": {
+  "value": -1.290866365511315e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n10.c_ang_rh": {
+  "value": -1.3258181818181818e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n10.slowing_pct": {
+  "value": -2.636245058800968,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n11.c_ang_hough": {
+  "value": -1.0784792388148084e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n11.c_ang_rh": {
+  "value": -1.1048484848484849e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n11.slowing_pct": {
+  "value": -2.3866843639915647,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n12.c_ang_hough": {
+  "value": -9.14838052587214e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n12.c_ang_rh": {
+  "value": -9.348717948717949e-07,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n12.slowing_pct": {
+  "value": -2.1429400688388833,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n6.c_ang_hough": {
+  "value": -3.4384123376134604e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n6.c_ang_rh": {
+  "value": -3.472380952380952e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n6.slowing_pct": {
+  "value": -0.9782513852404473,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n7.c_ang_hough": {
+  "value": -2.5374744212347074e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n7.c_ang_rh": {
+  "value": -2.6042857142857142e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n7.slowing_pct": {
+  "value": -2.565436376067187,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n8.c_ang_hough": {
+  "value": -1.96639043458549e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n8.c_ang_rh": {
+  "value": -2.0255555555555553e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n8.slowing_pct": {
+  "value": -2.920933015527083,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n9.c_ang_hough": {
+  "value": -1.5742587810909074e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n9.c_ang_rh": {
+  "value": -1.6204444444444444e-06,
+  "uncertainty": null,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.m6n9.slowing_pct": {
+  "value": -2.850184929935784,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": null
+ },
+ "hough.max_imag_sigma": {
+  "value": 4.2327253553126766e-16,
+  "uncertainty": null,
+  "unit": "units of 2 Omega",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": "all modes neutral to round-off"
+ },
+ "hough.n_modes": {
+  "value": 57.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": "exact"
+ },
+ "hough.slowing_max_pct": {
+  "value": 40.38013942166179,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": "at (m, n) = (1, 2)"
+ },
+ "hough.slowing_min_pct": {
+  "value": 0.9782513852404473,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044, Legendre truncation 60",
+  "note": "at (m, n) = (6, 6); m = 1-6, n = m-12"
+ },
+ "obs.250.50N.zonal.any_separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.250.50N.zonal.m4.c_intrinsic": {
+  "value": -22.102814449814936,
+  "uncertainty": 0.5455351640987138,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.250.50N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.250.50N.zonal.m5.c_intrinsic": {
+  "value": -21.81648854955563,
+  "uncertainty": 0.39790018779450453,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.250.50N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.250.50N.zonal.m6.c_intrinsic": {
+  "value": -14.073995847783628,
+  "uncertainty": 1.4791755810615976,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.250.50N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, ncep, 250 hPa, 50 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.500.40N.band.any_separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.500.40N.band.m4.c_intrinsic": {
+  "value": -17.66185486755548,
+  "uncertainty": 1.4998313150962235,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.40N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind",
+  "note": null
+ },
+ "obs.500.40N.band.m5.c_intrinsic": {
+  "value": -17.252412101191535,
+  "uncertainty": 0.7894049885144857,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.40N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind",
+  "note": null
+ },
+ "obs.500.40N.band.m6.c_intrinsic": {
+  "value": -7.483920081647593,
+  "uncertainty": 3.9370815048987193,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.40N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, band-mean wind",
+  "note": null
+ },
+ "obs.500.40N.zonal.any_separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.500.40N.zonal.m4.c_intrinsic": {
+  "value": -19.094023922359632,
+  "uncertainty": 1.7179556318389764,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.40N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.500.40N.zonal.m5.c_intrinsic": {
+  "value": -18.70589337923771,
+  "uncertainty": 1.0278136920665586,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.40N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.500.40N.zonal.m6.c_intrinsic": {
+  "value": -9.61731846583221,
+  "uncertainty": 5.236102010015973,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.40N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 40 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.500.50N.band.any_separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.500.50N.band.m4.c_intrinsic": {
+  "value": -13.71690773622506,
+  "uncertainty": 0.7641200580337276,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.50N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind",
+  "note": null
+ },
+ "obs.500.50N.band.m5.c_intrinsic": {
+  "value": -11.7501673459401,
+  "uncertainty": 3.5943424381816156,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.50N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind",
+  "note": null
+ },
+ "obs.500.50N.band.m6.c_intrinsic": {
+  "value": -5.894468462416948,
+  "uncertainty": 1.6967662562383845,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.50N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, band-mean wind",
+  "note": null
+ },
+ "obs.500.50N.zonal.any_separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.500.50N.zonal.m4.c_intrinsic": {
+  "value": -13.655563531369513,
+  "uncertainty": 0.6547932539054926,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.50N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.500.50N.zonal.m5.c_intrinsic": {
+  "value": -11.715585827746768,
+  "uncertainty": 3.6943610637626594,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.50N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.500.50N.zonal.m6.c_intrinsic": {
+  "value": -5.8219582656982505,
+  "uncertainty": 1.5331328002322835,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.50N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 50 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.500.60N.band.any_separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.500.60N.band.m4.c_intrinsic": {
+  "value": -6.719119774853401,
+  "uncertainty": 1.0400275492958766,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.60N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind",
+  "note": null
+ },
+ "obs.500.60N.band.m5.c_intrinsic": {
+  "value": -6.934957944025035,
+  "uncertainty": 0.36325877690976627,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.60N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind",
+  "note": null
+ },
+ "obs.500.60N.band.m6.c_intrinsic": {
+  "value": -4.0551971375376805,
+  "uncertainty": 3.1528501051979925,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.60N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, band-mean wind",
+  "note": null
+ },
+ "obs.500.60N.zonal.any_separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.500.60N.zonal.m4.c_intrinsic": {
+  "value": -4.75382080564896,
+  "uncertainty": 0.9968845489930629,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.60N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.500.60N.zonal.m5.c_intrinsic": {
+  "value": -4.979482947937732,
+  "uncertainty": 0.2892976992452323,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.60N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.500.60N.zonal.m6.c_intrinsic": {
+  "value": -2.862038442398882,
+  "uncertainty": 2.2836376649613386,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind",
+  "note": "peak of the westward moving-frame spectrum; a speed only if separable"
+ },
+ "obs.500.60N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "DJF 2013/14 and 2015/16, era5+ncep, 500 hPa, 60 N, zonal-mean wind",
+  "note": null
+ },
+ "obs.above_threshold_ground_stationary": {
+  "value": 9.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": "exact"
+ },
+ "obs.any_separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "all levels, latitudes, winds",
+  "note": null
+ },
+ "obs.false_positive_rate_null_pct": {
+  "value": 5.0,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "tests/test_process_reanalysis.py",
+  "window": "1000 records x m = 4-6, white and red noise",
+  "note": "declared bound; measured 3.9% (white) and 4.7% (red) on 3000 trials"
+ },
+ "obs.member_tests": {
+  "value": 78.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": "exact"
+ },
+ "obs.member_tests_above_threshold": {
+  "value": 9.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": "exact"
+ },
+ "obs.speed_resolution_50N_m5": {
+  "value": 0.6618258262441259,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "90-day record",
+  "note": "one frequency bin, 2 pi / T, converted to a phase speed at m = 5"
+ },
+ "obs.ubar.250.50N.zonal.2013-14.ncep": {
+  "value": 22.214853690288685,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.250.50N.zonal.2015-16.ncep": {
+  "value": 21.81915281122432,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.band.2013-14.era5": {
+  "value": 16.959372749138097,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.band.2013-14.era5_minus_ncep": {
+  "value": 0.13190775364719087,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.band.2013-14.ncep": {
+  "value": 16.827464995490907,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.band.2015-16.era5": {
+  "value": 18.294989373786176,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.band.2015-16.era5_minus_ncep": {
+  "value": 0.25322333696624355,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.band.2015-16.ncep": {
+  "value": 18.041766036819933,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.zonal.2013-14.era5": {
+  "value": 18.372629229316004,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.zonal.2013-14.era5_minus_ncep": {
+  "value": 0.36855457367720135,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.zonal.2013-14.ncep": {
+  "value": 18.004074655638803,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.zonal.2015-16.era5": {
+  "value": 20.01446375235533,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.zonal.2015-16.era5_minus_ncep": {
+  "value": 0.47056436260163537,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.40N.zonal.2015-16.ncep": {
+  "value": 19.543899389753694,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.band.2013-14.era5": {
+  "value": 13.74554629090956,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.band.2013-14.era5_minus_ncep": {
+  "value": 0.04880567041284678,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.band.2013-14.ncep": {
+  "value": 13.696740620496714,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.band.2015-16.era5": {
+  "value": 13.717662457368455,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.band.2015-16.era5_minus_ncep": {
+  "value": -0.018948718299396816,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.band.2015-16.ncep": {
+  "value": 13.736611175667852,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.zonal.2013-14.era5": {
+  "value": 13.789967134852468,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.zonal.2013-14.era5_minus_ncep": {
+  "value": -0.0769685527424766,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.zonal.2013-14.ncep": {
+  "value": 13.866935687594944,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.zonal.2015-16.era5": {
+  "value": 13.445665018520657,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.zonal.2015-16.era5_minus_ncep": {
+  "value": -0.15295811955906835,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.50N.zonal.2015-16.ncep": {
+  "value": 13.598623138079725,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.band.2013-14.era5": {
+  "value": 6.830882294748144,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.band.2013-14.era5_minus_ncep": {
+  "value": -0.30495647886491817,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.band.2013-14.ncep": {
+  "value": 7.135838773613062,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.band.2015-16.era5": {
+  "value": 6.865724909827065,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.band.2015-16.era5_minus_ncep": {
+  "value": -0.3518064554275808,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.band.2015-16.ncep": {
+  "value": 7.217531365254646,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.zonal.2013-14.era5": {
+  "value": 4.999206510208271,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.zonal.2013-14.era5_minus_ncep": {
+  "value": -0.12894488655490566,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.zonal.2013-14.ncep": {
+  "value": 5.128151396763177,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.zonal.2015-16.era5": {
+  "value": 4.927718690667251,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.zonal.2015-16.era5_minus_ncep": {
+  "value": -0.2293923075399018,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.500.60N.zonal.2015-16.ncep": {
+  "value": 5.157110998207153,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": null
+ },
+ "obs.ubar.max_dataset_spread": {
+  "value": 0.47056436260163537,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": null,
+  "note": "ERA5 minus NCEP, largest |.|"
+ },
+ "omega.c_over_rh_max": {
+  "value": 0.955532754210839,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "P-09, P-10, P-11 (0.5, 1, 2 Omega_0), (m, n) = (2, 4), L1",
+  "note": null
+ },
+ "omega.c_over_rh_min": {
+  "value": 0.5958255426677923,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "P-09, P-10, P-11 (0.5, 1, 2 Omega_0), (m, n) = (2, 4), L1",
+  "note": null
+ },
+ "omega.loglog_slope": {
+  "value": 0.6592923224508863,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "P-09, P-10, P-11 (0.5, 1, 2 Omega_0), (m, n) = (2, 4), L1",
+  "note": "RH predicts exactly 1"
+ },
+ "omega.loglog_slope_hough": {
+  "value": 0.6551096639923498,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "P-09, P-10, P-11 (0.5, 1, 2 Omega_0), (m, n) = (2, 4), L1",
+  "note": "Hough at each run's eps"
+ },
+ "pred.40N.m4n4.c_hough": {
+  "value": -34.75812542973596,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m4n4.c_rh": {
+  "value": -35.589609939870904,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m4n5.c_hough": {
+  "value": -22.283591615649236,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m4n5.c_rh": {
+  "value": -23.7264066265806,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m4n6.c_hough": {
+  "value": -15.913199449941395,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m4n6.c_rh": {
+  "value": -16.947433304700432,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m4n7.c_hough": {
+  "value": -12.024554251940712,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m4n7.c_rh": {
+  "value": -12.710574978525322,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m5n5.c_hough": {
+  "value": -23.37793394633108,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m5n5.c_rh": {
+  "value": -23.7264066265806,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m5n6.c_hough": {
+  "value": -16.29815241172873,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m5n6.c_rh": {
+  "value": -16.947433304700432,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m5n7.c_hough": {
+  "value": -12.185400185234824,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m5n7.c_rh": {
+  "value": -12.710574978525322,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m5n8.c_hough": {
+  "value": -9.504400291917324,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m5n8.c_rh": {
+  "value": -9.886002761075252,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m6n6.c_hough": {
+  "value": -16.7816448036345,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m6n6.c_rh": {
+  "value": -16.947433304700432,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m6n7.c_hough": {
+  "value": -12.384493264418941,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m6n7.c_rh": {
+  "value": -12.710574978525322,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m6n8.c_hough": {
+  "value": -9.597239242511083,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m6n8.c_rh": {
+  "value": -9.886002761075252,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.40N.m6n9.c_hough": {
+  "value": -7.683386720164839,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.40N.m6n9.c_rh": {
+  "value": -7.908802208860201,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m4n4.c_hough": {
+  "value": -29.16553022850509,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m4n4.c_rh": {
+  "value": -29.86322857428894,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m4n5.c_hough": {
+  "value": -18.698153505996405,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m4n5.c_rh": {
+  "value": -19.908819049525956,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m4n6.c_hough": {
+  "value": -13.352759789296321,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m4n6.c_rh": {
+  "value": -14.220585035375686,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m4n7.c_hough": {
+  "value": -10.089799037874647,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m4n7.c_rh": {
+  "value": -10.665438776531763,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m5n5.c_hough": {
+  "value": -19.61641575205323,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m5n5.c_rh": {
+  "value": -19.908819049525956,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m5n6.c_hough": {
+  "value": -13.675773677552677,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m5n6.c_rh": {
+  "value": -14.220585035375686,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m5n7.c_hough": {
+  "value": -10.224764801178104,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m5n7.c_rh": {
+  "value": -10.665438776531763,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m5n8.c_hough": {
+  "value": -7.97513877950906,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m5n8.c_rh": {
+  "value": -8.295341270635816,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m6n6.c_hough": {
+  "value": -14.081471965277828,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m6n6.c_rh": {
+  "value": -14.220585035375686,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m6n7.c_hough": {
+  "value": -10.391823730491444,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m6n7.c_rh": {
+  "value": -10.665438776531763,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m6n8.c_hough": {
+  "value": -8.05303990871117,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m6n8.c_rh": {
+  "value": -8.295341270635816,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.50N.m6n9.c_hough": {
+  "value": -6.447126963082729,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.50N.m6n9.c_rh": {
+  "value": -6.636273016508653,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m4n4.c_hough": {
+  "value": -22.68675514975149,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m4n4.c_rh": {
+  "value": -23.229468120000007,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m4n5.c_hough": {
+  "value": -14.544581463786084,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m4n5.c_rh": {
+  "value": -15.486312080000003,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m4n6.c_hough": {
+  "value": -10.386603279275956,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m4n6.c_rh": {
+  "value": -11.06165148571429,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m4n7.c_hough": {
+  "value": -7.8484703857274285,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m4n7.c_rh": {
+  "value": -8.296238614285716,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m5n5.c_hough": {
+  "value": -15.258862691534564,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m5n5.c_rh": {
+  "value": -15.486312080000003,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m5n6.c_hough": {
+  "value": -10.637863480459576,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m5n6.c_rh": {
+  "value": -11.06165148571429,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m5n7.c_hough": {
+  "value": -7.953455112618222,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m5n7.c_rh": {
+  "value": -8.296238614285716,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m5n8.c_hough": {
+  "value": -6.203556710900358,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m5n8.c_rh": {
+  "value": -6.452630033333336,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m6n6.c_hough": {
+  "value": -10.95344072682482,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m6n6.c_rh": {
+  "value": -11.06165148571429,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m6n7.c_hough": {
+  "value": -8.0834038910295,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m6n7.c_rh": {
+  "value": -8.296238614285716,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m6n8.c_hough": {
+  "value": -6.264153032319885,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m6n8.c_rh": {
+  "value": -6.452630033333336,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "pred.60N.m6n9.c_hough": {
+  "value": -5.014974515631007,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/hough_dispersion.json",
+  "window": "eps = 8.8044",
+  "note": null
+ },
+ "pred.60N.m6n9.c_rh": {
+  "value": -5.162104026666668,
+  "uncertainty": null,
+  "unit": "m s^-1",
+  "source": "closed form -2 Omega a cos(phi)/[n(n+1)]",
+  "window": null,
+  "note": null
+ },
+ "run.I-00.fit_window_end_d": {
+  "value": 5.0000000000000515,
+  "uncertainty": null,
+  "unit": "d",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.fit_window_start_d": {
+  "value": 2.4999999999999867,
+  "uncertainty": null,
+  "unit": "d",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.m_star_fit": {
+  "value": 6.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": "largest fitted sigma over m = 4-8"
+ },
+ "run.I-00.share_day5_m4": {
+  "value": 0.02293902362898963,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.share_day5_m5": {
+  "value": 0.22119261256236541,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.share_day5_m6": {
+  "value": 0.28575782922480597,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.share_day5_m7": {
+  "value": 0.04119869858416312,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.share_day5_m8": {
+  "value": 0.013510831977761224,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.sigma_m4": {
+  "value": 8.154594700626472e-06,
+  "uncertainty": 1.4372272431746796e-06,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": "uncertainty = larger of slope s.e. and half the window-trim range"
+ },
+ "run.I-00.sigma_m5": {
+  "value": 1.283968734319428e-05,
+  "uncertainty": 1.2637439339493862e-06,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": "uncertainty = larger of slope s.e. and half the window-trim range"
+ },
+ "run.I-00.sigma_m6": {
+  "value": 1.4425073988516367e-05,
+  "uncertainty": 1.2523755019054503e-06,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": "uncertainty = larger of slope s.e. and half the window-trim range"
+ },
+ "run.I-00.sigma_m7": {
+  "value": 1.2862785145986432e-05,
+  "uncertainty": 1.678700274325124e-06,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": "uncertainty = larger of slope s.e. and half the window-trim range"
+ },
+ "run.I-00.sigma_m8": {
+  "value": 1.3259147072434309e-05,
+  "uncertainty": 1.1069620232232454e-06,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": "uncertainty = larger of slope s.e. and half the window-trim range"
+ },
+ "run.I-00.wall_s": {
+  "value": 163.406,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/I-00/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.I-00.window_spread_pct_m4": {
+  "value": 34.22888818445535,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.window_spread_pct_m5": {
+  "value": 19.003639720733563,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.window_spread_pct_m6": {
+  "value": 16.901881540551912,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.window_spread_pct_m7": {
+  "value": 25.304644892811513,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.I-00.window_spread_pct_m8": {
+  "value": 18.103858641759253,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": null
+ },
+ "run.P-02.agreement_pp": {
+  "value": 0.1648827374640338,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": "gate <= 0.1 pp"
+ },
+ "run.P-02.agreement_pp_30N": {
+  "value": 0.012362587080061438,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "full record, 30 N, interpolated snapshots",
+  "note": "diagnostic only, not gated; aliasing risk marginal"
+ },
+ "run.P-02.amplitude_change_pct": {
+  "value": -4.948219283797317,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-02.c_ang": {
+  "value": -9.766699611746703e-06,
+  "uncertainty": 3.882382094831873e-09,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": "standard error of the phase fit; no resolution-ladder error bar exists"
+ },
+ "run.P-02.gate": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-02.hough_slowing_pct": {
+  "value": -19.802571066481832,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-02.m": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-02.n": {
+  "value": 3.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-02.omega_ratio": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "Omega_0",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-02.slowing_pct": {
+  "value": -19.6376883290178,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-02.wall_s": {
+  "value": 353.813,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/P-02/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-04.agreement_pp": {
+  "value": 0.044845924284964145,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": "gate <= 0.1 pp"
+ },
+ "run.P-04.agreement_pp_30N": {
+  "value": 61.79799351608417,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "full record, 30 N, interpolated snapshots",
+  "note": "diagnostic only, not gated; aliasing risk marginal"
+ },
+ "run.P-04.amplitude_change_pct": {
+  "value": 0.04214396304671464,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-04.c_ang": {
+  "value": -4.2809811222147475e-06,
+  "uncertainty": 2.4477966415508107e-09,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": "standard error of the phase fit; no resolution-ladder error bar exists"
+ },
+ "run.P-04.gate": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-04.hough_slowing_pct": {
+  "value": -11.893282390003002,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-04.m": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-04.n": {
+  "value": 5.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-04.omega_ratio": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "Omega_0",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-04.slowing_pct": {
+  "value": -11.938128314287965,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-04.wall_s": {
+  "value": 402.981,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/P-04/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-06.status": {
+  "value": "not run",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-09.agreement_pp": {
+  "value": 0.08898569953728064,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": "gate <= 0.1 pp"
+ },
+ "run.P-09.agreement_pp_30N": {
+  "value": 0.29025726496243465,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "full record, 30 N, interpolated snapshots",
+  "note": "diagnostic only, not gated; aliasing risk none"
+ },
+ "run.P-09.amplitude_change_pct": {
+  "value": 1.0109879767562946,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": null
+ },
+ "run.P-09.c_ang": {
+  "value": -3.483872421852719e-06,
+  "uncertainty": 7.443280991648509e-10,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": "standard error of the phase fit; no resolution-ladder error bar exists"
+ },
+ "run.P-09.gate": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": null
+ },
+ "run.P-09.hough_slowing_pct": {
+  "value": -4.535710278453376,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": null
+ },
+ "run.P-09.m": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-09.n": {
+  "value": 4.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-09.omega_ratio": {
+  "value": 0.5,
+  "uncertainty": null,
+  "unit": "Omega_0",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-09.slowing_pct": {
+  "value": -4.446724578916095,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": null
+ },
+ "run.P-09.wall_s": {
+  "value": 304.401,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/P-09/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-10.agreement_pp": {
+  "value": 0.05069687372633025,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": "gate <= 0.1 pp"
+ },
+ "run.P-10.agreement_pp_30N": {
+  "value": 0.003218374953029013,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "full record, 30 N, interpolated snapshots",
+  "note": "diagnostic only, not gated; aliasing risk none"
+ },
+ "run.P-10.amplitude_change_pct": {
+  "value": -1.7294180888324129,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-10.c_ang": {
+  "value": -6.145949270416044e-06,
+  "uncertainty": 1.4024926515105108e-09,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": "standard error of the phase fit; no resolution-ladder error bar exists"
+ },
+ "run.P-10.gate": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-10.hough_slowing_pct": {
+  "value": -15.767245551509601,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-10.m": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-10.n": {
+  "value": 4.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-10.omega_ratio": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "Omega_0",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-10.slowing_pct": {
+  "value": -15.71654867778327,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-10.wall_s": {
+  "value": 445.142,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/P-10/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-11.agreement_pp": {
+  "value": 0.3996500579819928,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": "gate <= 0.1 pp"
+ },
+ "run.P-11.agreement_pp_30N": {
+  "value": 0.2849509632678049,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "full record, 30 N, interpolated snapshots",
+  "note": "diagnostic only, not gated; aliasing risk marginal"
+ },
+ "run.P-11.amplitude_change_pct": {
+  "value": 1.9417916292633342,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": null
+ },
+ "run.P-11.c_ang": {
+  "value": -8.689519714267083e-06,
+  "uncertainty": 7.582521161986075e-09,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": "standard error of the phase fit; no resolution-ladder error bar exists"
+ },
+ "run.P-11.gate": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": null
+ },
+ "run.P-11.hough_slowing_pct": {
+  "value": -40.81709579120276,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": null
+ },
+ "run.P-11.m": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-11.n": {
+  "value": 4.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-11.omega_ratio": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "Omega_0",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-11.slowing_pct": {
+  "value": -40.41744573322077,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": null
+ },
+ "run.P-11.wall_s": {
+  "value": 427.423,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/P-11/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-17.agreement_pp": {
+  "value": 0.04710672404668603,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.94 d, 45 N slice task 'height_45N', L0, eps = 8.8044",
+  "note": "gate <= 0.1 pp"
+ },
+ "run.P-17.agreement_pp_30N": {
+  "value": 0.04713755283390908,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "full record, 30 N, interpolated snapshots",
+  "note": "diagnostic only, not gated; aliasing risk none"
+ },
+ "run.P-17.amplitude_change_pct": {
+  "value": -6.148839025214725,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.94 d, 45 N slice task 'height_45N', L0, eps = 8.8044",
+  "note": null
+ },
+ "run.P-17.c_ang": {
+  "value": -6.1456874767014045e-06,
+  "uncertainty": 1.3546230470867416e-09,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.94 d, 45 N slice task 'height_45N', L0, eps = 8.8044",
+  "note": "standard error of the phase fit; no resolution-ladder error bar exists"
+ },
+ "run.P-17.gate": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.94 d, 45 N slice task 'height_45N', L0, eps = 8.8044",
+  "note": null
+ },
+ "run.P-17.hough_slowing_pct": {
+  "value": -15.767245551509601,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.94 d, 45 N slice task 'height_45N', L0, eps = 8.8044",
+  "note": null
+ },
+ "run.P-17.m": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-17.n": {
+  "value": 4.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-17.omega_ratio": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "Omega_0",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-17.slowing_pct": {
+  "value": -15.720138827462915,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.94 d, 45 N slice task 'height_45N', L0, eps = 8.8044",
+  "note": null
+ },
+ "run.P-17.wall_s": {
+  "value": 11.206,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/P-17/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.gate_pp": {
+  "value": 0.1,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py",
+  "window": null,
+  "note": "Session L6 regression tolerance, exact"
+ },
+ "stab.galewsky.efold_days_m6_evp": {
+  "value": 0.5578294671689418,
+  "uncertainty": null,
+  "unit": "d",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.m6_m7_gap_pct": {
+  "value": 0.07010860161343113,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.m_star_evp": {
+  "value": 6.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.nd_excess_pct_m6": {
+  "value": 43.83572148131627,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json and I-00 fit",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1); eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
+  "note": "nondivergent modal vs divergent nonlinear fit; consistent with, not a measurement of, the published bias"
+ },
+ "stab.galewsky.sigma_m10_evp": {
+  "value": 9.24705150719294e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": "not resolved (doubling filter)"
+ },
+ "stab.galewsky.sigma_m11_evp": {
+  "value": 2.5189690577381357e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": "not resolved (doubling filter)"
+ },
+ "stab.galewsky.sigma_m12_evp": {
+  "value": 4.884458287645839e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": "not resolved (doubling filter)"
+ },
+ "stab.galewsky.sigma_m1_evp": {
+  "value": 2.9880517145042194e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.sigma_m2_evp": {
+  "value": 5.710230227466537e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.sigma_m3_evp": {
+  "value": 7.550865018723718e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.sigma_m4_evp": {
+  "value": 1.4832428696982889e-05,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.sigma_m5_evp": {
+  "value": 1.8891128686311464e-05,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.sigma_m6_evp": {
+  "value": 2.07484092455962e-05,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.sigma_m7_evp": {
+  "value": 2.073386282601708e-05,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.sigma_m8_evp": {
+  "value": 1.890542914261132e-05,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": null
+ },
+ "stab.galewsky.sigma_m9_evp": {
+  "value": 1.5164132508927582e-05,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
+  "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
+  "note": "not resolved (doubling filter)"
+ },
+ "stab.ladder.S0.1450.sigma": {
+  "value": 5.610729627800201e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 3"
+ },
+ "stab.ladder.S0.1600.sigma": {
+  "value": 1.0338261359106377e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 7"
+ },
+ "stab.ladder.S0.1700.sigma": {
+  "value": 1.6956714499127572e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 8"
+ },
+ "stab.ladder.S0.1750.sigma": {
+  "value": 1.4955360489263369e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 7"
+ },
+ "stab.ladder.S0.1800.sigma": {
+  "value": 1.6428029078230639e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 7"
+ },
+ "stab.ladder.S0.1947.sigma": {
+  "value": 2.2779989397229584e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 8"
+ },
+ "stab.ladder.S0.2460.sigma": {
+  "value": 3.427433122645963e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 8"
+ },
+ "stab.ladder.S0.3107.sigma": {
+  "value": 5.019896325681524e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 7"
+ },
+ "stab.ladder.S0.3926.sigma": {
+  "value": 6.9636404669390975e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 7"
+ },
+ "stab.ladder.S0.4959.sigma": {
+  "value": 9.354961093847802e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 7"
+ },
+ "stab.ladder.S0.6265.sigma": {
+  "value": 1.2331783453768753e-05,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 7"
+ },
+ "stab.ladder.S0.7915.sigma": {
+  "value": 1.605627259329666e-05,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 7"
+ },
+ "stab.ladder.S1.0000.sigma": {
+  "value": 2.07484092455962e-05,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "m* = 6"
+ },
+ "stab.ladder_points": {
+  "value": 32.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "exact"
+ },
+ "stab.onset_S": {
+  "value": 0.15947265625,
+  "uncertainty": 0.010000000000000009,
+  "unit": "1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12; bisection bracket [0.1576, 0.1613]",
+  "note": "resolved-growth verdict is not monotone in S near onset: first growing sweep point 0.145, last non-growing 0.165; uncertainty is half that band"
+ },
+ "stab.onset_first_growing_S": {
+  "value": 0.145,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": null
+ },
+ "stab.onset_last_quiet_S": {
+  "value": 0.165,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": null
+ },
+ "stab.permitted_band_width": {
+  "value": 0.0866429341870385,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": null
+ },
+ "stab.ripa_S": {
+  "value": 0.07282972206296151,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": null
+ },
+ "stab.ripa_margin": {
+  "value": 7.828697209778095,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "smallest gravity-wave criticality margin on the ladder"
+ },
+ "stab.rk_S": {
+  "value": 0.07282972206296151,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_evp.py -> results/ee/shear_ladder.json",
+  "window": "nondivergent modal EVP, truncation 240/480, m = 1-12",
+  "note": "closed form"
+ }
+}

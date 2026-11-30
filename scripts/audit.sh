@@ -647,15 +647,16 @@ fi
 #     Session L6 built the first eleven. The EE evidence pack (2026-11-30)
 #     implemented the reanalysis stage, which must also keep its synthetic-data
 #     validation (tests/test_process_reanalysis.py) and its declared separability
-#     criterion. aggregate_results.py is named explicitly as the one remaining
-#     stub, so finishing it later cannot be mistaken for a regression.
+#     criterion. The ledger aggregator (aggregate_results.py) was implemented in
+#     the same pack and must keep writing results/ledger.json; no stub remains.
 miss49=""
 for f in src/diagnostics/slices.py src/diagnostics/conservation.py \
          src/diagnostics/spectra.py src/analysis/compute_error_norms.py \
          src/analysis/extract_hovmoller.py src/analysis/fit_phase_speed.py \
          src/analysis/fit_growth_rate.py src/analysis/spectral_decompose.py \
          src/analysis/extract_structure.py src/analysis/hough.py \
-         src/analysis/stability_evp.py src/analysis/process_reanalysis.py; do
+         src/analysis/stability_evp.py src/analysis/process_reanalysis.py \
+         src/analysis/aggregate_results.py; do
   if [ ! -f "$f" ]; then
     miss49="$miss49 [missing:$f]"
   elif grep -q "^# Implementation: Session" "$f"; then
@@ -669,12 +670,10 @@ grep -q "def separable_across" src/analysis/process_reanalysis.py 2>/dev/null \
   || miss49="$miss49 [reanalysis-not-hayashi-or-no-declared-criterion]"
 grep -q "test_known_westward_branch_is_recovered" tests/test_process_reanalysis.py 2>/dev/null \
   || miss49="$miss49 [reanalysis-synthetic-validation-missing]"
-for f in src/analysis/aggregate_results.py; do
-  grep -q "^# Implementation: Session" "$f" 2>/dev/null \
-    || miss49="$miss49 [expected-to-remain-a-stub:$f]"
-done
+grep -q "ledger.json" src/analysis/aggregate_results.py 2>/dev/null \
+  || miss49="$miss49 [aggregator-does-not-write-the-ledger]"
 if [ -z "$miss49" ]; then
-  pass "49. analysis-pipeline modules implemented, physics-first; reanalysis validated; aggregate stub still a stub"
+  pass "49. analysis-pipeline modules implemented, physics-first; reanalysis validated; ledger aggregator in place"
 else
   bad "49. analysis-pipeline module problems:$miss49"
 fi
