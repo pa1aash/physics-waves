@@ -778,5 +778,17 @@ else
   bad "56. the harness no longer runs correctly on more than one MPI rank"
 fi
 
+# 57. Every number in the EE evidence pack (docs/ee/) resolves to a key in
+#     results/ledger.json and matches it to the digits shown; no decimal or
+#     percentage is left uncited, and CSV values, uncertainties and windows match
+#     the ledger. The self-test proves the trace still catches fabricated values,
+#     unknown keys, uncited numbers and wrong uncertainties.
+if python scripts/ledger_trace.py --self-test >/dev/null 2>&1 \
+   && python scripts/ledger_trace.py >/dev/null 2>&1; then
+  pass "57. every number in docs/ee/ traces to the results ledger"
+else
+  bad "57. docs/ee/ carries a number that does not trace to results/ledger.json"
+fi
+
 echo "== $( [ "$fail" -eq 0 ] && echo "AUDIT PASSED" || echo "AUDIT FAILED ($fail check(s))" ) =="
 exit "$fail"
