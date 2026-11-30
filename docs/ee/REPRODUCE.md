@@ -34,6 +34,12 @@ python -m src.solver.harness configs/phase_speed/P-02.yaml   # n = 3 (gate faile
 python -m src.solver.harness configs/phase_speed/P-04.yaml   # n = 5 (diagnostic only)
 python -m src.solver.harness configs/phase_speed/P-09.yaml   # 0.5 Omega_0
 python -m src.solver.harness configs/phase_speed/P-11.yaml   # 2 Omega_0
+# Hough-eigenvector starts (initial_mode: hough), ~6 min each; run at most two at once
+python -m src.solver.harness configs/phase_speed/P-02-H.yaml
+python -m src.solver.harness configs/phase_speed/P-09-H.yaml
+python -m src.solver.harness configs/phase_speed/P-10-H.yaml
+python -m src.solver.harness configs/phase_speed/P-11-H.yaml
+python -m scripts.ee_hough_projection    # -> results/ee/hough_projection.json
 ```
 
 The harness applies the Nyquist cadence floor before attaching outputs and

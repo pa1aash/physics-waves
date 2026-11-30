@@ -157,6 +157,110 @@
    "window_count": 6,
    "phase_residual_rms_rad": 0.1653901905881421,
    "amplitude_wobble_rms_pct": 17.081856257233063
+  },
+  "P-02-H": {
+   "full_window_agreement_pp": 0.00018955941916232177,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    0.0001876459886815951,
+    0.00020141513983418236,
+    0.00026569819985411414,
+    0.000289582457092763,
+    0.0002502747214698786,
+    0.00020859876693890556
+   ],
+   "window_agreement_min_pp": 0.0001876459886815951,
+   "window_agreement_max_pp": 0.000289582457092763,
+   "window_gate_passes": 6,
+   "window_count": 6,
+   "phase_residual_rms_rad": 4.991819039150177e-05,
+   "amplitude_wobble_rms_pct": 0.016943460455869773
+  },
+  "P-09-H": {
+   "full_window_agreement_pp": 0.0007338634619777906,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    0.0003939708550619869,
+    0.0006219632892605631,
+    0.0008304046945299959,
+    0.0009955833717327778,
+    0.0011209474245266193,
+    0.0011822687987610436
+   ],
+   "window_agreement_min_pp": 0.0003939708550619869,
+   "window_agreement_max_pp": 0.0011822687987610436,
+   "window_gate_passes": 6,
+   "window_count": 6,
+   "phase_residual_rms_rad": 2.2704164946609954e-05,
+   "amplitude_wobble_rms_pct": 0.043836500571738414
+  },
+  "P-10-H": {
+   "full_window_agreement_pp": 0.00040122309877865803,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    0.0006799829494585907,
+    0.0005353775390908311,
+    0.0003886314258512158,
+    0.00030567507075573985,
+    0.00029218584821677496,
+    0.0002716696974491839
+   ],
+   "window_agreement_min_pp": 0.0002716696974491839,
+   "window_agreement_max_pp": 0.0006799829494585907,
+   "window_gate_passes": 6,
+   "window_count": 6,
+   "phase_residual_rms_rad": 4.552902502292482e-05,
+   "amplitude_wobble_rms_pct": 0.04595607600795536
+  },
+  "P-11-H": {
+   "full_window_agreement_pp": 0.0028930204235280144,
+   "window_days": 15,
+   "window_starts_days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "window_agreement_pp": [
+    0.002527280980679336,
+    0.002920512556244148,
+    0.003238889423641922,
+    0.0034511839717268344,
+    0.00354593194084174,
+    0.003531891910945717
+   ],
+   "window_agreement_min_pp": 0.002527280980679336,
+   "window_agreement_max_pp": 0.00354593194084174,
+   "window_gate_passes": 6,
+   "window_count": 6,
+   "phase_residual_rms_rad": 0.00011318774579736934,
+   "amplitude_wobble_rms_pct": 0.06974288662305178
   }
  }
 }

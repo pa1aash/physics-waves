@@ -122,6 +122,7 @@ def run_entries(ledger: dict) -> None:
         r["gate_pp"], "pp", "scripts/ee_runs.py", note="Session L6 regression tolerance, exact"
     )
     omegas = []
+    hough_family = []
     for run_id, row in r["phase_runs"].items():
         if "measured_c_angular_rad_s" not in row:
             ledger[f"run.{run_id}.status"] = _entry("not run", "-", src)
@@ -160,7 +161,14 @@ def run_entries(ledger: dict) -> None:
         ledger[f"{k}.m"] = _entry(row["wavenumber_m"], "1", src, note="exact")
         ledger[f"{k}.n"] = _entry(row["degree_n"], "1", src, note="exact")
         ledger[f"{k}.omega_ratio"] = _entry(row["omega_s"] / OMEGA0, "Omega_0", src, note="exact")
+        hough_start = row.get("initial_mode") == "hough"
+        ledger[f"{k}.initial_mode"] = _entry(row.get("initial_mode", "legendre"), "-", src)
         if row["wavenumber_m"] == 2 and row["degree_n"] == 4 and row["resolution"] == "L1":
+            if hough_start:
+                hough_family.append(
+                    (row["omega_s"], row["measured_c_angular_rad_s"], row["gate_pass"], run_id)
+                )
+                continue
             omegas.append(
                 (row["omega_s"], row["measured_c_angular_rad_s"], row["hough_c_angular_rad_s"])
             )
@@ -186,6 +194,7 @@ def run_entries(ledger: dict) -> None:
             and row.get("degree_n") == 4
             and row.get("resolution") == "L1"
             and row.get("gate_pass")
+            and row.get("initial_mode", "legendre") != "hough"
         ]
         if len(gated) >= 2:
             win2 = "gate-passing members only: P-09, P-10 (0.5, 1 Omega_0), (m, n) = (2, 4), L1"
@@ -193,6 +202,24 @@ def run_entries(ledger: dict) -> None:
             ghs = np.polyfit(np.log(om[gated]), np.log(np.abs(ch[gated])), 1)[0]
             ledger["omega.loglog_slope_gated"] = _entry(gs, "1", src, win2, note="two points")
             ledger["omega.loglog_slope_hough_gated"] = _entry(ghs, "1", src, win2)
+
+    # Rotation exponent from the Hough-mode starts (P-09-H, P-10-H, P-11-H): one
+    # initial condition throughout, and only runs that pass the unchanged gate.
+    passing = sorted(x for x in hough_family if x[2])
+    if len(passing) >= 2:
+        om_h = np.array([x[0] for x in passing])
+        c_h = np.array([x[1] for x in passing])
+        ids = ", ".join(x[3] for x in passing)
+        win3 = f"Hough-mode starts passing the gate: {ids}, (m, n) = (2, 4), L1"
+        slope_h = np.polyfit(np.log(om_h), np.log(np.abs(c_h)), 1)[0]
+        hough_c = [r["phase_runs"][x[3]]["hough_c_angular_rad_s"] for x in passing]
+        slope_hh = np.polyfit(np.log(om_h), np.log(np.abs(hough_c)), 1)[0]
+        note = f"{len(passing)} points" + ("" if len(passing) > 2 else "; two points")
+        ledger["omega.loglog_slope_hough_start"] = _entry(slope_h, "1", src, win3, note=note)
+        ledger["omega.loglog_slope_hough_start_eig"] = _entry(
+            slope_hh, "1", src, win3, note="Hough eigenvalue at the same runs' eps"
+        )
+        ledger["omega.hough_start_points"] = _entry(len(passing), "1", src, win3, note="exact")
 
     g = r["galewsky"]
     win_g = None
@@ -424,6 +451,37 @@ def reanalysis_entries(ledger: dict) -> None:
                     )
 
 
+def projection_entries(ledger: dict) -> None:
+    """Legendre start projected onto Hough modes (scripts/ee_hough_projection.py)."""
+    pj = _load("hough_projection.json")
+    if pj is None:
+        return
+    src = "scripts/ee_hough_projection.py -> results/ee/hough_projection.json"
+    for run_id, row in pj["runs"].items():
+        k = f"proj.{run_id}"
+        win = f"linear operator, eps = {row['lambs_parameter']:.4f}, truncation m + 60"
+        second = row["by_energy"][0]
+        ledger[f"{k}.energy_outside_pct"] = _entry(row["energy_outside_target_pct"], "%", src, win)
+        ledger[f"{k}.second_mode_energy_pct"] = _entry(
+            100 * second["energy_fraction"], "%", src, win, note=second["mode"]
+        )
+        ledger[f"{k}.second_mode_degree"] = _entry(
+            int(second["mode"].rsplit(" ", 1)[1]), "1", src, win, note="dominant vorticity degree"
+        )
+        ledger[f"{k}.beat_period_pred_d"] = _entry(second["beat_period_days"], "d", src, win)
+        ledger[f"{k}.amplitude_wobble_pred_pct"] = _entry(
+            second["predicted_amplitude_wobble_rms_pct"], "%", src, win, note="45 N, a / sqrt(2)"
+        )
+        obs = row["observed"]
+        ledger[f"{k}.beat_period_obs_d"] = _entry(
+            obs["phase_residual_peak_period_days"],
+            "d",
+            src,
+            "peak of the phase-residual spectrum, 20-day record, 45 N",
+            note="resolution about a day (two to three beat cycles)",
+        )
+
+
 def window_entries(ledger: dict) -> None:
     w = _load("window_sensitivity.json")
     if w is None:
@@ -459,6 +517,7 @@ def build() -> dict:
         eps_entries,
         run_entries,
         window_entries,
+        projection_entries,
         ladder_entries,
         reanalysis_entries,
     ):

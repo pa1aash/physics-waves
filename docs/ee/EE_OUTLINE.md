@@ -65,10 +65,10 @@ word count. Presentation (D) is carried by the six figures and four tables
 - Speed: −6.146e-06 rad s⁻¹ [L:run.P-10.c_ang], fit standard error 1.4e-09 rad s⁻¹ [L:run.P-10.c_ang#unc].
 - Linear regime: amplitude change over the fit window −1.7% [L:run.P-10.amplitude_change_pct] (no breakdown).
 - Degree dependence: n = 5 agrees to 0.045 pp [L:run.P-04.agreement_pp] (diagnostic run).
-- Gate failure: n = 3 disagrees by 0.165 pp [L:run.P-02.agreement_pp]; family stopped. Cause: phase wobble from a second excited mode makes the verdict window-dependent; P-10 ranges 0.026 [L:run.P-10.window_agreement_min_pp] to 0.131 pp [L:run.P-10.window_agreement_max_pp] over 15-day windows (LIMITATIONS L16).
-- Rotation: speed scales as Ω to the power 0.659 [L:omega.loglog_slope] (includes failed P-11); Hough at each run's ε gives 0.655 [L:omega.loglog_slope_hough]: not linear. Gate-passing runs only: 0.819 [L:omega.loglog_slope_gated] against Hough 0.819 [L:omega.loglog_slope_hough_gated].
+- Gate failure and its cause: started from a Legendre harmonic, n = 3 disagrees by 0.165 pp [L:run.P-02.agreement_pp] and twice-Earth rotation by 0.40 pp [L:run.P-11.agreement_pp]. A Legendre harmonic is not a Hough mode: 2.0% [L:proj.P-02.energy_outside_pct] (P-02) and 14.8% [L:proj.P-11.energy_outside_pct] (P-11) of its energy sits mainly in the Rossby mode two degrees up, predicting beats of 6.66 d [L:proj.P-02.beat_period_pred_d] and 9.92 d [L:proj.P-11.beat_period_pred_d], observed at 6.67 d [L:proj.P-02.beat_period_obs_d] and 10.0 d [L:proj.P-11.beat_period_obs_d]. Restarted from the Hough eigenvector, both pass, at 0.0002 pp [L:run.P-02-H.agreement_pp] and 0.0029 pp [L:run.P-11-H.agreement_pp], in all six 15-day windows (LIMITATIONS L9, L16).
+- Rotation: from the three Hough-start runs (all gate-passing) the speed scales as Ω to the power 0.655 [L:omega.loglog_slope_hough_start], matching the Hough eigenvalues' 0.655 [L:omega.loglog_slope_hough_start_eig]: not linear. The Legendre-start family gave 0.659 [L:omega.loglog_slope] (with failed P-11); its two passing members alone gave 0.819 [L:omega.loglog_slope_gated], a local slope over half to once Earth's rotation.
 - Beta ∝ Ω gives c ∝ Ω only for a rigid lid; ε ∝ Ω² adds slowing: speed falls from 0.956 [L:omega.c_over_rh_max] to 0.596 [L:omega.c_over_rh_min] of Rossby–Haurwitz.
-- Gate: P-09 passes at 0.089 pp [L:run.P-09.agreement_pp]; P-11 fails at 0.40 pp [L:run.P-11.agreement_pp].
+- Gate (Legendre start): P-09 passes at 0.089 pp [L:run.P-09.agreement_pp]; P-11 fails at 0.40 pp [L:run.P-11.agreement_pp]. Hough start: P-09-H 0.0007 pp [L:run.P-09-H.agreement_pp], P-10-H 0.0004 pp [L:run.P-10-H.agreement_pp], P-11-H 0.0029 pp [L:run.P-11-H.agreement_pp].
 - Figures 1–3; `docs/ee/tables/table_waves.csv`, `table_hough.csv`.
 
 ## 5. Results II — the reanalysis test (B, C) — 550
@@ -104,7 +104,7 @@ word count. Presentation (D) is carried by the six figures and four tables
 
 ## 8. Conclusion (A, C) — 200
 
-- Waves: the beta effect, with the free-surface correction, accounts for the simulated propagation to within a few tenths of a percentage point (0.051 pp [L:run.P-10.agreement_pp] over the full window; window-dependent, L16).
+- Waves: the beta effect, with the free-surface correction, accounts for the simulated propagation of a Hough mode to within 0.003 pp [L:run.P-11-H.agreement_pp] at every rotation rate tried and in every fit window; a released Legendre harmonic agrees to a few tenths of a percentage point, the remainder being a beat with a second Rossby mode that the theory itself predicts (L16).
 - Instability: beta sets the threshold S = 0.0728 [L:stab.rk_S]; growth needs more shear, S = 0.159 [L:stab.onset_S].
 - Observation: no separable westward branch [L:obs.any_separable]; the test is answered in the negative at the levels tried.
 - [OPERATOR: reflection] (final evaluation of the question)

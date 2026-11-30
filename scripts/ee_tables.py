@@ -58,7 +58,9 @@ def _write(name, rows, fields=FIELDS):
 
 def waves():
     rows = []
-    for run in ("P-17", "P-10", "P-02", "P-04", "P-09", "P-11"):
+    legendre = ("P-17", "P-10", "P-02", "P-04", "P-09", "P-11")
+    hough_start = ("P-02-H", "P-09-H", "P-10-H", "P-11-H")
+    for run in legendre + hough_start:
         k = f"run.{run}"
         if f"{k}.c_ang" not in LEDGER:
             continue
@@ -75,6 +77,8 @@ def waves():
         "omega.loglog_slope_hough",
         "omega.c_over_rh_min",
         "omega.c_over_rh_max",
+        "omega.loglog_slope_hough_start",
+        "omega.loglog_slope_hough_start_eig",
     ):
         if key in LEDGER:
             rows.append(_row(key.replace("omega.", "rotation sweep: ").replace("_", " "), key))

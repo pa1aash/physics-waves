@@ -11,8 +11,12 @@ data source, the uncertainty, and what the figure does not show.
 The line is the rigid-lid Rossby–Haurwitz relation 2Ω/[n(n+1)], which is the
 same for every zonal wavenumber m; the coloured points are the divergent Hough
 eigenfrequencies at Earth's Lamb parameter 8.8044 [L:hough.eps_earth] for
-m = 1–6; the open squares are the time integrations at m = 2 and Earth rotation
-(P-17 at L0, and P-10, P-02, P-04 at L1). Every Hough point lies below the line:
+m = 1–6. Simulations at m = 2 and Earth rotation are marked by initial
+condition and gate verdict: open squares are Legendre-harmonic starts that pass
+the gate (P-17 at L0, P-10 and P-04 at L1), the open triangle is the
+Legendre start that fails it (P-02), and orange crosses are the same
+configurations restarted from the Hough eigenvector (P-02-H, P-10-H), which
+pass. Every Hough point lies below the line:
 the free surface slows every mode, by between 0.98% [L:hough.slowing_min_pct]
 and 40.4% [L:hough.slowing_max_pct], most at low degree.
 **Source.** `results/ee/hough_dispersion.json` (`scripts/ee_evp.py`) and
@@ -21,7 +25,7 @@ and 40.4% [L:hough.slowing_max_pct], most at low degree.
 than the symbols (for example 1.4e-09 rad s⁻¹ [L:run.P-10.c_ang#unc] on P-10's
 speed). P-02 failed the 0.1 pp [L:run.gate_pp] Hough gate with a disagreement of
 0.165 pp [L:run.P-02.agreement_pp] (**failed run, shown but not relied on**), and P-04 is included as a diagnostic only (its run
-family was stopped after P-02); see `docs/ee/READY_S2.md`. The phase-fit standard error understates the true uncertainty: refitting over shorter windows moves the agreement by about a tenth of a percentage point (`docs/ee/LIMITATIONS.md`, L16).
+family was stopped after P-02); see `docs/ee/READY_S2.md`. Restarted from the Hough eigenvector, n = 3 agrees to 0.0002 pp [L:run.P-02-H.agreement_pp]. For Legendre starts the phase-fit standard error understates the true uncertainty: the start excites a second Rossby mode, and refitting over shorter windows moves the agreement by about a tenth of a percentage point (`docs/ee/LIMITATIONS.md`, L16).
 **Does not show.** Any resolution-ladder error bar (none exists), any mode with
 m other than 2 in simulation, or the meridional structure of the modes.
 
@@ -36,9 +40,11 @@ textbook equivalent-barotropic closed form −m/[n(n+1)+ε], which at Earth's ε
 predicts 30.6% [L:eps.m2n4.equiv_barotropic_slowing_pct_earth] where the
 eigenvalue gives 15.8% [L:hough.m2n4.slowing_pct]: the closed form roughly
 doubles the slowing. Diamonds are the Hough values at the ε of each run;
-squares are the simulations (P-09 at half, P-10 and P-17 at once, and P-11 at
-twice Earth's rotation rate; ε scales as Ω²). **P-11 failed the Hough gate** and is
-shown but not relied on (see Figure 3).
+open squares and the open triangle are the Legendre-start simulations (P-09 at
+half, P-10 and P-17 at once, and P-11 at twice Earth's rotation rate; ε scales
+as Ω²); orange crosses are the Hough-eigenvector starts at the same three rates
+(P-09-H, P-10-H, P-11-H). **P-11 failed the Hough gate** (open triangle) and is
+shown but not relied on; P-11-H passes at 0.0029 pp [L:run.P-11-H.agreement_pp].
 **Source.** `results/ee/eps_sweep.json`, `results/ee/runs.json`.
 **Uncertainty.** Eigenvalues are truncation-converged; simulation error bars
 are the phase-fit standard error converted to a percentage, smaller than the
@@ -54,22 +60,27 @@ the rigid-lid Rossby–Haurwitz prediction, linear in Ω because beta is
 proportional to Ω. The curve is the Hough eigenfrequency computed continuously
 in Ω: because Lamb's parameter grows as Ω², the free-surface slowing grows with
 rotation and the curve bends away from the line. The simulations follow the
-curve, not the line: their speed scales as Ω to the power 0.659
-[L:omega.loglog_slope] against 0.655 [L:omega.loglog_slope_hough] for the
-Hough values at the same three rates, and falls from 0.956
+curve, not the line. Open symbols are Legendre-harmonic starts (triangle: failed
+the gate); orange crosses are Hough-eigenvector starts, all passing. From the
+Hough starts the speed scales as Ω to the power 0.655
+[L:omega.loglog_slope_hough_start] against 0.655
+[L:omega.loglog_slope_hough_start_eig] for the Hough eigenvalues at the same
+three rates (Legendre starts: 0.659 [L:omega.loglog_slope]), and falls from 0.956
 [L:omega.c_over_rh_max] of the Rossby–Haurwitz speed at half rate to 0.596
 [L:omega.c_over_rh_min] at twice the rate.
-**Source.** Runs P-09, P-10, P-11 (`results/ee/runs.json`); the Hough curve is
+**Source.** Runs P-09, P-10, P-11 and P-09-H, P-10-H, P-11-H (`results/ee/runs.json`); the Hough curve is
 computed in `src/figures/ee_figures.py` with `src/solver/evp_hough.py`
 (truncation 60).
 **Uncertainty.** Phase-fit standard errors, smaller than the symbols. P-11
 fails the Hough gate: measured slowing 40.4% [L:run.P-11.slowing_pct] against
 40.8% [L:run.P-11.hough_slowing_pct], a disagreement of 0.40 pp
 [L:run.P-11.agreement_pp] against the 0.1 pp [L:run.gate_pp] gate; P-09 passes
-at 0.089 pp [L:run.P-09.agreement_pp]. **The exponent 0.659 [L:omega.loglog_slope] depends on the
-failed P-11**; from the two gate-passing runs alone it is 0.819
-[L:omega.loglog_slope_gated] (Hough 0.819 [L:omega.loglog_slope_hough_gated]). The phase-fit
-errors understate the fit-window uncertainty (`docs/ee/LIMITATIONS.md`, L16).
+at 0.089 pp [L:run.P-09.agreement_pp]. The Legendre-start exponent 0.659 [L:omega.loglog_slope] depends on the
+failed P-11, and its two gate-passing members alone give 0.819
+[L:omega.loglog_slope_gated], a local slope over half to once Earth's rotation. The quoted exponent
+now rests on the three Hough starts, which pass in every 15-day window (worst
+0.0035 pp [L:run.P-11-H.window_agreement_max_pp]); Legendre-start phase-fit
+errors understate the fit-window uncertainty (`docs/ee/LIMITATIONS.md`, L9, L16).
 **Does not show.** The cut quarter- and fourfold-rate members (P-08, P-12), or
 any check that the trend is independent of resolution. Three points do not
 establish the exponent; the exponent is a summary of these three runs, not a

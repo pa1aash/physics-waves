@@ -1,14 +1,17 @@
 {
   "config_hashes": {},
-  "created_utc": "2026-11-30T10:39:27Z",
+  "created_utc": "2026-11-30T12:44:41Z",
   "figure": "EE3_omega_scaling.pdf",
-  "git_commit": "0491f2704ba371cd7ab34d011fa3513243556fe6",
+  "git_commit": "05a88a6b2ec51c9936104844e01308390b77df57",
   "processed_files": [
     "results/ee/runs.json"
   ],
   "run_ids": [
     "P-09",
+    "P-09-H",
     "P-10",
-    "P-11"
+    "P-10-H",
+    "P-11",
+    "P-11-H"
   ]
 }

@@ -53,6 +53,39 @@ def _save(fig, name, runs, files, extra=None):
     print(path.relative_to(ROOT))
 
 
+def _sim_points(ax, sim, x, y, yerr, what):
+    """Simulation markers, split by initial condition and gate verdict.
+
+    Legendre-start runs that pass the gate: open squares; that fail it: open
+    triangles. Hough-mode starts (run IDs ending ``-H``): orange crosses if they
+    pass, orange filled triangles if they fail. The legend carries the
+    distinction; nothing else is drawn.
+    """
+    groups = (
+        ("Legendre start, gate passed", False, True, "s", dict(mfc="none", mec="k", ms=6)),
+        ("Legendre start, gate failed", False, False, "^", dict(mfc="none", mec="k", ms=6)),
+        ("Hough-mode start, gate passed", True, True, "x", dict(mec="C1", ms=7, mew=1.5)),
+        ("Hough-mode start, gate failed", True, False, "^", dict(mfc="C1", mec="C1", ms=6)),
+    )
+    for label, hough_start, passed, marker, style_kw in groups:
+        rows = [
+            r
+            for r in sim
+            if r["run_id"].endswith("-H") == hough_start and bool(r["gate_pass"]) == passed
+        ]
+        if not rows:
+            continue
+        ax.errorbar(
+            [x(r) for r in rows],
+            [y(r) for r in rows],
+            yerr=[yerr(r) for r in rows],
+            fmt=marker,
+            ecolor=style_kw.get("mec", "k"),
+            label=f"simulation{what}, {label}",
+            **style_kw,
+        )
+
+
 def fig1_dispersion(h, runs):
     fig, ax = plt.subplots(figsize=style.figure_size("single"))
     n = np.linspace(1, 12.5, 300)
@@ -69,21 +102,19 @@ def fig1_dispersion(h, runs):
             label=f"Hough, m = {m}",
         )
     sim = [r for r in runs["phase_runs"].values() if r.get("omega_s") == OMEGA0]
-    ax.errorbar(
-        [r["degree_n"] for r in sim],
-        [-1e6 * r["measured_c_angular_rad_s"] for r in sim],
-        yerr=[1e6 * r["measured_stderr_rad_s"] for r in sim],
-        fmt="s",
-        mfc="none",
-        mec="k",
-        ecolor="k",
-        ms=6,
-        label="simulation, m = 2",
+    _sim_points(
+        ax,
+        sim,
+        lambda r: r["degree_n"],
+        lambda r: -1e6 * r["measured_c_angular_rad_s"],
+        lambda r: 1e6 * r["measured_stderr_rad_s"],
+        " (m = 2)",
     )
     ax.set_yscale("log")
     ax.set_xlabel("spherical-harmonic degree n")
     ax.set_ylabel(r"westward angular phase speed $-c_{\rm ang}$ ($10^{-6}$ rad s$^{-1}$)")
-    ax.legend(ncol=2, frameon=False)
+    ax.set_ylim(0.5, 2000)
+    ax.legend(ncol=1, frameon=False, loc="upper right", fontsize="x-small")
     _save(
         fig,
         "EE1_dispersion",
@@ -113,18 +144,13 @@ def fig2_eps(e, runs):
     sim = [
         r for r in runs["phase_runs"].values() if r.get("degree_n") == 4 and "lambs_parameter" in r
     ]
-    ax.errorbar(
-        [r["lambs_parameter"] for r in sim],
-        [-100 * r["measured_vs_nondivergent"] for r in sim],
-        yerr=[
-            100 * r["measured_stderr_rad_s"] / abs(r["nondivergent_c_angular_rad_s"]) for r in sim
-        ],
-        fmt="s",
-        mfc="none",
-        mec="k",
-        ecolor="k",
-        ms=6,
-        label="simulation (P-09, P-10, P-11, P-17)",
+    _sim_points(
+        ax,
+        sim,
+        lambda r: r["lambs_parameter"],
+        lambda r: -100 * r["measured_vs_nondivergent"],
+        lambda r: 100 * r["measured_stderr_rad_s"] / abs(r["nondivergent_c_angular_rad_s"]),
+        "",
     )
     ax.plot(
         [r["lambs_parameter"] for r in sim],
@@ -183,22 +209,19 @@ def fig3_omega(runs):
         ms=4,
         label=r"Hough at each run's $\varepsilon$",
     )
-    ax.errorbar(
-        [r["omega_s"] / OMEGA0 for r in sim],
-        [-1e6 * r["measured_c_angular_rad_s"] for r in sim],
-        yerr=[1e6 * r["measured_stderr_rad_s"] for r in sim],
-        fmt="s",
-        mfc="none",
-        mec="k",
-        ecolor="k",
-        ms=6,
-        label="simulation, (m, n) = (2, 4)",
+    _sim_points(
+        ax,
+        sim,
+        lambda r: r["omega_s"] / OMEGA0,
+        lambda r: -1e6 * r["measured_c_angular_rad_s"],
+        lambda r: 1e6 * r["measured_stderr_rad_s"],
+        "",
     )
     ax.set_xlim(0, 2.2)
-    ax.set_ylim(bottom=0)
+    ax.set_ylim(0, 22)
     ax.set_xlabel(r"rotation rate $\Omega/\Omega_0$")
     ax.set_ylabel(r"$-c_{\rm ang}$ ($10^{-6}$ rad s$^{-1}$)")
-    ax.legend(frameon=False)
+    ax.legend(frameon=False, loc="upper left", fontsize="small")
     _save(fig, "EE3_omega_scaling", [r["run_id"] for r in sim], ["results/ee/runs.json"])
 
 

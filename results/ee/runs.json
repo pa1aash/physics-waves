@@ -27,6 +27,7 @@
     "aliasing_risk": "none"
    },
    "omega_s": 7.292e-05,
+   "initial_mode": "legendre",
    "resolution": "L0",
    "fit_window_s": [
     0.0,
@@ -62,6 +63,7 @@
     "aliasing_risk": "none"
    },
    "omega_s": 7.292e-05,
+   "initial_mode": "legendre",
    "resolution": "L1",
    "fit_window_s": [
     0.0,
@@ -97,6 +99,7 @@
     "aliasing_risk": "marginal"
    },
    "omega_s": 7.292e-05,
+   "initial_mode": "legendre",
    "resolution": "L1",
    "fit_window_s": [
     0.0,
@@ -138,6 +141,7 @@
     "aliasing_risk": "marginal"
    },
    "omega_s": 7.292e-05,
+   "initial_mode": "legendre",
    "resolution": "L1",
    "fit_window_s": [
     0.0,
@@ -176,6 +180,7 @@
     "aliasing_risk": "none"
    },
    "omega_s": 3.646e-05,
+   "initial_mode": "legendre",
    "resolution": "L1",
    "fit_window_s": [
     0.0,
@@ -211,6 +216,7 @@
     "aliasing_risk": "marginal"
    },
    "omega_s": 0.00014584,
+   "initial_mode": "legendre",
    "resolution": "L1",
    "fit_window_s": [
     0.0,
@@ -227,6 +233,162 @@
     }
    ],
    "gate_pass": false
+  },
+  "P-02-H": {
+   "run_id": "P-02-H",
+   "wavenumber_m": 2,
+   "degree_n": 3,
+   "lambs_parameter": 8.8043954271698,
+   "latitude_deg": 45.0,
+   "measured_c_angular_rad_s": -9.7466378252655e-06,
+   "measured_stderr_rad_s": 2.2885621793255077e-12,
+   "nondivergent_c_angular_rad_s": -1.2153333333333333e-05,
+   "hough_c_angular_rad_s": -9.746660863053574e-06,
+   "measured_vs_nondivergent": -0.19802760625900984,
+   "hough_vs_nondivergent": -0.19802571066481833,
+   "measured_vs_hough": -2.363659554527331e-06,
+   "aliasing_risk": "none",
+   "mode_present": true,
+   "degree_source": "config",
+   "notes": [],
+   "agreement_percentage_points": 0.00018955941915033137,
+   "diagnostic_30N": {
+    "agreement_percentage_points": 0.00020846391096673855,
+    "measured_vs_nondivergent": -0.198027795303928,
+    "aliasing_risk": "marginal"
+   },
+   "omega_s": 7.292e-05,
+   "initial_mode": "hough",
+   "resolution": "L1",
+   "fit_window_s": [
+    0.0,
+    1724400.00000007
+   ],
+   "fit_source": "slice task 'height_45N'",
+   "amplitude_change": -0.0006393244909402851,
+   "wall_seconds": 359.036,
+   "cadence_floor_applied": [
+    {
+     "output": "snapshot_cadence",
+     "stated_s": 86400.0,
+     "applied_s": 64624.094629521256
+    }
+   ],
+   "gate_pass": true
+  },
+  "P-09-H": {
+   "run_id": "P-09-H",
+   "wavenumber_m": 2,
+   "degree_n": 4,
+   "lambs_parameter": 2.20109885679245,
+   "latitude_deg": 45.0,
+   "measured_c_angular_rad_s": -3.4806547599094134e-06,
+   "measured_stderr_rad_s": 1.040900978238422e-12,
+   "nondivergent_c_angular_rad_s": -3.646e-06,
+   "hough_c_angular_rad_s": -3.4806280032475897e-06,
+   "measured_vs_nondivergent": -0.045349764149913985,
+   "hough_vs_nondivergent": -0.045357102784533754,
+   "measured_vs_hough": 7.687308669179771e-06,
+   "aliasing_risk": "none",
+   "mode_present": true,
+   "degree_source": "config",
+   "notes": [],
+   "agreement_percentage_points": 0.0007338634619769024,
+   "diagnostic_30N": {
+    "agreement_percentage_points": 0.0006396950378850796,
+    "measured_vs_nondivergent": -0.045363499734912605,
+    "aliasing_risk": "none"
+   },
+   "omega_s": 3.646e-05,
+   "initial_mode": "hough",
+   "resolution": "L1",
+   "fit_window_s": [
+    0.0,
+    1724400.00000007
+   ],
+   "fit_source": "slice task 'height_45N'",
+   "amplitude_change": -0.0014689011371314953,
+   "wall_seconds": 355.076,
+   "cadence_floor_applied": [],
+   "gate_pass": true
+  },
+  "P-10-H": {
+   "run_id": "P-10-H",
+   "wavenumber_m": 2,
+   "degree_n": 4,
+   "lambs_parameter": 8.8043954271698,
+   "latitude_deg": 45.0,
+   "measured_c_angular_rad_s": -6.142281711572284e-06,
+   "measured_stderr_rad_s": 2.0873353763814975e-12,
+   "nondivergent_c_angular_rad_s": -7.292e-06,
+   "hough_c_angular_rad_s": -6.1422524543839195e-06,
+   "measured_vs_nondivergent": -0.157668443284108,
+   "hough_vs_nondivergent": -0.157672455515096,
+   "measured_vs_hough": 4.763266990615023e-06,
+   "aliasing_risk": "none",
+   "mode_present": true,
+   "degree_source": "config",
+   "notes": [],
+   "agreement_percentage_points": 0.0004012230988004184,
+   "diagnostic_30N": {
+    "agreement_percentage_points": 0.0008586326737392014,
+    "measured_vs_nondivergent": -0.15766386918835862,
+    "aliasing_risk": "none"
+   },
+   "omega_s": 7.292e-05,
+   "initial_mode": "hough",
+   "resolution": "L1",
+   "fit_window_s": [
+    0.0,
+    1724400.00000007
+   ],
+   "fit_source": "slice task 'height_45N'",
+   "amplitude_change": -0.0016169912719274926,
+   "wall_seconds": 352.033,
+   "cadence_floor_applied": [],
+   "gate_pass": true
+  },
+  "P-11-H": {
+   "run_id": "P-11-H",
+   "wavenumber_m": 2,
+   "degree_n": 4,
+   "lambs_parameter": 35.2175817086792,
+   "latitude_deg": 45.0,
+   "measured_c_angular_rad_s": -8.631656667909559e-06,
+   "measured_stderr_rad_s": 5.189234468706528e-12,
+   "nondivergent_c_angular_rad_s": -1.4584e-05,
+   "hough_c_angular_rad_s": -8.63123474981099e-06,
+   "measured_vs_nondivergent": -0.4081420277077922,
+   "hough_vs_nondivergent": -0.4081709579120276,
+   "measured_vs_hough": 4.88827045954654e-05,
+   "aliasing_risk": "none",
+   "mode_present": true,
+   "degree_source": "config",
+   "notes": [],
+   "agreement_percentage_points": 0.0028930204235444457,
+   "diagnostic_30N": {
+    "agreement_percentage_points": 0.0027109867785424235,
+    "measured_vs_nondivergent": -0.4081438480442422,
+    "aliasing_risk": "marginal"
+   },
+   "omega_s": 0.00014584,
+   "initial_mode": "hough",
+   "resolution": "L1",
+   "fit_window_s": [
+    0.0,
+    1724400.00000007
+   ],
+   "fit_source": "slice task 'height_45N'",
+   "amplitude_change": -0.0021433106265902335,
+   "wall_seconds": 357.952,
+   "cadence_floor_applied": [
+    {
+     "output": "snapshot_cadence",
+     "stated_s": 86400.0,
+     "applied_s": 53853.412191267715
+    }
+   ],
+   "gate_pass": true
   }
  },
  "galewsky": {
@@ -428,5 +590,5 @@
    480
   ]
  },
- "wall_seconds": 40.27
+ "wall_seconds": 37.47
 }

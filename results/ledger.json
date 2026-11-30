@@ -4087,6 +4087,14 @@
   "window": "P-09, P-10, P-11 (0.5, 1, 2 Omega_0), (m, n) = (2, 4), L1",
   "note": null
  },
+ "omega.hough_start_points": {
+  "value": 3.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "Hough-mode starts passing the gate: P-09-H, P-10-H, P-11-H, (m, n) = (2, 4), L1",
+  "note": "exact"
+ },
  "omega.loglog_slope": {
   "value": 0.6592923224508863,
   "uncertainty": null,
@@ -4118,6 +4126,22 @@
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "gate-passing members only: P-09, P-10 (0.5, 1 Omega_0), (m, n) = (2, 4), L1",
   "note": null
+ },
+ "omega.loglog_slope_hough_start": {
+  "value": 0.6551393793485606,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "Hough-mode starts passing the gate: P-09-H, P-10-H, P-11-H, (m, n) = (2, 4), L1",
+  "note": "3 points"
+ },
+ "omega.loglog_slope_hough_start_eig": {
+  "value": 0.6551096639923498,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "Hough-mode starts passing the gate: P-09-H, P-10-H, P-11-H, (m, n) = (2, 4), L1",
+  "note": "Hough eigenvalue at the same runs' eps"
  },
  "pred.40N.m4n4.c_hough": {
   "value": -34.75812542973596,
@@ -4695,6 +4719,102 @@
   "window": null,
   "note": null
  },
+ "proj.P-02.amplitude_wobble_pred_pct": {
+  "value": 7.779313949554981,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "linear operator, eps = 8.8044, truncation m + 60",
+  "note": "45 N, a / sqrt(2)"
+ },
+ "proj.P-02.beat_period_obs_d": {
+  "value": 6.666666666666882,
+  "uncertainty": null,
+  "unit": "d",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "peak of the phase-residual spectrum, 20-day record, 45 N",
+  "note": "resolution about a day (two to three beat cycles)"
+ },
+ "proj.P-02.beat_period_pred_d": {
+  "value": 6.655262842350551,
+  "uncertainty": null,
+  "unit": "d",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "linear operator, eps = 8.8044, truncation m + 60",
+  "note": null
+ },
+ "proj.P-02.energy_outside_pct": {
+  "value": 1.9857795455228366,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "linear operator, eps = 8.8044, truncation m + 60",
+  "note": null
+ },
+ "proj.P-02.second_mode_degree": {
+  "value": 5.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "linear operator, eps = 8.8044, truncation m + 60",
+  "note": "dominant vorticity degree"
+ },
+ "proj.P-02.second_mode_energy_pct": {
+  "value": 1.5663423110631434,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "linear operator, eps = 8.8044, truncation m + 60",
+  "note": "rossby (westward), dominant vorticity degree 5"
+ },
+ "proj.P-11.amplitude_wobble_pred_pct": {
+  "value": 16.99236018094952,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "linear operator, eps = 35.2176, truncation m + 60",
+  "note": "45 N, a / sqrt(2)"
+ },
+ "proj.P-11.beat_period_obs_d": {
+  "value": 10.000000000000323,
+  "uncertainty": null,
+  "unit": "d",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "peak of the phase-residual spectrum, 20-day record, 45 N",
+  "note": "resolution about a day (two to three beat cycles)"
+ },
+ "proj.P-11.beat_period_pred_d": {
+  "value": 9.915552287125609,
+  "uncertainty": null,
+  "unit": "d",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "linear operator, eps = 35.2176, truncation m + 60",
+  "note": null
+ },
+ "proj.P-11.energy_outside_pct": {
+  "value": 14.769201130895382,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "linear operator, eps = 35.2176, truncation m + 60",
+  "note": null
+ },
+ "proj.P-11.second_mode_degree": {
+  "value": 6.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "linear operator, eps = 35.2176, truncation m + 60",
+  "note": "dominant vorticity degree"
+ },
+ "proj.P-11.second_mode_energy_pct": {
+  "value": 13.555540021575577,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_hough_projection.py -> results/ee/hough_projection.json",
+  "window": "linear operator, eps = 35.2176, truncation m + 60",
+  "note": "rossby (westward), dominant vorticity degree 6"
+ },
  "run.I-00.fit_window_end_d": {
   "value": 5.0000000000000515,
   "uncertainty": null,
@@ -4847,6 +4967,142 @@
   "window": "eddy enstrophy, fit 2.50-5.00 d, I-00 L1",
   "note": null
  },
+ "run.P-02-H.agreement_pp": {
+  "value": 0.00018955941915033137,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": "gate <= 0.1 pp"
+ },
+ "run.P-02-H.agreement_pp_30N": {
+  "value": 0.00020846391096673855,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "full record, 30 N, interpolated snapshots",
+  "note": "diagnostic only, not gated; aliasing risk marginal"
+ },
+ "run.P-02-H.amplitude_change_pct": {
+  "value": -0.06393244909402851,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-02-H.amplitude_wobble_rms_pct": {
+  "value": 0.016943460455869773,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, m-coefficient modulus",
+  "note": null
+ },
+ "run.P-02-H.c_ang": {
+  "value": -9.7466378252655e-06,
+  "uncertainty": 2.2885621793255077e-12,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": "standard error of the phase fit; no resolution-ladder error bar exists"
+ },
+ "run.P-02-H.gate": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-02-H.hough_slowing_pct": {
+  "value": -19.802571066481832,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-02-H.initial_mode": {
+  "value": "hough",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-02-H.m": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-02-H.n": {
+  "value": 3.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-02-H.omega_ratio": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "Omega_0",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-02-H.phase_residual_rms_rad": {
+  "value": 4.991819039150177e-05,
+  "uncertainty": null,
+  "unit": "rad",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, residual of linear phase fit",
+  "note": null
+ },
+ "run.P-02-H.slowing_pct": {
+  "value": -19.802760625900984,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-02-H.wall_s": {
+  "value": 359.036,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/P-02-H/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-02-H.window_agreement_max_pp": {
+  "value": 0.000289582457092763,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-02-H.window_agreement_min_pp": {
+  "value": 0.0001876459886815951,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-02-H.window_gate_passes": {
+  "value": 6.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": "of 6, exact"
+ },
  "run.P-02.agreement_pp": {
   "value": 0.1648827374640338,
   "uncertainty": null,
@@ -4901,6 +5157,14 @@
   "unit": "%",
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-02.initial_mode": {
+  "value": "legendre",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
   "note": null
  },
  "run.P-02.m": {
@@ -5031,6 +5295,14 @@
   "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
   "note": null
  },
+ "run.P-04.initial_mode": {
+  "value": "legendre",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": null
+ },
  "run.P-04.m": {
   "value": 2.0,
   "uncertainty": null,
@@ -5111,6 +5383,142 @@
   "window": null,
   "note": null
  },
+ "run.P-09-H.agreement_pp": {
+  "value": 0.0007338634619769024,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": "gate <= 0.1 pp"
+ },
+ "run.P-09-H.agreement_pp_30N": {
+  "value": 0.0006396950378850796,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "full record, 30 N, interpolated snapshots",
+  "note": "diagnostic only, not gated; aliasing risk none"
+ },
+ "run.P-09-H.amplitude_change_pct": {
+  "value": -0.14689011371314953,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": null
+ },
+ "run.P-09-H.amplitude_wobble_rms_pct": {
+  "value": 0.043836500571738414,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, m-coefficient modulus",
+  "note": null
+ },
+ "run.P-09-H.c_ang": {
+  "value": -3.4806547599094134e-06,
+  "uncertainty": 1.040900978238422e-12,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": "standard error of the phase fit; no resolution-ladder error bar exists"
+ },
+ "run.P-09-H.gate": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": null
+ },
+ "run.P-09-H.hough_slowing_pct": {
+  "value": -4.535710278453376,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": null
+ },
+ "run.P-09-H.initial_mode": {
+  "value": "hough",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-09-H.m": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-09-H.n": {
+  "value": 4.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-09-H.omega_ratio": {
+  "value": 0.5,
+  "uncertainty": null,
+  "unit": "Omega_0",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-09-H.phase_residual_rms_rad": {
+  "value": 2.2704164946609954e-05,
+  "uncertainty": null,
+  "unit": "rad",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, residual of linear phase fit",
+  "note": null
+ },
+ "run.P-09-H.slowing_pct": {
+  "value": -4.534976414991398,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": null
+ },
+ "run.P-09-H.wall_s": {
+  "value": 355.076,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/P-09-H/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-09-H.window_agreement_max_pp": {
+  "value": 0.0011822687987610436,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-09-H.window_agreement_min_pp": {
+  "value": 0.0003939708550619869,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-09-H.window_gate_passes": {
+  "value": 6.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": "of 6, exact"
+ },
  "run.P-09.agreement_pp": {
   "value": 0.08898569953728064,
   "uncertainty": null,
@@ -5165,6 +5573,14 @@
   "unit": "%",
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 2.2011",
+  "note": null
+ },
+ "run.P-09.initial_mode": {
+  "value": "legendre",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
   "note": null
  },
  "run.P-09.m": {
@@ -5239,6 +5655,142 @@
   "window": "15-day windows starting days 0-5, 45 N slice",
   "note": "of 6, exact"
  },
+ "run.P-10-H.agreement_pp": {
+  "value": 0.0004012230988004184,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": "gate <= 0.1 pp"
+ },
+ "run.P-10-H.agreement_pp_30N": {
+  "value": 0.0008586326737392014,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "full record, 30 N, interpolated snapshots",
+  "note": "diagnostic only, not gated; aliasing risk none"
+ },
+ "run.P-10-H.amplitude_change_pct": {
+  "value": -0.16169912719274926,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-10-H.amplitude_wobble_rms_pct": {
+  "value": 0.04595607600795536,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, m-coefficient modulus",
+  "note": null
+ },
+ "run.P-10-H.c_ang": {
+  "value": -6.142281711572284e-06,
+  "uncertainty": 2.0873353763814975e-12,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": "standard error of the phase fit; no resolution-ladder error bar exists"
+ },
+ "run.P-10-H.gate": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-10-H.hough_slowing_pct": {
+  "value": -15.767245551509601,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-10-H.initial_mode": {
+  "value": "hough",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-10-H.m": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-10-H.n": {
+  "value": 4.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-10-H.omega_ratio": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "Omega_0",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-10-H.phase_residual_rms_rad": {
+  "value": 4.552902502292482e-05,
+  "uncertainty": null,
+  "unit": "rad",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, residual of linear phase fit",
+  "note": null
+ },
+ "run.P-10-H.slowing_pct": {
+  "value": -15.766844328410802,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-10-H.wall_s": {
+  "value": 352.033,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/P-10-H/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-10-H.window_agreement_max_pp": {
+  "value": 0.0006799829494585907,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-10-H.window_agreement_min_pp": {
+  "value": 0.0002716696974491839,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-10-H.window_gate_passes": {
+  "value": 6.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": "of 6, exact"
+ },
  "run.P-10.agreement_pp": {
   "value": 0.05069687372633025,
   "uncertainty": null,
@@ -5293,6 +5845,14 @@
   "unit": "%",
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 8.8044",
+  "note": null
+ },
+ "run.P-10.initial_mode": {
+  "value": "legendre",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
   "note": null
  },
  "run.P-10.m": {
@@ -5367,6 +5927,142 @@
   "window": "15-day windows starting days 0-5, 45 N slice",
   "note": "of 6, exact"
  },
+ "run.P-11-H.agreement_pp": {
+  "value": 0.0028930204235444457,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": "gate <= 0.1 pp"
+ },
+ "run.P-11-H.agreement_pp_30N": {
+  "value": 0.0027109867785424235,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "full record, 30 N, interpolated snapshots",
+  "note": "diagnostic only, not gated; aliasing risk marginal"
+ },
+ "run.P-11-H.amplitude_change_pct": {
+  "value": -0.21433106265902335,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": null
+ },
+ "run.P-11-H.amplitude_wobble_rms_pct": {
+  "value": 0.06974288662305178,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, m-coefficient modulus",
+  "note": null
+ },
+ "run.P-11-H.c_ang": {
+  "value": -8.631656667909559e-06,
+  "uncertainty": 5.189234468706528e-12,
+  "unit": "rad s^-1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": "standard error of the phase fit; no resolution-ladder error bar exists"
+ },
+ "run.P-11-H.gate": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": null
+ },
+ "run.P-11-H.hough_slowing_pct": {
+  "value": -40.81709579120276,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": null
+ },
+ "run.P-11-H.initial_mode": {
+  "value": "hough",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-11-H.m": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-11-H.n": {
+  "value": 4.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-11-H.omega_ratio": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "Omega_0",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
+  "note": "exact"
+ },
+ "run.P-11-H.phase_residual_rms_rad": {
+  "value": 0.00011318774579736934,
+  "uncertainty": null,
+  "unit": "rad",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "full record, residual of linear phase fit",
+  "note": null
+ },
+ "run.P-11-H.slowing_pct": {
+  "value": -40.81420277077922,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": null
+ },
+ "run.P-11-H.wall_s": {
+  "value": 357.952,
+  "uncertainty": null,
+  "unit": "s",
+  "source": "runs/P-11-H/provenance.json",
+  "window": null,
+  "note": null
+ },
+ "run.P-11-H.window_agreement_max_pp": {
+  "value": 0.00354593194084174,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-11-H.window_agreement_min_pp": {
+  "value": 0.002527280980679336,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": null
+ },
+ "run.P-11-H.window_gate_passes": {
+  "value": 6.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_window_sensitivity.py -> results/ee/window_sensitivity.json",
+  "window": "15-day windows starting days 0-5, 45 N slice",
+  "note": "of 6, exact"
+ },
  "run.P-11.agreement_pp": {
   "value": 0.3996500579819928,
   "uncertainty": null,
@@ -5421,6 +6117,14 @@
   "unit": "%",
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "fit 0.00-19.96 d, 45 N slice task 'height_45N', L1, eps = 35.2176",
+  "note": null
+ },
+ "run.P-11.initial_mode": {
+  "value": "legendre",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
   "note": null
  },
  "run.P-11.m": {
@@ -5549,6 +6253,14 @@
   "unit": "%",
   "source": "scripts/ee_runs.py -> results/ee/runs.json",
   "window": "fit 0.00-19.94 d, 45 N slice task 'height_45N', L0, eps = 8.8044",
+  "note": null
+ },
+ "run.P-17.initial_mode": {
+  "value": "legendre",
+  "uncertainty": null,
+  "unit": "-",
+  "source": "scripts/ee_runs.py -> results/ee/runs.json",
+  "window": null,
   "note": null
  },
  "run.P-17.m": {

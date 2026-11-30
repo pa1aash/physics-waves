@@ -39,6 +39,9 @@ OUT = ROOT / "results" / "ee" / "runs.json"
 DAY = 86400.0
 
 PHASE_RUNS = ("P-17", "P-10", "P-02", "P-04", "P-06", "P-09", "P-11")
+# The same configurations started from the Hough eigenvector instead of the
+# Legendre harmonic (``initial_mode: hough``); see scripts/ee_hough_projection.py.
+HOUGH_START_RUNS = ("P-02-H", "P-09-H", "P-10-H", "P-11-H")
 GATE_PP = 0.1
 LATITUDE = 45.0
 # The window Session L5 fitted I-00 over, after the seeded bump has been shed and
@@ -67,6 +70,9 @@ def phase_run(run_id: str) -> dict:
     out.update(
         {
             "omega_s": float(prov.config["physical"]["Omega"]),
+            "initial_mode": (prov.config.get("initial_condition_params") or {}).get(
+                "initial_mode", "legendre"
+            ),
             "resolution": prov.config["resolution"],
             "fit_window_s": [float(diagram.time_s[0]), float(diagram.time_s[-1])],
             "fit_source": diagram.source if hasattr(diagram, "source") else "slice",
@@ -148,7 +154,7 @@ def main() -> int:
         "latitude_deg": LATITUDE,
         "phase_runs": {},
     }
-    for run_id in PHASE_RUNS:
+    for run_id in PHASE_RUNS + HOUGH_START_RUNS:
         if not (ROOT / "runs" / run_id / "provenance.json").exists():
             payload["phase_runs"][run_id] = {"status": "not run"}
             continue
