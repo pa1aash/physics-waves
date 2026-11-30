@@ -1,5 +1,15 @@
 # EE scope contract
 
+> **Erratum, 2026-11-30.** The first version of this file (commit 16d8f8a)
+> quoted the I-00 m = 6 growth rate as 1.41 × 10⁻⁵ s⁻¹ and the nondivergent
+> excess as +47%. Those were pre-ledger values from `docs/SOLVER_CORE_RESULTS.md`
+> (which still carries 1.41 × 10⁻⁵ s⁻¹, from a different fit window). The
+> ledger values, which govern, are 1.44 × 10⁻⁵ s⁻¹ (`run.I-00.sigma_m6`, fit
+> days 2.50–5.00, `run.I-00.fit_window_start_d`, `run.I-00.fit_window_end_d`)
+> and 43.8% (`stab.galewsky.nd_excess_pct_m6`). Row L1 below was already
+> updated to these values in commit 0491f27; the essay quotes the ledger, not
+> this file.
+
 This file fixes what the Extended Essay may claim. It is drawn from the
 repository as it stands on 2026-11-30, with no pod and no convergence campaign.
 Where it and an older planning document disagree, this file governs the essay.
