@@ -630,6 +630,83 @@ def gap_entries(ledger: dict) -> None:
             ledger[f"{k}.reversed_regions"] = _entry(len(x["regions"]), "count", src, note="exact")
 
 
+def beta_entries(ledger: dict) -> None:
+    """Jet onset with the rotation rate, and so beta, varied (scripts/ee_jet_beta.py)."""
+    j = _load("jet_beta.json")
+    if j is None:
+        return
+    src = "scripts/ee_jet_beta.py -> results/ee/jet_beta.json"
+    win = "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed"
+    for fkey, tag in (("0.5", "half"), ("2", "double")):
+        r = j["factors"].get(fkey)
+        if r is None:
+            continue
+        k = f"stab.beta.{tag}"
+        note = f"rotation rate x {fkey}"
+        ledger[f"{k}.rk_S"] = _entry(r["rayleigh_kuo_S"], "1", src, note=f"{note}; closed form")
+        ledger[f"{k}.rk_S_equatorward"] = _entry(
+            r["flank_thresholds"]["equatorward"]["S"], "1", src, note=f"{note}; closed form"
+        )
+        ledger[f"{k}.grid_step"] = _entry(r["grid_step"], "1", src, note=note)
+        ledger[f"{k}.first_resolved_S"] = _entry(
+            r["first_resolved_S_480_640"], "1", src, win, note=f"{note}; < 0.1 % 480/640"
+        )
+        ledger[f"{k}.last_unresolved_S"] = _entry(
+            r["last_unresolved_S_480_640"], "1", src, win, note=note
+        )
+        ledger[f"{k}.rk_over_first_resolved_pct"] = _entry(
+            100 * r["rk_over_first_resolved"], "%", src, win, note=note
+        )
+        ledger[f"{k}.rk_over_last_unresolved_pct"] = _entry(
+            100 * r["rayleigh_kuo_S"] / r["last_unresolved_S_480_640"], "%", src, win, note=note
+        )
+        ledger[f"{k}.first_resolved_S_over_factor"] = _entry(
+            r["first_resolved_S_480_640"] / r["factor"],
+            "1",
+            src,
+            win,
+            note=f"{note}; the onset expressed at Earth's rotation rate",
+        )
+        ledger[f"{k}.last_unresolved_S_over_factor"] = _entry(
+            r["last_unresolved_S_480_640"] / r["factor"],
+            "1",
+            src,
+            win,
+            note=f"{note}; expressed at Earth's rotation rate",
+        )
+        ledger[f"{k}.onset_m"] = _entry(r["onset_resolved_m"], "1", src, win, note=note)
+        ledger[f"{k}.onset_rate_s"] = _entry(
+            r["onset_resolved_rate_s"], "s^-1", src, win, note=note
+        )
+        ledger[f"{k}.noise_floor_s"] = _entry(
+            r["noise_floor_s"], "s^-1", src, win, note=f"{note}; largest rate at 0.9 S_RK"
+        )
+        ledger[f"{k}.scan_points"] = _entry(len(r["band"]), "count", src, note="exact")
+        ledger[f"{k}.scaling_max_rel_diff"] = _entry(
+            r["scaling"]["max_rel_diff_rate_over_factor"],
+            "1",
+            src,
+            win,
+            note="rate / factor against the Earth scan at S / factor, degree 640",
+        )
+
+
+def depth_entries(ledger: dict) -> None:
+    """The (2,4) free-surface answer over a range of mean depth (scripts/ee_depth_range.py)."""
+    d = _load("depth_range.json")
+    if d is None:
+        return
+    src = "scripts/ee_depth_range.py -> results/ee/depth_range.json"
+    win = f"(m, n) = ({d['m']}, {d['n']}), Hough truncation {d['truncation']}"
+    for r in d["rows"]:
+        k = f"depth.H{int(round(r['H_m']))}"
+        ledger[f"{k}.H_km"] = _entry(r["H_m"] / 1000.0, "km", src, note="exact")
+        ledger[f"{k}.eps"] = _entry(r["eps"], "1", src, win)
+        ledger[f"{k}.hough_slowing_pct"] = _entry(r["hough_slowing_pct"], "%", src, win)
+        ledger[f"{k}.rh_over_hough_pct"] = _entry(r["rh_over_hough_pct"], "%", src, win)
+        ledger[f"{k}.eqbaro_over_hough_pct"] = _entry(r["eqbaro_over_hough_pct"], "%", src, win)
+
+
 def numerics_entries(ledger: dict) -> None:
     """Time-step and hyperdiffusion sensitivity (scripts/ee_numerics_sensitivity.py)."""
     n = _load("numerics_sensitivity.json")
@@ -667,6 +744,8 @@ def build() -> dict:
         projection_entries,
         ladder_entries,
         gap_entries,
+        beta_entries,
+        depth_entries,
         numerics_entries,
         reanalysis_entries,
     ):

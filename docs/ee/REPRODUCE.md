@@ -47,6 +47,14 @@ The harness applies the Nyquist cadence floor before attaching outputs and
 records what it changed in `provenance.json` (`cadence_floor_applied`). A
 completed run ID refuses to run again; pass `--force` only for a known-bad record.
 
+## 2b. Jet onset with beta varied, and the wave answer against depth
+
+```bash
+python scripts/ee_jet_beta.py --factor 0.5   # rotation rate x 0.5 (about 5 min) -> results/ee/jet_beta.json
+python scripts/ee_jet_beta.py --factor 2     # rotation rate x 2 (under 10 min), merged into the same file
+python scripts/ee_depth_range.py             # (2,4) Hough eigenvalue for H = 8-12 km -> results/ee/depth_range.json
+```
+
 ## 3. Run analysis and reanalysis
 
 ```bash

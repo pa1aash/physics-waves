@@ -1,4 +1,204 @@
 {
+ "depth.H10000.H_km": {
+  "value": 10.0,
+  "uncertainty": null,
+  "unit": "km",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": null,
+  "note": "exact"
+ },
+ "depth.H10000.eps": {
+  "value": 8.8043954271698,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H10000.eqbaro_over_hough_pct": {
+  "value": 82.4309355366058,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H10000.hough_slowing_pct": {
+  "value": -15.767245551509612,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H10000.rh_over_hough_pct": {
+  "value": 118.71866313139685,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H10600.H_km": {
+  "value": 10.6,
+  "uncertainty": null,
+  "unit": "km",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": null,
+  "note": "exact"
+ },
+ "depth.H10600.eps": {
+  "value": 8.306033421858302,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H10600.eqbaro_over_hough_pct": {
+  "value": 83.14971954058346,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H10600.hough_slowing_pct": {
+  "value": -15.025192026017164,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H10600.rh_over_hough_pct": {
+  "value": 117.68193701669499,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H12000.H_km": {
+  "value": 12.0,
+  "uncertainty": null,
+  "unit": "km",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": null,
+  "note": "exact"
+ },
+ "depth.H12000.eps": {
+  "value": 7.3369961893081665,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H12000.eqbaro_over_hough_pct": {
+  "value": 84.61603399277084,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H12000.hough_slowing_pct": {
+  "value": -13.53774907181492,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H12000.rh_over_hough_pct": {
+  "value": 115.65740994073734,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H8000.H_km": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "km",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": null,
+  "note": "exact"
+ },
+ "depth.H8000.eps": {
+  "value": 11.00549428396225,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H8000.eqbaro_over_hough_pct": {
+  "value": 79.50862780859246,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H8000.hough_slowing_pct": {
+  "value": -18.87082154176689,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H8000.rh_over_hough_pct": {
+  "value": 123.26021525224978,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H9525.H_km": {
+  "value": 9.525,
+  "uncertainty": null,
+  "unit": "km",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": null,
+  "note": "exact"
+ },
+ "depth.H9525.eps": {
+  "value": 9.243459766057533,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H9525.eqbaro_over_hough_pct": {
+  "value": 81.81623053844498,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H9525.hough_slowing_pct": {
+  "value": -16.408565782442587,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
+ "depth.H9525.rh_over_hough_pct": {
+  "value": 119.62948229807516,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_depth_range.py -> results/ee/depth_range.json",
+  "window": "(m, n) = (2, 4), Hough truncation 60",
+  "note": null
+ },
  "eps.m2n4.equiv_barotropic_slowing_pct_earth": {
   "value": -30.566163502798183,
   "uncertainty": null,
@@ -7438,6 +7638,230 @@
   "source": "scripts/ee_runs.py",
   "window": null,
   "note": "Session L6 regression tolerance, exact"
+ },
+ "stab.beta.double.first_resolved_S": {
+  "value": 0.225,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 2; < 0.1 % 480/640"
+ },
+ "stab.beta.double.first_resolved_S_over_factor": {
+  "value": 0.1125,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 2; the onset expressed at Earth's rotation rate"
+ },
+ "stab.beta.double.grid_step": {
+  "value": 0.005,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": null,
+  "note": "rotation rate x 2"
+ },
+ "stab.beta.double.last_unresolved_S": {
+  "value": 0.22,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 2"
+ },
+ "stab.beta.double.last_unresolved_S_over_factor": {
+  "value": 0.11,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 2; expressed at Earth's rotation rate"
+ },
+ "stab.beta.double.noise_floor_s": {
+  "value": 3.428331167821076e-08,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 2; largest rate at 0.9 S_RK"
+ },
+ "stab.beta.double.onset_m": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 2"
+ },
+ "stab.beta.double.onset_rate_s": {
+  "value": 2.1956245497276154e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 2"
+ },
+ "stab.beta.double.rk_S": {
+  "value": 0.1375352428021865,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": null,
+  "note": "rotation rate x 2; closed form"
+ },
+ "stab.beta.double.rk_S_equatorward": {
+  "value": 0.20341997417179908,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": null,
+  "note": "rotation rate x 2; closed form"
+ },
+ "stab.beta.double.rk_over_first_resolved_pct": {
+  "value": 61.12677457874957,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 2"
+ },
+ "stab.beta.double.rk_over_last_unresolved_pct": {
+  "value": 62.51601945553932,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 2"
+ },
+ "stab.beta.double.scaling_max_rel_diff": {
+  "value": 0.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rate / factor against the Earth scan at S / factor, degree 640"
+ },
+ "stab.beta.double.scan_points": {
+  "value": 11.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.beta.half.first_resolved_S": {
+  "value": 0.0575,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 0.5; < 0.1 % 480/640"
+ },
+ "stab.beta.half.first_resolved_S_over_factor": {
+  "value": 0.115,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 0.5; the onset expressed at Earth's rotation rate"
+ },
+ "stab.beta.half.grid_step": {
+  "value": 0.0025,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": null,
+  "note": "rotation rate x 0.5"
+ },
+ "stab.beta.half.last_unresolved_S": {
+  "value": 0.055,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 0.5"
+ },
+ "stab.beta.half.last_unresolved_S_over_factor": {
+  "value": 0.11,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 0.5; expressed at Earth's rotation rate"
+ },
+ "stab.beta.half.noise_floor_s": {
+  "value": 8.570550536719171e-09,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 0.5; largest rate at 0.9 S_RK"
+ },
+ "stab.beta.half.onset_m": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 0.5"
+ },
+ "stab.beta.half.onset_rate_s": {
+  "value": 6.066606166145068e-08,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 0.5"
+ },
+ "stab.beta.half.rk_S": {
+  "value": 0.03438381070054663,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": null,
+  "note": "rotation rate x 0.5; closed form"
+ },
+ "stab.beta.half.rk_S_equatorward": {
+  "value": 0.05085499354294977,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": null,
+  "note": "rotation rate x 0.5; closed form"
+ },
+ "stab.beta.half.rk_over_first_resolved_pct": {
+  "value": 59.79793165312457,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 0.5"
+ },
+ "stab.beta.half.rk_over_last_unresolved_pct": {
+  "value": 62.51601945553932,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rotation rate x 0.5"
+ },
+ "stab.beta.half.scaling_max_rel_diff": {
+  "value": 0.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640, Galewsky profile fixed",
+  "note": "rate / factor against the Earth scan at S / factor, degree 640"
+ },
+ "stab.beta.half.scan_points": {
+  "value": 13.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_beta.py -> results/ee/jet_beta.json",
+  "window": null,
+  "note": "exact"
  },
  "stab.galewsky.efold_days_m6_evp": {
   "value": 0.5578294671689418,
