@@ -1855,6 +1855,1878 @@
   "window": "1000 records x m = 4-6, white and red noise",
   "note": "declared bound; measured 3.9% (white) and 4.7% (red) on 3000 trials"
  },
+ "obs.member.era5.2013-14.500.40N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.band.m4.peak_to_background": {
+  "value": 2.605636583433858,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.band.m5.peak_to_background": {
+  "value": 5.442524752607118,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.band.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.band.m6.peak_to_background": {
+  "value": 1.8565588345094837,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.zonal.m4.peak_to_background": {
+  "value": 2.5372426523116434,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.zonal.m5.peak_to_background": {
+  "value": 5.816341331441747,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.zonal.m6.peak_to_background": {
+  "value": 2.072934704699151,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.40N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.band.m4.peak_to_background": {
+  "value": 1.9087802708615471,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.band.m5.peak_to_background": {
+  "value": 8.568925727493383,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.band.m5.separable": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.band.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.band.m6.peak_to_background": {
+  "value": 2.0018757833702843,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.zonal.m4.peak_to_background": {
+  "value": 1.9625295987452283,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.zonal.m5.peak_to_background": {
+  "value": 10.26127713824956,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.zonal.m5.separable": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.zonal.m6.peak_to_background": {
+  "value": 1.927002243103134,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.50N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.band.m4.peak_to_background": {
+  "value": 1.762510684603699,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.band.m5.peak_to_background": {
+  "value": 6.352584231768849,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.band.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.band.m6.peak_to_background": {
+  "value": 1.0827707056365061,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.zonal.m4.peak_to_background": {
+  "value": 1.6050663715844875,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.zonal.m5.peak_to_background": {
+  "value": 5.934289829984793,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.zonal.m6.peak_to_background": {
+  "value": 0.8830822629564016,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2013-14.500.60N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.band.m4.peak_to_background": {
+  "value": 2.7747513903734107,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.band.m5.peak_to_background": {
+  "value": 6.852082789544532,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.band.m5.separable": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.band.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.band.m6.peak_to_background": {
+  "value": 2.154561241760931,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.zonal.m4.peak_to_background": {
+  "value": 2.531480887263987,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.zonal.m5.peak_to_background": {
+  "value": 8.350479629330128,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.zonal.m5.separable": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.zonal.m6.peak_to_background": {
+  "value": 2.590759437430099,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.40N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.band.m4.peak_to_background": {
+  "value": 2.5524381825761204,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.band.m5.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.band.m5.peak_to_background": {
+  "value": 3.45407613997622,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.band.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.band.m6.peak_to_background": {
+  "value": 2.3108997362151125,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.zonal.m4.peak_to_background": {
+  "value": 2.2742455164897795,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.zonal.m5.peak_to_background": {
+  "value": 4.4460532262221175,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.zonal.m6.peak_to_background": {
+  "value": 3.2966071408402704,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.50N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.band.m4.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.band.m4.peak_to_background": {
+  "value": 1.3019735707473565,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.band.m5.peak_to_background": {
+  "value": 4.639448634221909,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.band.m6.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.band.m6.peak_to_background": {
+  "value": 2.35694379341198,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.zonal.m4.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.zonal.m4.peak_to_background": {
+  "value": 1.3550643281749333,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.zonal.m5.peak_to_background": {
+  "value": 4.556344702481835,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.zonal.m6.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.zonal.m6.peak_to_background": {
+  "value": 2.2243138116773777,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.era5.2015-16.500.60N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "era5 DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.250.50N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.250.50N.zonal.m4.peak_to_background": {
+  "value": 3.207029548692352,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.250.50N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.250.50N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.250.50N.zonal.m5.peak_to_background": {
+  "value": 11.410425939205284,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.250.50N.zonal.m5.separable": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.250.50N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.250.50N.zonal.m6.peak_to_background": {
+  "value": 2.559819871842195,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.250.50N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.band.m4.peak_to_background": {
+  "value": 2.359119044266202,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.band.m5.peak_to_background": {
+  "value": 5.7835518460450475,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.band.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.band.m6.peak_to_background": {
+  "value": 1.4129150381778368,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.zonal.m4.peak_to_background": {
+  "value": 2.4394281043852324,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.zonal.m5.peak_to_background": {
+  "value": 5.559623718570222,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.zonal.m6.peak_to_background": {
+  "value": 1.4668173027376177,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.40N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.band.m4.peak_to_background": {
+  "value": 1.7727822211857496,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.band.m5.peak_to_background": {
+  "value": 10.125654730880594,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.band.m5.separable": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.band.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.band.m6.peak_to_background": {
+  "value": 2.2025329795990816,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.zonal.m4.peak_to_background": {
+  "value": 1.8011914118995382,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.zonal.m5.peak_to_background": {
+  "value": 9.693463105994255,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.zonal.m5.separable": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.zonal.m6.peak_to_background": {
+  "value": 2.179572855416231,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.50N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.band.m4.peak_to_background": {
+  "value": 1.6112108027785266,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.band.m5.peak_to_background": {
+  "value": 7.2501712011941315,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.band.m5.separable": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.band.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.band.m6.peak_to_background": {
+  "value": 1.7272324245435962,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.zonal.m4.peak_to_background": {
+  "value": 1.5073499720733627,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.zonal.m5.peak_to_background": {
+  "value": 7.208767212664328,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.zonal.m5.separable": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.zonal.m6.peak_to_background": {
+  "value": 1.2915055647624472,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2013-14.500.60N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2013-14, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.250.50N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.250.50N.zonal.m4.peak_to_background": {
+  "value": 1.7033250847973045,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.250.50N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.250.50N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.250.50N.zonal.m5.peak_to_background": {
+  "value": 4.384882610201028,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.250.50N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.250.50N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.250.50N.zonal.m6.peak_to_background": {
+  "value": 2.2238527966976545,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.250.50N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 250 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.band.m4.peak_to_background": {
+  "value": 3.0369074140222003,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.band.m5.peak_to_background": {
+  "value": 5.4345928674674004,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.band.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.band.m6.peak_to_background": {
+  "value": 2.537977785415708,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.zonal.m4.peak_to_background": {
+  "value": 2.9222074400114573,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.zonal.m5.peak_to_background": {
+  "value": 5.058251206556676,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.zonal.m6.peak_to_background": {
+  "value": 1.6238562664491354,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.40N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 40 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.band.m4.peak_to_background": {
+  "value": 2.6335117816827482,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.band.m5.peak_to_background": {
+  "value": 3.8344669730401906,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.band.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.band.m6.peak_to_background": {
+  "value": 2.2192137884393475,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.zonal.m4.peak_to_background": {
+  "value": 2.1381599601531125,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.zonal.m5.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.zonal.m5.peak_to_background": {
+  "value": 3.343375864771622,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.zonal.m6.ground_stationary": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.zonal.m6.peak_to_background": {
+  "value": 3.1201810949235806,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.50N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 50 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.band.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.band.m4.peak_to_background": {
+  "value": 1.940529826802062,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.band.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.band.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.band.m5.peak_to_background": {
+  "value": 5.628925918600801,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.band.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.band.m6.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.band.m6.peak_to_background": {
+  "value": 1.8707701339049505,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.band.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.zonal.m4.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.zonal.m4.peak_to_background": {
+  "value": 1.70664936417983,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.zonal.m4.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.zonal.m5.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.zonal.m5.peak_to_background": {
+  "value": 5.683282066975998,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.zonal.m5.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.zonal.m6.ground_stationary": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.zonal.m6.peak_to_background": {
+  "value": 1.8540512212828437,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
+ "obs.member.ncep.2015-16.500.60N.zonal.m6.separable": {
+  "value": false,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
+  "window": "ncep DJF 2015-16, 500 hPa, 60 N",
+  "note": null
+ },
  "obs.member_tests": {
   "value": 78.0,
   "uncertainty": null,
@@ -1870,6 +3742,14 @@
   "source": "scripts/ee_reanalysis.py -> results/ee/reanalysis.json",
   "window": null,
   "note": "exact"
+ },
+ "obs.peak_threshold_50N": {
+  "value": 6.708475439636792,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "src/analysis/process_reanalysis.py::peak_threshold",
+  "window": "42 usable frequency bins, 95% on the maximum",
+  "note": null
  },
  "obs.speed_resolution_50N_m5": {
   "value": 0.6618258262441259,

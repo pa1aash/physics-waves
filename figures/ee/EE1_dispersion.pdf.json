@@ -1,0 +1,16 @@
+{
+  "config_hashes": {},
+  "created_utc": "2026-11-30T10:38:25Z",
+  "figure": "EE1_dispersion.pdf",
+  "git_commit": "0491f2704ba371cd7ab34d011fa3513243556fe6",
+  "processed_files": [
+    "results/ee/hough_dispersion.json",
+    "results/ee/runs.json"
+  ],
+  "run_ids": [
+    "P-02",
+    "P-04",
+    "P-10",
+    "P-17"
+  ]
+}

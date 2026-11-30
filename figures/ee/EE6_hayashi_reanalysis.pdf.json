@@ -1,0 +1,16 @@
+{
+  "config_hashes": {},
+  "created_utc": "2026-11-30T10:39:32Z",
+  "extra": {
+    "latitude": 50.0,
+    "level_hPa": 500,
+    "wind": "zonal mean"
+  },
+  "figure": "EE6_hayashi_reanalysis.pdf",
+  "git_commit": "0491f2704ba371cd7ab34d011fa3513243556fe6",
+  "processed_files": [
+    "data/external (ERA5, NCEP/NCAR)",
+    "results/ee/reanalysis.json"
+  ],
+  "run_ids": []
+}

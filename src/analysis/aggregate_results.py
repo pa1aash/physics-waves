@@ -307,17 +307,34 @@ def reanalysis_entries(ledger: dict) -> None:
             br = pr.BranchResult(**b)
             groups[(c["level_hPa"], c["latitude"], c["wind_mode"], int(m))].append((c, br))
             members += 1
+            mk = (
+                f"obs.member.{c['dataset']}.{c['season']}.{c['level_hPa']}."
+                f"{int(c['latitude'])}N.{c['wind_mode']}.m{m}"
+            )
+            mwin = f"{c['dataset']} DJF {c['season']}, {c['level_hPa']} hPa, {c['latitude']:.0f} N"
+            ledger[f"{mk}.peak_to_background"] = _entry(br.peak_to_background, "1", src, mwin)
+            ledger[f"{mk}.separable"] = _entry(br.separable, "bool", src, mwin)
+            ledger[f"{mk}.ground_stationary"] = _entry(br.ground_stationary, "bool", src, mwin)
             if br.separable:
                 above += 1
                 above_gs += br.ground_stationary
     base = next(c for c in d["cases"] if c["level_hPa"] == 500 and c["latitude"] == 50.0)
     dw = base["branches"]["5"]["frequency_resolution_rad_s"]
+    n_days = base["n_days"]
+    base_freqs = np.arange(1, n_days // 2) * dw
     ledger["obs.speed_resolution_50N_m5"] = _entry(
         dw / 5 * A_EARTH * np.cos(np.deg2rad(50.0)),
         "m s^-1",
         src,
         f"{base['n_days']}-day record",
         note="one frequency bin, 2 pi / T, converted to a phase speed at m = 5",
+    )
+    n_usable = int(np.sum(np.array(base_freqs) > pr.MIN_FREQUENCY_BINS * dw))
+    ledger["obs.peak_threshold_50N"] = _entry(
+        pr.peak_threshold(n_usable),
+        "1",
+        "src/analysis/process_reanalysis.py::peak_threshold",
+        f"{n_usable} usable frequency bins, 95% on the maximum",
     )
     ledger["obs.member_tests"] = _entry(members, "count", src, note="exact")
     ledger["obs.member_tests_above_threshold"] = _entry(above, "count", src, note="exact")

@@ -1,0 +1,13 @@
+{
+  "config_hashes": {},
+  "created_utc": "2026-11-30T10:39:28Z",
+  "figure": "EE4_shear_ladder.pdf",
+  "git_commit": "0491f2704ba371cd7ab34d011fa3513243556fe6",
+  "processed_files": [
+    "results/ee/runs.json",
+    "results/ee/shear_ladder.json"
+  ],
+  "run_ids": [
+    "I-00"
+  ]
+}

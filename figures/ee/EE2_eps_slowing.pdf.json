@@ -1,0 +1,16 @@
+{
+  "config_hashes": {},
+  "created_utc": "2026-11-30T10:38:26Z",
+  "figure": "EE2_eps_slowing.pdf",
+  "git_commit": "0491f2704ba371cd7ab34d011fa3513243556fe6",
+  "processed_files": [
+    "results/ee/eps_sweep.json",
+    "results/ee/runs.json"
+  ],
+  "run_ids": [
+    "P-09",
+    "P-10",
+    "P-11",
+    "P-17"
+  ]
+}
