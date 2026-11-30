@@ -67,6 +67,7 @@ import dedalus.public as d3
 import numpy as np
 import yaml
 
+from src.solver import cadence as _cadence
 from src.solver.equations import RESOLUTIONS, build_problem, physical_params
 from src.solver.initial_conditions import apply_initial_condition
 
@@ -233,6 +234,34 @@ def _sha256_file(path: Path) -> str:
 # --------------------------------------------------------------------------- #
 
 
+def apply_cadence_floor(config: dict) -> list[dict]:
+    """Tighten any output cadence that would alias the run's own Rossby wave.
+
+    Eq. (cadsafe) of ``src/solver/cadence.py``: a single harmonic of degree ``n``
+    and order ``m`` must be sampled at least every ``0.5 pi n(n+1) / (2 m Omega)``
+    or its fitted phase speed can come back as an alias of the wrong sign. Applied
+    here, before any output handler exists, so a config run directly is protected
+    as well as one planned by ``scripts/sweep.py``. Only single-harmonic runs have
+    a known ``(m, n)``; every other case is returned untouched. Mutates
+    ``config["outputs"]`` and returns what it changed, for the provenance record.
+    """
+    if config.get("initial_condition") != "single_harmonic":
+        return []
+    params = config.get("initial_condition_params") or {}
+    floor = _cadence.nyquist_safe_cadence(
+        int(params["degree_n"]), int(params["order_m"]), float(physical_params(config)["Omega"])
+    )
+    outputs = config.setdefault("outputs", {})
+    applied = []
+    for key in _cadence.CADENCE_KEYS:
+        stated = outputs.get(key)
+        if stated in (None, False) or float(stated) <= floor:
+            continue
+        outputs[key] = floor
+        applied.append({"output": key, "stated_s": float(stated), "applied_s": floor})
+    return applied
+
+
 def check_physics_consistency(config: dict, metadata: dict) -> list[str]:
     """Return human-readable warnings about a config that is internally at odds."""
     messages: list[str] = []
@@ -383,6 +412,7 @@ def _ones(swp):
 def run(config_path, *, output_root=None, force: bool = False, dry_run: bool = False) -> RunResult:
     """Execute one config end to end and return its provenance record."""
     config = load_config(config_path)
+    cadence_floor = apply_cadence_floor(config)
     run_id = config["run_id"]
     output_root = Path(output_root) if output_root else DEFAULT_OUTPUT_ROOT
     output_dir = output_root / run_id
@@ -420,6 +450,7 @@ def run(config_path, *, output_root=None, force: bool = False, dry_run: bool = F
         "units": {"meter": swp.units.meter, "hour": swp.units.hour},
         "initial_condition_metadata": _jsonable(metadata),
         "warnings": warnings_raised,
+        "cadence_floor_applied": cadence_floor,
         "outcome": {"status": "started"},
     }
     _write_provenance(provenance_path, record, comm=comm)
