@@ -1,0 +1,37 @@
+{
+ "script": "scripts/ee_numerics_sensitivity.py",
+ "base": "P-10-H",
+ "windows": {
+  "20d": {
+   "P-10-H": {
+    "c_ang_rad_s": -6.142281711572284e-06,
+    "c_ang_stderr_rad_s": 2.0873353763814975e-12,
+    "slowing_pct": -15.766844328410802,
+    "residual_pp": 0.0004012230987999743,
+    "residual_over_se": -14.016524941631937
+   },
+   "P-10-H-DT2": {
+    "c_ang_rad_s": -6.14229199490233e-06,
+    "c_ang_stderr_rad_s": 2.081066896456293e-12,
+    "slowing_pct": -15.766703306331188,
+    "residual_pp": 0.000542245178413836,
+    "residual_over_se": -19.00011887057144,
+    "change_c_ang_pct": 0.00016741873019032738,
+    "change_residual_pp": 0.0001410220796138617,
+    "change_over_base_se": -4.926534644138256,
+    "label": "half time step"
+   },
+   "P-10-H-NU2": {
+    "c_ang_rad_s": -6.142282804836714e-06,
+    "c_ang_stderr_rad_s": 1.9955638529015798e-12,
+    "slowing_pct": -15.766829335755428,
+    "residual_pp": 0.0004162157541731659,
+    "residual_over_se": -15.208960991265373,
+    "change_c_ang_pct": 1.7798995255446926e-05,
+    "change_residual_pp": 1.499265537319161e-05,
+    "change_over_base_se": -0.5237607919301603,
+    "label": "half hyperdiffusion"
+   }
+  }
+ }
+}

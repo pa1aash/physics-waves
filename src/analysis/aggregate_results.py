@@ -552,6 +552,111 @@ def window_entries(ledger: dict) -> None:
         )
 
 
+def gap_entries(ledger: dict) -> None:
+    """Why growth starts above the Rayleigh-Kuo threshold (scripts/ee_jet_gap.py)."""
+    g = _load("jet_gap.json")
+    if g is None:
+        return
+    src = "scripts/ee_jet_gap.py -> results/ee/jet_gap.json"
+    win = "nondivergent modal EVP, m = 1-12, truncations 240/480/640"
+    ft = g["flank_thresholds"]
+    for side in ("poleward", "equatorward"):
+        ledger[f"stab.gap.rk_S_{side}"] = _entry(
+            ft[side]["S"], "1", src, note="closed form, one flank"
+        )
+        ledger[f"stab.gap.rk_lat_{side}_deg"] = _entry(ft[side]["lat_deg"], "deg", src)
+    rev = [x for x in g["geometry"] if x.get("reversed")]
+    ledger["stab.gap.fjortoft_permits_everywhere"] = _entry(
+        all(x["fjortoft_permits"] and x["fjortoft_strong_permits"] for x in rev),
+        "bool",
+        src,
+        f"{len(rev)} values of S from the Rayleigh-Kuo threshold to 0.165",
+        note="textbook and strong forms, angular velocity",
+    )
+    ledger["stab.gap.noise_floor_s"] = _entry(
+        g["noise_floor_s"], "s^-1", src, win, note="largest rate at S = 0.05 and 0.065 (stable)"
+    )
+    ledger["stab.gap.first_resolved_S"] = _entry(
+        g["first_resolved_S_480_640"], "1", src, "rate changes < 0.1 % between degree 480 and 640"
+    )
+    ledger["stab.gap.last_unresolved_S"] = _entry(
+        g["last_unresolved_S_480_640"], "1", src, "rate changes < 0.1 % between degree 480 and 640"
+    )
+    eqw = ft["equatorward"]["S"]
+    below = [b for b in g["band"] if b["S"] < eqw]
+    top = max(below, key=lambda b: b["max_rate_640_s"])
+    ledger["stab.gap.max_rate_below_equatorward_s"] = _entry(
+        top["max_rate_640_s"], "s^-1", src, win, note=f"at S = {top['S']}, not converged"
+    )
+    ledger["stab.gap.max_rate_below_equatorward_over_floor"] = _entry(
+        top["max_rate_640_s"] / g["noise_floor_s"], "1", src, win
+    )
+    ledger["stab.gap.max_movement_below_equatorward_pct"] = _entry(
+        100 * max(b["max_movement_480_640"] for b in below), "%", src, win
+    )
+    ledger["stab.gap.min_movement_below_equatorward_pct"] = _entry(
+        100 * min(b["max_movement_480_640"] for b in below), "%", src, win
+    )
+    for b in g["band"]:
+        k = f"stab.gap.S{b['S']:.4f}"
+        ledger[f"{k}.max_rate_s"] = _entry(
+            b["max_rate_640_s"], "s^-1", src, win, note=f"m = {b['m_at_max']}"
+        )
+        ledger[f"{k}.movement_480_640"] = _entry(b["max_movement_480_640"], "1", src, win)
+        if b["resolved_m"] is not None:
+            ledger[f"{k}.resolved_rate_s"] = _entry(
+                b["resolved_max_rate_640_s"], "s^-1", src, win, note=f"m = {b['resolved_m']}"
+            )
+            ledger[f"{k}.resolved_m"] = _entry(b["resolved_m"], "1", src, win)
+        per = {r["m"]: r for r in b["per_m"]}
+        if 8 in per:
+            ledger[f"{k}.m8_movement_240_480"] = _entry(per[8]["movement_240_480"], "1", src, win)
+            ledger[f"{k}.m8_movement_480_640"] = _entry(per[8]["movement_480_640"], "1", src, win)
+    for c in g.get("critical_layers", []):
+        k = f"stab.gap.S{c['S']:.4f}.critical"
+        lats = sorted(c["critical_lat_deg"])
+        ledger[f"{k}.lat_equatorward_deg"] = _entry(
+            lats[0], "deg", src, note=f"m = {c['m']}, degree 640"
+        )
+        ledger[f"{k}.lat_poleward_deg"] = _entry(
+            lats[-1], "deg", src, note=f"m = {c['m']}, degree 640"
+        )
+        ledger[f"{k}.m"] = _entry(c["m"], "1", src)
+    for x in g["geometry"]:
+        if x.get("reversed"):
+            k = f"stab.gap.S{x['S']:.4f}"
+            ledger[f"{k}.reversed_width_deg"] = _entry(x["total_width_deg"], "deg", src)
+            ledger[f"{k}.min_dQdy_over_beta"] = _entry(x["min_over_local_beta"], "1", src)
+            ledger[f"{k}.reversed_regions"] = _entry(len(x["regions"]), "count", src, note="exact")
+
+
+def numerics_entries(ledger: dict) -> None:
+    """Time-step and hyperdiffusion sensitivity (scripts/ee_numerics_sensitivity.py)."""
+    n = _load("numerics_sensitivity.json")
+    if n is None:
+        return
+    src = "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json"
+    for wkey, w in n["windows"].items():
+        win = f"fit days 0-{wkey[:-1]}, 45 N slice, m = 2"
+        for run_id, v in w.items():
+            k = f"num.{run_id}.{wkey}"
+            ledger[f"{k}.c_ang"] = _entry(
+                v["c_ang_rad_s"], "rad/s", src, win, uncertainty=v["c_ang_stderr_rad_s"]
+            )
+            ledger[f"{k}.residual_pp"] = _entry(
+                v["residual_pp"], "pp", src, win, note="measured minus Hough slowing"
+            )
+            ledger[f"{k}.residual_over_se"] = _entry(v["residual_over_se"], "1", src, win)
+            if "label" in v:
+                ledger[f"{k}.change_c_ang_pct"] = _entry(
+                    v["change_c_ang_pct"], "%", src, win, note=v["label"]
+                )
+                ledger[f"{k}.change_residual_pp"] = _entry(
+                    v["change_residual_pp"], "pp", src, win, note=v["label"]
+                )
+                ledger[f"{k}.change_over_base_se"] = _entry(v["change_over_base_se"], "1", src, win)
+
+
 def build() -> dict:
     ledger: dict = {}
     for fn in (
@@ -561,6 +666,8 @@ def build() -> dict:
         window_entries,
         projection_entries,
         ladder_entries,
+        gap_entries,
+        numerics_entries,
         reanalysis_entries,
     ):
         fn(ledger)

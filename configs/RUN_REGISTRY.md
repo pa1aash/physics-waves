@@ -70,6 +70,8 @@ Sub-questions (blueprint section 3.2): **SQ1** dispersion-relation theory · **S
 | P-09-H | phase_speed | P-09 restarted from the Hough eigenvector (initial_mode: hough) | single_harmonic | L1 | Initial condition | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate pass |
 | P-10-H | phase_speed | P-10 restarted from the Hough eigenvector (initial_mode: hough) | single_harmonic | L1 | Initial condition | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate pass |
 | P-11-H | phase_speed | P-11 restarted from the Hough eigenvector (initial_mode: hough) | single_harmonic | L1 | Initial condition | c, c_ang | SQ3 | EE local run 2026-11-30 (L1), Hough gate pass |
+| P-10-H-DT2 | phase_speed | P-10-H with half the time step | single_harmonic | L1 | Time step | c_ang sensitivity | SQ3 | complete 2026-11-30 |
+| P-10-H-NU2 | phase_speed | P-10-H with half the hyperdiffusion coefficient | single_harmonic | L1 | Hyperdiffusion | c_ang sensitivity | SQ3 | complete 2026-11-30 |
 | P-12 | phase_speed | Rotation dependence — degree n=4, Omega=4.0 Omega0 | single_harmonic | L1 | Rotation rate Omega | c, c_ang | SQ3 | not started |
 | P-13 | phase_speed | Linearity check — degree n=4, initial-amplitude step 1 of 3 | single_harmonic | L1 | Initial amplitude A0 | c, departure from linear | SQ3 | not started |
 | P-14 | phase_speed | Linearity check — degree n=4, initial-amplitude step 2 of 3 | single_harmonic | L1 | Initial amplitude A0 | c, departure from linear | SQ3 | not started |

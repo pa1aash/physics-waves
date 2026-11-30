@@ -28,6 +28,13 @@ solutions across the ladder, and that comparison is meaningless unless every run
 solves the *same equations*: a resolution-dependent ``nu`` converges to nothing.
 Run P-18 varies it on purpose, which is the honest way to expose the dependence.
 
+**Numerical sensitivity of the (2,4) Hough-start wave.** P-10-H-DT2 halves the
+time step and P-10-H-NU2 halves the hyperdiffusion coefficient, each with
+everything else as in P-10-H, so the residual between the measured speed and the
+Hough eigenvalue can be attributed (or not) to either. Both integrate the same
+20 days as P-10-H, and the comparison is made by
+``scripts/ee_numerics_sensitivity.py``.
+
 **Integration length.** Taken from each source's own error-measurement protocol
 where one exists — five days for Williamson case 2, fifteen for case 5, fourteen
 for case 6, one revolution (twelve days) for case 1, twelve hours for Läuter. The
@@ -89,6 +96,11 @@ U0_12DAY = 2 * np.pi * R / (12 * DAY)
 NU4 = 1.0e5 * R**2 / 32**2
 
 # dt = 600 s at L1 (Ntheta = 128), scaled linearly with grid spacing.
+# (dt factor, hyperdiffusion factor, stop time or None for the case default)
+NUMERICS_SENSITIVITY = {
+    "P-10-H-DT2": (0.5, 1.0, None),
+    "P-10-H-NU2": (1.0, 0.5, None),
+}
 DT_BY_RESOLUTION = {"L0": 2400.0, "L1": 600.0, "L2": 300.0, "L3": 150.0}
 
 STOP_BY_CASE = {
@@ -207,6 +219,12 @@ def resolve(config: dict) -> dict:
         numerics["dt"] = DT_BY_RESOLUTION[resolution]
         numerics["hyperdiffusion_coefficient"] = float(f"{NU4:.6g}")
         numerics["stop_sim_time"] = STOP_BY_CASE[ic]
+        if run_id in NUMERICS_SENSITIVITY:
+            dt_factor, nu_factor, stop = NUMERICS_SENSITIVITY[run_id]
+            numerics["dt"] = dt_factor * DT_BY_RESOLUTION[resolution]
+            numerics["hyperdiffusion_coefficient"] = float(f"{nu_factor * NU4:.6g}")
+            if stop is not None:
+                numerics["stop_sim_time"] = stop
         if run_id == "P-18":
             # The sensitivity run has to differ from the standard one or it is
             # not a run at all. It takes ten times the standard coefficient, so

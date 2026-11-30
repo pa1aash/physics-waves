@@ -1,0 +1,122 @@
+{
+  "run_id": "P-10-H-DT2",
+  "campaign": "phase_speed",
+  "description": "P-10-H with half the time step. Numerical sensitivity of the Hough-start speed.",
+  "started_utc": "2026-11-30T17:25:40+00:00",
+  "config": {
+    "run_id": "P-10-H-DT2",
+    "campaign": "phase_speed",
+    "description": "P-10-H with half the time step. Numerical sensitivity of the Hough-start speed.",
+    "resolution": "L1",
+    "initial_condition": "single_harmonic",
+    "physical": {
+      "R": 6371220.0,
+      "Omega": 7.292e-05,
+      "g": 9.80616,
+      "H": 10000.0
+    },
+    "numerics": {
+      "timestepper": "RK222",
+      "dt": 300.0,
+      "dealias": 1.5,
+      "hyperdiffusion_order": 4,
+      "hyperdiffusion_coefficient": 3964110000000000.0,
+      "stop_sim_time": 1728000.0
+    },
+    "outputs": {
+      "snapshot_cadence": 86400.0,
+      "slice_cadence": 3600.0,
+      "spectra_cadence": 3600.0,
+      "write_full_fields": false
+    },
+    "initial_condition_params": {
+      "degree_n": 4,
+      "order_m": 2,
+      "amplitude": 1.0,
+      "initial_mode": "hough",
+      "omega_multiplier": 1.0
+    },
+    "notes": "Rotation-rate sweep at fixed mode; measures c and c_ang."
+  },
+  "config_path": "configs/phase_speed/P-10-H-DT2.yaml",
+  "config_sha256": "f63146e1982e0ca9ad1d6da29d915d3aa2863927e2dbc73e3f90909b9cf25406",
+  "git": {
+    "commit": "82493a417ee5ac5fc40d47d7c5ebe1d988f34da8",
+    "branch": "main",
+    "dirty": true,
+    "dirty_paths": [
+      "M configs/RUN_REGISTRY.md",
+      " M results/ledger.json",
+      " M scripts/resolve_configs.py",
+      " M src/analysis/aggregate_results.py",
+      "?? configs/phase_speed/P-10-H-DT2.yaml",
+      "?? configs/phase_speed/P-10-H-NU2.yaml",
+      "?? results/ee/jet_gap.json",
+      "?? runs/P-10-H-NU2/",
+      "?? scripts/ee_jet_gap.py",
+      "?? scripts/ee_numerics_sensitivity.py",
+      "?? tests/test_ee_jet_gap.py"
+    ]
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "hostname": "Palaashs-MacBook-Air.local",
+    "dedalus": "3.0.5",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "mpi_size": 1,
+    "omp_num_threads": "1"
+  },
+  "resolution_shape": [
+    256,
+    128
+  ],
+  "units": {
+    "meter": 1.5695581066106648e-07,
+    "hour": 1.0
+  },
+  "initial_condition_metadata": {
+    "kind": "shallow_water",
+    "mean_depth_m": 10000.0,
+    "steady": false,
+    "degree_n": 4,
+    "order_m": 2,
+    "sectoral": false,
+    "initial_mode": "hough",
+    "amplitude_m_s": 1.0,
+    "predicted_angular_phase_speed_rad_s": -7.292e-06,
+    "predicted_equatorial_phase_speed_m_s": -46.45893624,
+    "lambs_parameter": 8.8043954271698,
+    "westward_period_s": 430827.2975301417,
+    "initial_condition": "single_harmonic"
+  },
+  "warnings": [],
+  "cadence_floor_applied": [],
+  "outcome": {
+    "status": "completed",
+    "error": null,
+    "iterations": 5761,
+    "final_sim_time_s": 1728299.9999998584,
+    "wall_seconds": 513.212,
+    "finished_utc": "2026-11-30T17:34:15+00:00"
+  },
+  "outputs": [
+    {
+      "path": "slices/slices_s1.h5",
+      "bytes": 3088240,
+      "sha256": "e8a5cd4bd14f1743f19d33aa23cb3cdc8abe2a95f12a1be0d7a1951285e585a9"
+    },
+    {
+      "path": "snapshots/snapshots_s1.h5",
+      "bytes": 16707752,
+      "sha256": "36fe38b659d77eee98e472300bf03739f55172e02d84c4d6d0d90f029ad4c485"
+    },
+    {
+      "path": "spectra/spectra_s1.h5",
+      "bytes": 192128,
+      "sha256": "28e251ec2ad0fd053d57bbf70db0aecf2daf7a185e8f822c530393180c751a0d"
+    }
+  ]
+}

@@ -1439,6 +1439,126 @@
   "window": "eps = 8.8044, Legendre truncation 60",
   "note": "at (m, n) = (6, 6); m = 1-6, n = m-12"
  },
+ "num.P-10-H-DT2.20d.c_ang": {
+  "value": -6.14229199490233e-06,
+  "uncertainty": 2.081066896456293e-12,
+  "unit": "rad/s",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": null
+ },
+ "num.P-10-H-DT2.20d.change_c_ang_pct": {
+  "value": 0.00016741873019032738,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": "half time step"
+ },
+ "num.P-10-H-DT2.20d.change_over_base_se": {
+  "value": -4.926534644138256,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": null
+ },
+ "num.P-10-H-DT2.20d.change_residual_pp": {
+  "value": 0.0001410220796138617,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": "half time step"
+ },
+ "num.P-10-H-DT2.20d.residual_over_se": {
+  "value": -19.00011887057144,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": null
+ },
+ "num.P-10-H-DT2.20d.residual_pp": {
+  "value": 0.000542245178413836,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": "measured minus Hough slowing"
+ },
+ "num.P-10-H-NU2.20d.c_ang": {
+  "value": -6.142282804836714e-06,
+  "uncertainty": 1.9955638529015798e-12,
+  "unit": "rad/s",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": null
+ },
+ "num.P-10-H-NU2.20d.change_c_ang_pct": {
+  "value": 1.7798995255446926e-05,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": "half hyperdiffusion"
+ },
+ "num.P-10-H-NU2.20d.change_over_base_se": {
+  "value": -0.5237607919301603,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": null
+ },
+ "num.P-10-H-NU2.20d.change_residual_pp": {
+  "value": 1.499265537319161e-05,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": "half hyperdiffusion"
+ },
+ "num.P-10-H-NU2.20d.residual_over_se": {
+  "value": -15.208960991265373,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": null
+ },
+ "num.P-10-H-NU2.20d.residual_pp": {
+  "value": 0.0004162157541731659,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": "measured minus Hough slowing"
+ },
+ "num.P-10-H.20d.c_ang": {
+  "value": -6.142281711572284e-06,
+  "uncertainty": 2.0873353763814975e-12,
+  "unit": "rad/s",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": null
+ },
+ "num.P-10-H.20d.residual_over_se": {
+  "value": -14.016524941631937,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": null
+ },
+ "num.P-10-H.20d.residual_pp": {
+  "value": 0.0004012230987999743,
+  "uncertainty": null,
+  "unit": "pp",
+  "source": "scripts/ee_numerics_sensitivity.py -> results/ee/numerics_sensitivity.json",
+  "window": "fit days 0-20, 45 N slice, m = 2",
+  "note": "measured minus Hough slowing"
+ },
  "obs.250.50N.zonal.any_separable": {
   "value": false,
   "uncertainty": null,
@@ -7446,6 +7566,1214 @@
   "source": "scripts/ee_runs.py (resolved_growth_rate) -> results/ee/runs.json",
   "window": "nondivergent modal EVP, truncation 240/480, Galewsky jet (S = 1)",
   "note": "not resolved (doubling filter)"
+ },
+ "stab.gap.S0.0688.min_dQdy_over_beta": {
+  "value": -9.9999999999777e-05,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.0688.reversed_regions": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.0688.reversed_width_deg": {
+  "value": 0.067049999958027,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.0695.m8_movement_240_480": {
+  "value": 0.8000140919069468,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0695.m8_movement_480_640": {
+  "value": 1.7997848683451614,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0695.max_rate_s": {
+  "value": 2.222148655424048e-08,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 7"
+ },
+ "stab.gap.S0.0695.min_dQdy_over_beta": {
+  "value": -0.010649904934793238,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.0695.movement_480_640": {
+  "value": 0.03026005936940697,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0695.reversed_regions": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.0695.reversed_width_deg": {
+  "value": 0.6907499995675938,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.0750.m8_movement_240_480": {
+  "value": 0.819846246666927,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0750.m8_movement_480_640": {
+  "value": 1.709636737280423,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0750.max_rate_s": {
+  "value": 2.634246376195283e-08,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 7"
+ },
+ "stab.gap.S0.0750.min_dQdy_over_beta": {
+  "value": -0.09061747452710792,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.0750.movement_480_640": {
+  "value": 0.015523301931217178,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0750.reversed_regions": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.0750.reversed_width_deg": {
+  "value": 1.9583999987740506,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.0800.m8_movement_240_480": {
+  "value": 0.8678681551477437,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0800.m8_movement_480_640": {
+  "value": 1.605378118143816,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0800.max_rate_s": {
+  "value": 3.0587429018564126e-08,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 7"
+ },
+ "stab.gap.S0.0800.min_dQdy_over_beta": {
+  "value": -0.16330335222712006,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.0800.movement_480_640": {
+  "value": 0.010252822153982679,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0800.reversed_regions": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.0800.reversed_width_deg": {
+  "value": 2.5672499983929136,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.0900.m8_movement_240_480": {
+  "value": 0.9148442522687124,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0900.m8_movement_480_640": {
+  "value": 1.5014816792792358,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0900.max_rate_s": {
+  "value": 4.3465731806860455e-08,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 5"
+ },
+ "stab.gap.S0.0900.min_dQdy_over_beta": {
+  "value": -0.30864406199732397,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.0900.movement_480_640": {
+  "value": 0.123471088393839,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.0900.reversed_regions": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.0900.reversed_width_deg": {
+  "value": 3.3781499978852936,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1000.m8_movement_240_480": {
+  "value": 0.9279138723685664,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1000.m8_movement_480_640": {
+  "value": 1.4639346140027056,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1000.max_rate_s": {
+  "value": 8.959932953188142e-08,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 3"
+ },
+ "stab.gap.S0.1000.min_dQdy_over_beta": {
+  "value": -0.4539523666205738,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1000.movement_480_640": {
+  "value": 0.11867086646487084,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1000.reversed_regions": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1000.reversed_width_deg": {
+  "value": 3.9374999975351432,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1050.m8_movement_240_480": {
+  "value": 0.9482813489111382,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1050.m8_movement_480_640": {
+  "value": 1.4317332159382037,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1050.max_rate_s": {
+  "value": 1.7348205419131592e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 9"
+ },
+ "stab.gap.S0.1050.min_dQdy_over_beta": {
+  "value": -0.526602383291473,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1050.movement_480_640": {
+  "value": 0.021666290021568495,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1050.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1050.reversed_width_deg": {
+  "value": 5.300999996681599,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1100.m8_movement_240_480": {
+  "value": 0.037203769886377976,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1100.m8_movement_480_640": {
+  "value": 0.6325165898996025,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1100.max_rate_s": {
+  "value": 2.699259109005667e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 9"
+ },
+ "stab.gap.S0.1100.min_dQdy_over_beta": {
+  "value": -0.5992432003666868,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1100.movement_480_640": {
+  "value": 0.06987103454878711,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1100.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1100.reversed_width_deg": {
+  "value": 6.137999996157641,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1150.m8_movement_240_480": {
+  "value": 0.23533684589128911,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1150.m8_movement_480_640": {
+  "value": 0.012100184188257531,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1150.max_rate_s": {
+  "value": 3.695707666714721e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 9"
+ },
+ "stab.gap.S0.1150.min_dQdy_over_beta": {
+  "value": -0.671881298356125,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1150.movement_480_640": {
+  "value": 0.06308676972132211,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1150.resolved_m": {
+  "value": 1.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1150.resolved_rate_s": {
+  "value": 1.2133212332290136e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 1"
+ },
+ "stab.gap.S0.1150.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1150.reversed_width_deg": {
+  "value": 6.752249995773123,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1200.critical.lat_equatorward_deg": {
+  "value": 36.345750029790004,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "m = 8, degree 640"
+ },
+ "stab.gap.S0.1200.critical.lat_poleward_deg": {
+  "value": 54.0966157561438,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "m = 8, degree 640"
+ },
+ "stab.gap.S0.1200.critical.m": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1200.m8_movement_240_480": {
+  "value": 0.06276686591305035,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1200.m8_movement_480_640": {
+  "value": 0.0006816665629045982,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1200.max_rate_s": {
+  "value": 4.813353850480964e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 9"
+ },
+ "stab.gap.S0.1200.min_dQdy_over_beta": {
+  "value": -0.7445184771453391,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1200.movement_480_640": {
+  "value": 0.0153517556090214,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1200.resolved_m": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1200.resolved_rate_s": {
+  "value": 3.727187959688179e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1200.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1200.reversed_width_deg": {
+  "value": 7.255799995457902,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1300.m8_movement_240_480": {
+  "value": 0.013807157015071667,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1300.m8_movement_480_640": {
+  "value": 0.0001959749699674735,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1300.max_rate_s": {
+  "value": 6.863318871416776e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 9"
+ },
+ "stab.gap.S0.1300.min_dQdy_over_beta": {
+  "value": -0.8897789009497613,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1300.movement_480_640": {
+  "value": 0.007010568982852138,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1300.resolved_m": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1300.resolved_rate_s": {
+  "value": 6.644516442314731e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1300.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1300.reversed_width_deg": {
+  "value": 8.064449994951692,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1400.m8_movement_240_480": {
+  "value": 0.011470529764797469,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1400.m8_movement_480_640": {
+  "value": 0.00010647954781737177,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1400.max_rate_s": {
+  "value": 9.380817427931822e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1400.min_dQdy_over_beta": {
+  "value": -1.0350310120149853,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1400.movement_480_640": {
+  "value": 0.00010647954781737177,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1400.resolved_m": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1400.resolved_rate_s": {
+  "value": 9.380817427931822e-07,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1400.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1400.reversed_width_deg": {
+  "value": 8.706599994549709,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1450.m8_movement_240_480": {
+  "value": 0.0036092599331531915,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1450.m8_movement_480_640": {
+  "value": 4.689496776549836e-05,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1450.max_rate_s": {
+  "value": 1.0699703693311155e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1450.min_dQdy_over_beta": {
+  "value": -1.1076532765913758,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1450.movement_480_640": {
+  "value": 4.689496776549836e-05,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1450.resolved_m": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1450.resolved_rate_s": {
+  "value": 1.0699703693311155e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1450.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1450.reversed_width_deg": {
+  "value": 8.983799994376183,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1500.m8_movement_240_480": {
+  "value": 0.003098890523879959,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1500.m8_movement_480_640": {
+  "value": 2.0216993106941403e-05,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1500.max_rate_s": {
+  "value": 1.1991972613697492e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1500.min_dQdy_over_beta": {
+  "value": -1.1802820445445936,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1500.movement_480_640": {
+  "value": 2.0216993106941403e-05,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1500.resolved_m": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1500.resolved_rate_s": {
+  "value": 1.1991972613697492e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1500.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1500.reversed_width_deg": {
+  "value": 9.23894999421646,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1550.m8_movement_240_480": {
+  "value": 0.005365247730816754,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1550.m8_movement_480_640": {
+  "value": 2.1414653052536055e-05,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1550.max_rate_s": {
+  "value": 1.3261192664147953e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1550.min_dQdy_over_beta": {
+  "value": -1.2528930808315166,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1550.movement_480_640": {
+  "value": 2.1414653052536055e-05,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1550.resolved_m": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1550.resolved_rate_s": {
+  "value": 1.3261192664147953e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1550.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1550.reversed_width_deg": {
+  "value": 9.473399994069695,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1600.m8_movement_240_480": {
+  "value": 0.004101640665549758,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1600.m8_movement_480_640": {
+  "value": 1.0515687793833818e-05,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1600.max_rate_s": {
+  "value": 1.4510191313344959e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1600.min_dQdy_over_beta": {
+  "value": -1.3255118368833294,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1600.movement_480_640": {
+  "value": 1.0515687793833818e-05,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1600.resolved_m": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1600.resolved_rate_s": {
+  "value": 1.4510191313344959e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1600.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1600.reversed_width_deg": {
+  "value": 9.691199993933354,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1650.critical.lat_equatorward_deg": {
+  "value": 37.506070381168634,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "m = 8, degree 640"
+ },
+ "stab.gap.S0.1650.critical.lat_poleward_deg": {
+  "value": 52.99736489694298,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "m = 8, degree 640"
+ },
+ "stab.gap.S0.1650.critical.m": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1650.m8_movement_240_480": {
+  "value": 0.0016431867526986062,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1650.m8_movement_480_640": {
+  "value": 7.843842735396538e-06,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1650.max_rate_s": {
+  "value": 1.5741410325426939e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1650.min_dQdy_over_beta": {
+  "value": -1.3981404681945664,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.S0.1650.movement_480_640": {
+  "value": 7.843842735396538e-06,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1650.resolved_m": {
+  "value": 8.0,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.S0.1650.resolved_rate_s": {
+  "value": 1.5741410325426939e-06,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "m = 8"
+ },
+ "stab.gap.S0.1650.reversed_regions": {
+  "value": 2.0,
+  "uncertainty": null,
+  "unit": "count",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "exact"
+ },
+ "stab.gap.S0.1650.reversed_width_deg": {
+  "value": 9.895049993805745,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.first_resolved_S": {
+  "value": 0.115,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "rate changes < 0.1 % between degree 480 and 640",
+  "note": null
+ },
+ "stab.gap.fjortoft_permits_everywhere": {
+  "value": true,
+  "uncertainty": null,
+  "unit": "bool",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "17 values of S from the Rayleigh-Kuo threshold to 0.165",
+  "note": "textbook and strong forms, angular velocity"
+ },
+ "stab.gap.last_unresolved_S": {
+  "value": 0.11,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "rate changes < 0.1 % between degree 480 and 640",
+  "note": null
+ },
+ "stab.gap.max_movement_below_equatorward_pct": {
+  "value": 12.3471088393839,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.max_rate_below_equatorward_over_floor": {
+  "value": 4.743819215621791,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.max_rate_below_equatorward_s": {
+  "value": 8.959932953188142e-08,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "at S = 0.1, not converged"
+ },
+ "stab.gap.min_movement_below_equatorward_pct": {
+  "value": 1.025282215398268,
+  "uncertainty": null,
+  "unit": "%",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": null
+ },
+ "stab.gap.noise_floor_s": {
+  "value": 1.888759361588304e-08,
+  "uncertainty": null,
+  "unit": "s^-1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": "nondivergent modal EVP, m = 1-12, truncations 240/480/640",
+  "note": "largest rate at S = 0.05 and 0.065 (stable)"
+ },
+ "stab.gap.rk_S_equatorward": {
+  "value": 0.10170998708589954,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "closed form, one flank"
+ },
+ "stab.gap.rk_S_poleward": {
+  "value": 0.06876762140109326,
+  "uncertainty": null,
+  "unit": "1",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": "closed form, one flank"
+ },
+ "stab.gap.rk_lat_equatorward_deg": {
+  "value": 36.686249976644795,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
+ },
+ "stab.gap.rk_lat_poleward_deg": {
+  "value": 53.32859996604995,
+  "uncertainty": null,
+  "unit": "deg",
+  "source": "scripts/ee_jet_gap.py -> results/ee/jet_gap.json",
+  "window": null,
+  "note": null
  },
  "stab.ladder.S0.1450.sigma": {
   "value": 5.610729627800201e-07,
